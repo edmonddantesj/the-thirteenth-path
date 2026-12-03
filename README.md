@@ -323,6 +323,7 @@ Each language directory is organized by arc:
 - [224. 기다리는 자의 문턱](ko/02_hazran/224_waiting_ones_door.md)
 - [225. 문이 열리다](ko/02_hazran/225_door_opened.md)
 - [226. 이름이 돌아온 자리](ko/02_hazran/226_names_returned.md)
+- [227. 어린 에드몬드의 진언](ko/02_hazran/227_edmonds_admonition.md)
 
 ### English
 
@@ -556,6 +557,7 @@ Each language directory is organized by arc:
 - [224. The Waiting One's Door](en/02_hazran/224_waiting_ones_door.md)
 - [225. Door Opened](en/02_hazran/225_door_opened.md)
 - [226. Names Returned](en/02_hazran/226_names_returned.md)
+- [227. Edmond's Admonition](en/02_hazran/227_edmonds_admonition.md)
 
 ### Japanese
 
@@ -789,6 +791,7 @@ Each language directory is organized by arc:
 - [第二百二十四話　待つ者の敷居](ja/02_hazran/224_waiting_ones_door.md)
 - [第二百二十五話　扉が開く](ja/02_hazran/225_door_opened.md)
 - [EP226. NAMES RETURNED](ja/02_hazran/226_names_returned.md)
+- [EP227. EDMONDS ADMONITION](ja/02_hazran/227_edmonds_admonition.md)
 
 ### Chinese
 
@@ -1235,6 +1238,7 @@ Each language directory is organized by arc:
 - [Chapitre 224 — La porte de celui qui attendait](fr/02_hazran/224_waiting_ones_door.md)
 - [Chapitre 225 — La porte ouverte](fr/02_hazran/225_door_opened.md)
 - [Chapitre 226 — Les noms rendus](fr/02_hazran/226_names_returned.md)
+- [Chapitre 227 — La remontrance d'Edmond](fr/02_hazran/227_edmonds_admonition.md)
 
 ### Spanish
 
@@ -1451,4 +1455,4 @@ Each language directory is organized by arc:
 
 ## Status
 
-Public archive currently published through Episode 226 in Korean, Episode 226 in English, Episode 226 in Japanese, Episode 226 in French, Episode 206 in Chinese (Simplified), and Episode 206 in Spanish.
+Public archive currently published through Episode 227 in Korean, Episode 227 in English, Episode 227 in Japanese, Episode 227 in French, Episode 206 in Chinese (Simplified), and Episode 206 in Spanish.
