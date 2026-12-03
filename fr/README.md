@@ -234,3 +234,4 @@ Chapitres publics actuels :
 - [Chapitre 224 — La porte de celui qui attendait](02_hazran/224_waiting_ones_door.md)
 - [Chapitre 225 — La porte ouverte](02_hazran/225_door_opened.md)
 - [Chapitre 226 — Les noms rendus](02_hazran/226_names_returned.md)
+- [Chapitre 227 — La remontrance d'Edmond](02_hazran/227_edmonds_admonition.md)

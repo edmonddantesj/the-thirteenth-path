@@ -235,3 +235,4 @@
 - [224화. 기다리는 자의 문턱](02_hazran/224_waiting_ones_door.md)
 - [225화. 문이 열리다](02_hazran/225_door_opened.md)
 - [226화. 이름이 돌아온 자리](02_hazran/226_names_returned.md)
+- [227화. 어린 에드몬드의 진언](02_hazran/227_edmonds_admonition.md)
