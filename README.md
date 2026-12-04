@@ -324,6 +324,7 @@ Each language directory is organized by arc:
 - [225. 문이 열리다](ko/02_hazran/225_door_opened.md)
 - [226. 이름이 돌아온 자리](ko/02_hazran/226_names_returned.md)
 - [227. 어린 에드몬드의 진언](ko/02_hazran/227_edmonds_admonition.md)
+- [228. 아이의 과언](ko/02_hazran/228_sealing_the_sentence.md)
 
 ### English
 
@@ -558,6 +559,7 @@ Each language directory is organized by arc:
 - [225. Door Opened](en/02_hazran/225_door_opened.md)
 - [226. Names Returned](en/02_hazran/226_names_returned.md)
 - [227. Edmond's Admonition](en/02_hazran/227_edmonds_admonition.md)
+- [228. Sealing the Sentence](en/02_hazran/228_sealing_the_sentence.md)
 
 ### Japanese
 
@@ -792,6 +794,7 @@ Each language directory is organized by arc:
 - [第二百二十五話　扉が開く](ja/02_hazran/225_door_opened.md)
 - [EP226. NAMES RETURNED](ja/02_hazran/226_names_returned.md)
 - [EP227. EDMONDS ADMONITION](ja/02_hazran/227_edmonds_admonition.md)
+- [EP228. SEALING THE SENTENCE](ja/02_hazran/228_sealing_the_sentence.md)
 
 ### Chinese
 
@@ -1239,6 +1242,7 @@ Each language directory is organized by arc:
 - [Chapitre 225 — La porte ouverte](fr/02_hazran/225_door_opened.md)
 - [Chapitre 226 — Les noms rendus](fr/02_hazran/226_names_returned.md)
 - [Chapitre 227 — La remontrance d'Edmond](fr/02_hazran/227_edmonds_admonition.md)
+- [Chapitre 228 — Sceller la sentence](fr/02_hazran/228_sealing_the_sentence.md)
 
 ### Spanish
 
@@ -1455,4 +1459,4 @@ Each language directory is organized by arc:
 
 ## Status
 
-Public archive currently published through Episode 227 in Korean, Episode 227 in English, Episode 227 in Japanese, Episode 227 in French, Episode 206 in Chinese (Simplified), and Episode 206 in Spanish.
+Public archive currently published through Episode 228 in Korean, Episode 228 in English, Episode 228 in Japanese, Episode 228 in French, Episode 206 in Chinese (Simplified), and Episode 206 in Spanish.

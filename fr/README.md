@@ -235,3 +235,4 @@ Chapitres publics actuels :
 - [Chapitre 225 — La porte ouverte](02_hazran/225_door_opened.md)
 - [Chapitre 226 — Les noms rendus](02_hazran/226_names_returned.md)
 - [Chapitre 227 — La remontrance d'Edmond](02_hazran/227_edmonds_admonition.md)
+- [Chapitre 228 — Sceller la sentence](02_hazran/228_sealing_the_sentence.md)
