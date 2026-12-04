@@ -235,3 +235,4 @@ Current public English release:
 - [Episode 225. Door Opened](02_hazran/225_door_opened.md)
 - [Episode 226. Names Returned](02_hazran/226_names_returned.md)
 - [Episode 227. Edmond's Admonition](02_hazran/227_edmonds_admonition.md)
+- [Episode 228. Sealing the Sentence](02_hazran/228_sealing_the_sentence.md)
