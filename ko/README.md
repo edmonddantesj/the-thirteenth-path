@@ -237,3 +237,4 @@
 - [226화. 이름이 돌아온 자리](02_hazran/226_names_returned.md)
 - [227화. 어린 에드몬드의 진언](02_hazran/227_edmonds_admonition.md)
 - [228화. 아이의 과언](02_hazran/228_sealing_the_sentence.md)
+- [229화. 기록의 첫 감옥](02_hazran/229_records_first_prison.md)

@@ -325,6 +325,7 @@ Each language directory is organized by arc:
 - [226. 이름이 돌아온 자리](ko/02_hazran/226_names_returned.md)
 - [227. 어린 에드몬드의 진언](ko/02_hazran/227_edmonds_admonition.md)
 - [228. 아이의 과언](ko/02_hazran/228_sealing_the_sentence.md)
+- [229. 기록의 첫 감옥](ko/02_hazran/229_records_first_prison.md)
 
 ### English
 
@@ -560,6 +561,7 @@ Each language directory is organized by arc:
 - [226. Names Returned](en/02_hazran/226_names_returned.md)
 - [227. Edmond's Admonition](en/02_hazran/227_edmonds_admonition.md)
 - [228. Sealing the Sentence](en/02_hazran/228_sealing_the_sentence.md)
+- [229. Record's First Prison](en/02_hazran/229_records_first_prison.md)
 
 ### Japanese
 
@@ -795,6 +797,7 @@ Each language directory is organized by arc:
 - [EP226. NAMES RETURNED](ja/02_hazran/226_names_returned.md)
 - [EP227. EDMONDS ADMONITION](ja/02_hazran/227_edmonds_admonition.md)
 - [EP228. SEALING THE SENTENCE](ja/02_hazran/228_sealing_the_sentence.md)
+- [EP229. RECORDS FIRST PRISON](ja/02_hazran/229_records_first_prison.md)
 
 ### Chinese
 
@@ -1243,6 +1246,7 @@ Each language directory is organized by arc:
 - [Chapitre 226 — Les noms rendus](fr/02_hazran/226_names_returned.md)
 - [Chapitre 227 — La remontrance d'Edmond](fr/02_hazran/227_edmonds_admonition.md)
 - [Chapitre 228 — Sceller la sentence](fr/02_hazran/228_sealing_the_sentence.md)
+- [Chapitre 229 — La première prison des archives](fr/02_hazran/229_records_first_prison.md)
 
 ### Spanish
 
@@ -1459,4 +1463,4 @@ Each language directory is organized by arc:
 
 ## Status
 
-Public archive currently published through Episode 228 in Korean, Episode 228 in English, Episode 228 in Japanese, Episode 228 in French, Episode 206 in Chinese (Simplified), and Episode 206 in Spanish.
+Public archive currently published through Episode 229 in Korean, Episode 229 in English, Episode 229 in Japanese, Episode 229 in French, Episode 206 in Chinese (Simplified), and Episode 206 in Spanish.
