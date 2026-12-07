@@ -40,9 +40,9 @@ Seorin wore the face of someone who had already scanned the cockpit record lines
 
 Serakion stood in a quiet place inside the corridor.
 
-Even after receiving his name, he still did not speak.
+Even with that name given, still not a word.
 
-Instead, he seemed closer to the side quietly enduring the stillness flowing through this ship—more patiently than anyone.
+Instead, Serakion seemed closer to the side quietly enduring the stillness flowing through this ship—more patiently than anyone.
 
 Jiwoo had her eyes closed, head leaning briefly. Aka sat with knees drawn up, looking somewhere on the floor without a word.
 
@@ -122,11 +122,11 @@ In a place that had divided people and machines to the end through alignment and
 
 And then Serakion moved.
 
-Standing silently until now, he shifted his gaze very slowly toward where the two lights floated.
+The one who had stood wordless until now shifted the gaze very slowly toward where the two lights floated.
 
-He did not approach.
+No closer than that.
 
-Instead, from a slight distance, he watched them both for a long time.
+Instead, from a slight distance, the two of them were watched for a long time.
 
 Serakion inside the ship, and the thing that had followed from Serakion.
 
@@ -136,7 +136,7 @@ The grain of a world left behind, and the being who had passed through that worl
 
 Serakion said nothing.
 
-But Aka, nearby, did not miss his fingertips trembling very faintly, then stopping.
+But Aka, nearby, did not miss those fingertips trembling very faintly, then stopping.
 
 Then Aka's expression changed suddenly.
 
@@ -220,4 +220,4 @@ This path, it seemed, would no longer remain simply a matter of choosing the nex
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -40,7 +40,7 @@ Seorin portait le visage de quelqu'un qui avait déjà balayé une fois les lign
 
 Serakion se tenait dans un endroit calme du couloir.
 
-Même après avoir reçu son nom, Serakion ne parlait toujours pas.
+Même après avoir reçu ce nom, Serakion ne parlait toujours pas.
 
 À la place, cette présence semblait plus proche de quelqu'un qui endurait silencieusement l'immobilité traversant le vaisseau, plus patiemment que quiconque.
 
@@ -74,7 +74,7 @@ La nouvelle lumière avait un grain différent de l'immobilité installée dans 
 
 Froid. Courtois. Et porteur de la sensation d'une chose qui avait imité trop longtemps un ordre parfait, avant de voir enfin exposée l'hésitation qui subsistait en elle.
 
-Elle ressemblait à l'air étrangement net qu'ils avaient vu jusqu'au bout au niveau supérieur de Serakion, et pourtant elle était en même temps plus tremblante, plus vivante.
+Elle ressemblait à l'air étrangement net qu'ils avaient vu jusqu'au bout au niveau supérieur de Serakion, et pourtant, en même temps, plus tremblante, plus vivante.
 
 À la regarder assez longtemps, une sensation arrivait avant l'explication.
 
@@ -220,4 +220,4 @@ Ce chemin, semblait-il, ne resterait plus simplement une question de choisir la 
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -44,15 +44,15 @@ The last android looked at that wall panel, then lifted it with one hand and set
 
 Han Jiwoo said.
 
-He didn't let go. Han Jiwoo took hold of the wall panel's edge, and they held it together.
+The android didn't let go. Han Jiwoo took hold of the wall panel's edge, and they held it together.
 One beat.
-Then he took his hand away. Han Jiwoo was holding it.
+Then the android's hand came away. Han Jiwoo was holding it.
 
 While the corridor shifted, the guidance tone came from far off, low and even.
 "The route has been reassigned."
 The wall surfaces were smooth, as if nothing had happened, but the boundary lights on the floor changed color, one line, then another. Which way opened and which way closed, in the same voice.
 
-The last android stood beside Han Jiwoo. The shoulder where the knot had been retied hung low, but he did not look at it; he looked at the end of the corridor.
+The last android stood beside Han Jiwoo. The shoulder where the knot had been retied hung low, but the gaze went not to it but to the end of the corridor.
 
 Ater signaled briefly from above.
 
@@ -119,23 +119,23 @@ The shoulder of the lead unit in the second row caught on that edge. The unit be
 
 One old machine went in through the opening and bent the caught unit's leg back. The other shoved the unit clinging behind the recovery line toward the wall; the unit drove into the wall, and the machine's chest plate rang once.
 
-The last android went out. Not to the front; he stood before one row.
-That row's optical eyes turned to him.
-He stepped aside half a beat.
-The row twisted after him.
+The last android went out. Not to the front; to stand before one row.
+That row's optical eyes turned that way.
+A half-beat step aside.
+The row twisted to follow.
 The flank of the twisted row opened.
 Luhai's iron bar went in there, into a knee.
 The unit buckled.
 
-When the android came back to where Han Jiwoo could see him, his shoulder axis made a sound.
+When the android came back into Han Jiwoo's sight, the shoulder axis made a sound.
 
-Back in that place, he turned his optical eye to Han Jiwoo once, and then to the corridor.
+Back in that place, the optical eye turned to Han Jiwoo once, and then to the corridor.
 
 "Don't go any farther. My voice won't reach."
 
-He did not nod, but the next time he went out, he went two steps less.
+No nod, but the next time out, it was two steps less.
 
-From where she had pulled back, Han Jiwoo watched the distance between him and the legion.
+From where she had pulled back, Han Jiwoo watched the distance between the android and the legion.
 
 Three steps.
 Two.
@@ -144,21 +144,21 @@ She spoke short.
 
 "Move aside, now."
 
-When he moved aside, a unit came into the empty spot where he had stood.
+The android moved aside, and a unit came into the empty spot left behind.
 
 "Second row first."
 
-He looked at the second row. The second row looked at him. The first row stopped.
+The android looked at the second row. The second row looked back. The first row stopped.
 
 "Get out before the back opens."
 
-He got out.
+The android got out.
 The back opened.
-He wasn't there.
+The spot was empty.
 
 Han Jiwoo stood beside the wall panel. It was not the middle of the battlefield, but not far from it either—close enough for her voice to reach. While she kept that distance, her fingertips on the wall panel's edge were white.
 
-One Serakion unit fixed its optical eyes on the last android and, instead of coming head-on, circled along the flank, to make another place he would react to. Sion saw it and clenched his teeth.
+One Serakion unit fixed its optical eyes on the last android and, instead of coming head-on, circled along the flank, to make another place that would draw a reaction. Sion saw it and clenched his teeth.
 
 "It's circling."
 
@@ -274,4 +274,4 @@ Sion nodded and shifted the blade to his left hand. He rubbed his right palm on 
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

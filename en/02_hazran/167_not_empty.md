@@ -88,7 +88,7 @@ Luhai looked at it as he spoke.
 
 Han Jiwoo asked.
 
-"No one. No one went by, and it moved. The one at the end."
+"No one. No one went by, and one moved. The one at the end."
 
 Han Jiwoo looked at the one at the end, still half a knuckle low, and then at the outside hand.
 
@@ -268,7 +268,7 @@ Seorin saw the stone still standing on the plate and didn't touch it.
 
 The old machine came away from its pillar and took one step toward the sector.
 
-The ninth.
+The tenth.
 
 Sion counted, and Han Jiwoo counted too. This time Luhai saw the innermost one's surface tremble.
 
@@ -282,4 +282,4 @@ The surface trembled, on a different beat from the flicker.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -161,13 +161,13 @@ Sern l'avait dit.
 
 « Cela se déverse. Comme de l'eau. »
 
-Le dernier androïde parcourait les rangées rainure après rainure ; l'œil optique montait, descendait. Le même corps, les mêmes épaules, les mêmes mains. La main monta vers son propre visage, celui qui portait un trait, s'arrêta avant de le toucher et redescendit.
+Le dernier androïde parcourait les rangées rainure après rainure ; l'œil optique montait, descendait. Le même corps, les mêmes épaules, les mêmes mains. La main monta vers le visage, celui qui portait un trait, s'arrêta avant de le toucher et redescendit.
 
 « Ne regarde pas. »
 
 Han Jiwoo le dit.
 
-Sans détourner la tête, les yeux sur les rainures, l'androïde porta la main à son propre plastron, puis désigna les rainures. Le même endroit. Han Jiwoo regarda cette main.
+Sans détourner la tête, les yeux sur les rainures, l'androïde porta la main au plastron, puis désigna les rainures. Le même endroit. Han Jiwoo regarda cette main.
 
 « Je sais. Ne regarde pas, quand même. »
 
@@ -180,7 +180,7 @@ Sion le demanda.
 
 « Qu'est-ce qui change, chez toi ? »
 
-Le dernier androïde regarda Sion et leva la main au-dessus du trait de son propre visage, puis s'arrêta avant de le toucher. Ensuite l'épaule ; la main descendit jusqu'au nœud et y resta.
+Le dernier androïde regarda Sion et leva la main au-dessus du trait tracé sur le visage, puis s'arrêta avant de le toucher. Ensuite l'épaule ; la main descendit jusqu'au nœud et y resta.
 
 Sion regarda sa lame.
 
@@ -242,7 +242,7 @@ Elle le dit.
 
 « Selon leur façon de compter, si. Alors derrière. »
 
-Le dernier androïde passa tout au bout, derrière Han Jiwoo. Sans se retourner, Han Jiwoo écouta le bruit de ses pas, le bruit de l'axe d'épaule.
+Le dernier androïde passa tout au bout, derrière Han Jiwoo. Sans se retourner, Han Jiwoo écouta le bruit des pas, le bruit de l'axe d'épaule.
 C'était là.
 
 Plus loin dans le couloir, un son métallique résonna, bas et long. Pas un seul : plusieurs épaisseurs de son qui se propageaient le long des couches, de haut en bas, dans les rainures, à l'intérieur du corps des androïdes, et le sol vibra. Sion entendit ce son par la plante des pieds.
@@ -280,7 +280,7 @@ Sern dit très bas :
 
 « Ils arrivent. »
 
-Seorin regarda vers le fond et, sans un mot, ravala un souffle court. Han Jiwoo se retourna : le dernier androïde était là, l'œil optique tourné vers l'avant, vers les rainures, vers ses semblables.
+Seorin regarda vers le fond et, sans un mot, ravala un souffle court. Han Jiwoo se retourna : le dernier androïde était là, l'œil optique tourné vers l'avant, vers les rainures, vers ces corps tout pareils.
 
 « Reste derrière. »
 
@@ -319,4 +319,4 @@ On n'entendit qu'un seul pas.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

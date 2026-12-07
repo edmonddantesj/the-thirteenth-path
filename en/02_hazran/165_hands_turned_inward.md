@@ -142,7 +142,7 @@ Sern said.
 
 "When the front rank fell, the next row came at the same angle. We called that empty. I do not yet know whether we were wrong or right."
 
-Ater did not take that up; he was looking at the androids. The distance they stood at was the same, and so were the intervals at which they stopped. Only one, at the end of the column, held its head half a knuckle lower than the others, and it had stayed that way ever since Han Jiwoo cut in.
+Ater did not take that up; he was looking at the androids. The distance they stood at was the same, and so were the intervals at which they stopped. Only the one at the end of the column held a head half a knuckle lower than the others, and that had not changed since Han Jiwoo cut in.
 
 "It is not an entirely empty array."
 
@@ -152,11 +152,11 @@ His voice was very low.
 
 Seorin asked.
 
-"The one at the very end. Its head is different."
+"The one at the very end. The head is different."
 
 Everyone looked at the end, at that half a knuckle. Some could see it, and some couldn't. Luhai couldn't, so he narrowed his eyes and looked again. Aka could, but she didn't nod.
 
-Sion looked at the one at the end, then the one beside it, then the one beside that. They were the same; only the end was different, by half a knuckle. He pressed down on the metal plate in his pocket.
+Sion looked at the one at the end, then the one next to the end, then the one beside that. They were the same; only the end was different, by half a knuckle. He pressed down on the metal plate in his pocket.
 
 "Is this really all right?"
 
@@ -203,7 +203,7 @@ The outside hand in front turned toward the androids and raised a hand, and the 
 One step.
 One step.
 
-They went deeper in, into an empty sector, and stood there in a single column. The one at the very end, its head half a knuckle low, went last.
+They went deeper in, into an empty sector, and stood there in a single column. The one at the very end, head half a knuckle low, went last.
 
 Behind the adults, the Hazran children watched that column, and the child with the screwdriver gripped it hard.
 
@@ -229,8 +229,8 @@ No one answered.
 
 The yellow lamp flickered, but the column inside the sector did not. The head at the very end stayed half a knuckle low.
 
-Han Jiwoo did not take her eyes off it.
+Han Jiwoo did not take her eyes off that spot.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -2,7 +2,7 @@
 
 Ce fut le dernier androïde qui, le premier, s'aperçut que le son de circulation intérieur de Serakion avait changé.
 
-Son œil optique trembla très brièvement ; à côté, le souffle retenu, Han Jiwoo regarda ce tremblement. La vieille machine retira la main du mur.
+L'œil optique trembla très brièvement ; à côté, le souffle retenu, Han Jiwoo regarda ce tremblement. La vieille machine retira la main du mur.
 
 « Ils arrivent ? »
 
@@ -119,7 +119,7 @@ Le dernier androïde entra dans ce temps-là.
 Le genou de l'unité de devant céda, et l'unité pliée fut poussée contre celle de derrière.
 Les deux tombèrent l'une sur l'autre.
 
-L'axe d'épaule fit un bruit, mais sans porter la main à l'épaule, l'androïde recula d'un pas et revint à sa place. Han Jiwoo regarda cette épaule : les trois nœuds tenaient.
+L'axe d'épaule fit un bruit, mais sans porter la main à l'épaule, l'androïde recula d'un pas et revint en place. Han Jiwoo regarda cette épaule : les trois nœuds tenaient.
 
 « Ça va ? »
 
@@ -211,7 +211,7 @@ Quand l'unité glissa le long du mur, Luhai retira sa barre de fer et la regarda
 Pas encore.
 Il la reprit en main.
 
-Le corps du dernier androïde s'arrêta à mi-chemin de son demi-tour. L'œil optique resta un temps sur l'endroit où l'unité était tombée, et Han Jiwoo vit ce temps.
+Le corps du dernier androïde s'arrêta à mi-chemin du demi-tour. L'œil optique resta un temps sur l'endroit où l'unité était tombée, et Han Jiwoo vit ce temps.
 
 « Les enfants, Aka est là. Regarde devant. »
 
@@ -305,4 +305,4 @@ Luhai eut un rire bref, puis raffermit sa prise sur sa barre de fer.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

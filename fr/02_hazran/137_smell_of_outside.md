@@ -66,7 +66,7 @@ La personne était attachée par des sangles sur le dos de la seconde machine. L
 
 Han Jiwoo bougea la première, et Luhai presque en même temps. Quand Sion fit un pas vers la brèche, Sern lui saisit le bras.
 
-L'humain qu'on avait porté jusque-là avait les yeux mi-clos, mais ne regardait nulle part. Les vêtements déchirés étaient ceux des étages supérieurs de Serakion ; là où il y avait eu des ornements de métal, il ne restait que des trous. Le cou ne portait pas d'insigne ; à l'endroit où l'insigne avait été suspendu, il ne restait qu'une marque.
+L'humain qu'on avait porté jusque-là avait les yeux mi-clos, mais ne regardait nulle part. Les vêtements déchirés étaient ceux des étages supérieurs de Serakion. Là où il y avait eu des ornements de métal, il ne restait que des trous. Le cou ne portait pas d'insigne ; à l'endroit où l'insigne avait été suspendu, il ne restait qu'une marque.
 
 Han Jiwoo voulut recevoir l'humain.
 
@@ -222,4 +222,4 @@ La femme sortit de son vêtement un tissu plié et s'agenouilla à côté de Han
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

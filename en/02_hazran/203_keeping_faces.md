@@ -83,10 +83,10 @@ A number.
 Han Jiwoo heard that, closed her eyes, and opened them. She looked at the lines under Ater's hand, at numbers she couldn't read.
 One of those numbers was a hand that had been in her hand, the child at her fingertips. She clenched her hand tight.
 
-The last android came up beside Ater and, without hesitating, took hold of one strand of the approval lines with his hand.
-He bent it.
+The last android came up beside Ater and, without hesitating, took hold of one strand of the approval lines by hand.
+Bent it.
 Three thin streaks of light trembled briefly and went out.
-A line without light was left in his hand, and he laid it on the floor.
+A line without light was left in the android's hand, and it went down on the floor.
 
 Ater saw it and murmured very low.
 
@@ -189,7 +189,7 @@ Ater said.
 
 "The person seated in the middle mattered least."
 
-The last android pressed the innermost anchoring axis with his hand.
+The last android pressed the innermost anchoring axis by hand.
 
 The third.
 
@@ -219,10 +219,10 @@ Han Jiwoo spoke very quietly.
 No one answered right away.
 Sern marked one restoration axis on the record panel, but there was no number to write, so beside it he wrote nothing.
 
-The last android took his hand off the anchoring axis and looked at his own hand.
-He looked at the android sitting down, the one leaning against the wall, the one touching its face.
-His hand rose to the lines on his own face and touched them.
-This time he didn't lower it right away.
+The last android's hand came off the anchoring axis, and the gaze went to that hand.
+Then to the android sitting down, the one leaning against the wall, the one touching its face.
+The hand rose to the lines on the face and touched them.
+This time it didn't come down right away.
 
 Han Jiwoo watched that hand and said nothing.
 
@@ -240,11 +240,11 @@ The one that had been touching its face lowered its hand and walked.
 Each a beat apart. On the stairs there were many footsteps.
 
 Han Jiwoo listened to those footsteps without counting them.
-Every time the last android walked behind her, a sound came from his shoulder axis.
+Every time the last android walked behind her, a sound came from the shoulder axis.
 Among the other androids' footsteps, that sound alone was different.
 She listened to that sound.
 That one she counted.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

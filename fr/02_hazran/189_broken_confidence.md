@@ -156,9 +156,9 @@ Pendant que Luhai regardait la ligne, une unité revint dessus et y posa exactem
 
 « Je l'ai vu trois fois. Là, c'est la quatrième. »
 
-Le dernier androïde s'avança et se plaça devant une ligne. La ligne se reforma autour de cette présence, les épaules réglées sur les siennes.
+Le dernier androïde s'avança et se plaça devant une ligne. La ligne se reforma autour de cette présence, les épaules réglées sur celles de l'androïde.
 À cet instant, l'androïde s'écarta sur le côté.
-Quand la ligne voulut s'écarter à sa suite, la place qui aurait dû être comblée à la perfection se doubla. Deux sur une même place.
+Quand la ligne voulut suivre cet écart, la place qui aurait dû être comblée à la perfection se doubla. Deux sur une même place.
 Les plaques d'épaule se heurtèrent.
 
 Sur l'axe gauche, Kael coupa le panneau voisin de la place doublée, et la lumière de la ligne de circulation ralentit. Les deux unités superposées se poussèrent l'une l'autre dans cette lumière ralentie, puis s'arrêtèrent toutes deux.
@@ -315,4 +315,4 @@ La lumière allumée toute seule brillait encore. Luhai revint sans marcher dess
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

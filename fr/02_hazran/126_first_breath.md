@@ -4,7 +4,7 @@ Au moment où ils sortirent au bout du passage, ce qui leur parvint en premier n
 
 Une odeur de vieux métal, de traces d'huile séchée, de choses que personne n'avait astiquées.
 
-À cette odeur, Han Jiwoo prit une longue inspiration, et ses épaules s'abaissèrent. C'était la première fois depuis leur entrée à Serakion ; elle sentit que ses épaules étaient retombées, et ne les releva pas.
+À cette odeur, Han Jiwoo prit une longue inspiration, et ses épaules s'abaissèrent. C'était la première fois depuis leur entrée à Serakion. Elle sentit que ses épaules étaient retombées, et ne les releva pas.
 
 C'était plus vieux, plus rude et plus sombre que tous les lieux traversés jusque-là. Sous le plafond bas, l'une des lampes jaunes clignotait : la première lampe clignotante qu'ils voyaient à Serakion.
 
@@ -24,7 +24,7 @@ Le vieil homme s'adossa au mur et ferma les yeux, et l'enfant vint s'asseoir à 
 
 Ce n'était pas vaste. Les murs étaient vieux, et çà et là des carcasses de grands appareils restaient enchâssées, immobiles. Des cadres ronds dont on ignorait l'usage, des canalisations à moitié arrachées, des piliers rouillés qui montaient du sol jusqu'au plafond.
 
-Derrière un pilier, il y avait la place pour qu'une personne s'y cache, et Luhai regarda cet endroit. Dans les hauteurs de Serakion, il n'y avait nulle part où se cacher.
+Derrière un pilier, il y avait la place pour qu'une personne s'y cache, et Luhai regarda cet endroit. Dans les hauteurs de Serakion, nulle part où se cacher.
 
 « C'est bien, ici. »
 
@@ -238,4 +238,4 @@ La lampe clignota encore une fois, mais ne s'éteignit pas. L'enfant qui la rega
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

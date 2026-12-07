@@ -67,13 +67,13 @@ Han Jiwoo watched the three of them. The child who had pushed the others through
 
 The last android stood beside her and looked at the three of them.
 
-His hand went forward, shaped like a hand pushing, and stopped.
+The android's hand went forward, shaped like a hand pushing, and stopped.
 
 "Yeah. The one who pushed. Pushed them through, and they came. Stayed behind."
 
 Han Jiwoo said.
 
-He made no sound, and looked at his own shoulder, the side that sat lower.
+No sound; only a look at the shoulder, the side that sat lower.
 
 In a far sector, one of the people who had come down from above found his sister. Another called a comrade's name three times, and when an answer came on the third, the one who had called laughed with a dazed face. In one passage two people stood holding each other by the shoulders, unable to speak, and the people carrying debris went around the two of them. No one told them to move.
 
@@ -163,7 +163,7 @@ A few people around them laughed, quietly and briefly, and the laughter rang on 
 
 Hearing the laughter, Sion looked slowly around at the empty places, at the things that had not come back. The place where the two old machines had stood was not here; it was up above. He let out a breath.
 
-At the end of his gaze, the child who had first set lines on the last android's face was hovering beside him again today. The child did not speak to him, only stood beside him a long while, then looked up at the back of his hand and brushed the powder off their own hands. The last android did not move, and he did not leave.
+At the end of his gaze, the child who had first set lines on the last android's face was hovering close by again today. The child did not speak, only stood alongside a long while, then looked up at the back of the android's hand and brushed the powder off their own hands. The last android did not move, and did not leave.
 The child did not leave either.
 
 From far off, Aka watched the two of them, slowly lowered her eyes, and opened them again.
@@ -180,4 +180,4 @@ The old Hazran man stood his plate against the wall with the seventeen lines sho
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

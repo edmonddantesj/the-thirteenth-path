@@ -25,7 +25,7 @@ Seorin shouted.
 
 The nine pressed shoulder to shoulder.
 Sion and Sern, Sern and Han Jiwoo, Han Jiwoo and Kael. Ater on the inside, the two old machines in the middle, the last android at the very back.
-His chest plate touched Han Jiwoo's back.
+The android's chest plate touched Han Jiwoo's back.
 
 The legion surged in as if it had been waiting.
 Two androids in the front row pressed onto the center line on Sion and Sern's side. Units behind them on both flanks began reading the outside on Han Jiwoo and Kael's side, prying it apart.
@@ -120,27 +120,27 @@ From either of them.
 The last android saw it.
 
 From closest of all, from behind Han Jiwoo.
-He passed Han Jiwoo and came forward, and she did not hold him back.
-When he went down on one knee before the broken machine, his shoulder axis made a sound.
-He put his hand to the sunken chest plate that had no light.
-His hand stayed there.
+Past Han Jiwoo, the android came forward, and she did not hold on.
+At the drop to one knee before the broken machine, the shoulder axis made a sound.
+A hand went to the sunken chest plate that had no light.
+The hand stayed there.
 
 One beat.
 Two.
 
-He looked at the other machine's fallen arm, at the place that arm had been pressing.
+Then the other machine's fallen arm, and the place that arm had been pressing.
 
-His hand went once to his own chest plate. Then to his own face, to where the lines were.
+The hand went once to the android's own chest plate. Then to the face, to where the lines were.
 It touched.
 
 For the first time.
 
-His fingertips were on the lines a child had drawn.
+The fingertips were on the lines a child had drawn.
 
-He slowly rose and stood facing the halted legion.
-The faceless surfaces. His optical eye looked at those surfaces, not one at a time, but all of them.
+The android slowly rose and stood facing the halted legion.
+The faceless surfaces. The optical eye looked at those surfaces, not one at a time, but all of them.
 
-And he sent out a soundless roar.
+And the android sent out a soundless roar.
 
 There was no sound, and nothing reached Sion's ears, yet the insides of his ears rang.
 Han Jiwoo's hand went to her inner pocket and pressed the fragment, and her palm was hot. Her own hand.
@@ -185,7 +185,7 @@ Seorin moved first.
 It was not nine.
 
 Six.
-And him.
+And the last android.
 
 They moved.
 
@@ -200,8 +200,8 @@ The next one was looking at the face beside it. Between them.
 
 Along the inner wall Ater kept close to, the array lines had gone dark, and there was no sequence.
 
-The last android came behind everyone, watching the shaking left by what he had sent, through the ones with light spreading on their faces.
-His shoulder axis made a sound.
+The last android came behind everyone, watching the shaking left by what had been sent, through the ones with light spreading on their faces.
+The shoulder axis made a sound.
 Han Jiwoo looked back, and the last android was there; she looked ahead again.
 
 The two broken machines lay on the corridor floor, and the androids did not step on them but went around.
@@ -232,9 +232,9 @@ Seorin steadied her breath and spoke.
 
 No one answered.
 The last android looked back once, toward where the two broken machines lay, toward where the androids were going around them.
-He touched the lines on his own face, lowered his hand, and then turned toward the door.
+A hand touched the lines on the face, came down, and then the android turned toward the door.
 
-Han Jiwoo stood beside him and looked at the knot.
+Han Jiwoo stood alongside and looked at the knot.
 One had come undone.
 She did not tie it. Not now.
 
@@ -242,4 +242,4 @@ Everyone turned toward the door.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

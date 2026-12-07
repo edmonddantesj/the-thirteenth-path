@@ -186,7 +186,7 @@ Luhai entendit ce rire, mais ne se retourna pas. Il prit une plaque et chercha o
 
 Sion regarda longtemps la scène. Sa main ne tenait pas de lame. De cette main, il souleva un débris.
 
-Le dernier androïde se tenait un peu à l'écart. L'enfant qui, avant tous les autres, avait posé des lignes sur son visage vint, hésita, puis se planta devant et leva les yeux.
+Le dernier androïde se tenait un peu à l'écart. L'enfant qui, avant tous les autres, avait posé des lignes sur ce visage vint, hésita, puis se planta devant et leva les yeux.
 
 « Toi… tu as déjà un nom ? »
 
@@ -194,7 +194,7 @@ Han Jiwoo, Aka, Luhai : quelques-uns regardèrent de ce côté.
 
 Le dernier androïde se figea sans répondre, mais l'enfant attendit.
 Lentement, le dernier androïde secoua la tête. C'était la première fois que cette tête faisait non.
-L'enfant hocha la tête et se mit à ses côtés. Sans redemander de nom. La question avait été posée une fois.
+L'enfant hocha la tête et se mit à côté. Sans redemander de nom. La question avait été posée une fois.
 
 Aka les regarda tous les deux et cligna lentement des yeux. Elle n'y alla pas ; elle regardait.
 
@@ -218,4 +218,4 @@ Le vieil homme de Hazran se tenait là avec sa plaque : seize traits, et un trai
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

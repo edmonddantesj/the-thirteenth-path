@@ -268,7 +268,7 @@ Seorin vit la pierre debout tenir sur la plaque et n'y toucha pas.
 
 La vieille machine se détacha de son pilier et fit un pas vers le secteur.
 
-Neuvième.
+Dixième.
 
 Sion compta, et Han Jiwoo aussi. Cette fois, Luhai vit trembler la surface du plus au fond.
 
@@ -282,4 +282,4 @@ La surface trembla. Sur un autre rythme que le clignotement.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -56,14 +56,14 @@ Han Jiwoo dit très bas :
 
 « Maintenant… même savoir quoi faire, ça doit être une première pour eux. »
 
-Le dernier androïde regarda les trois. Puis sa propre main, et celui qui avait la main sur le visage.
-Sa main ne monta pas jusqu'à son visage. Cela, c'était déjà fait une fois.
+Le dernier androïde regarda les trois. Celui qui regardait sa main, et celui qui avait la main sur le visage.
+La main ne monta pas jusqu'au visage. Cela, c'était déjà fait une fois.
 
 Han Jiwoo parla.
 
 « Pour toi aussi, c'était une première, hein ? »
 
-Le regard du dernier androïde descendit sur sa main. De cette main qu'il avait fermée puis rouverte, il toucha enfin les lignes de son visage.
+Le regard du dernier androïde descendit sur la main. De cette main fermée puis rouverte, l'androïde toucha enfin les lignes du visage.
 
 Une section plus bas dans l'escalier, les plaques de deux robots de Serakion effondrés gisaient au sol, et quelques androïdes s'étaient arrêtés à côté.
 Autrefois, à cette distance, l'ordre serait venu en premier ; mais personne ne bougea le premier.
@@ -179,7 +179,7 @@ Ils ne lâchaient pas. De force, maladroitement.
 
 Kael les vit, mais n'alla pas les aider, et Han Jiwoo non plus.
 
-Le dernier androïde les observa un moment. Puis, suivant l'angle selon lequel ils tiraient, sa main alla presser, à un endroit qu'ils n'avaient pas vu, un vieil axe de fixation au bas du mur.
+Le dernier androïde les observa un moment. Puis, suivant l'angle selon lequel ils tiraient, la main alla presser, à un endroit qu'ils n'avaient pas vu, un vieil axe de fixation au bas du mur.
 Toute la plaque coincée s'affaissa de biais d'un seul coup, et les mains des deux descendirent avec elle.
 Les deux regardèrent brièvement le dernier androïde. Gratitude, ou vérification.
 Le dernier androïde les regarda aussi, sans donner d'ordre, et eux n'obéirent pas.
@@ -237,4 +237,4 @@ Sans qu'elle ralentisse, ils continuaient de suivre.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

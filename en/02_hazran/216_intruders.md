@@ -124,7 +124,7 @@ Serakion stood at the very back, wordless as always.
 
 But strangely, that presence was the most reassuring right now.
 
-If danger came, the first to move would probably be him.
+If danger came, the first to move would probably be that one.
 
 But what everyone hoped was that Serakion would not have to move at all.
 
@@ -260,4 +260,4 @@ From here on, this was a stretch where they could not be wrong even once.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

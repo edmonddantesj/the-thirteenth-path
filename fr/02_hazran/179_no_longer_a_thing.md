@@ -128,7 +128,7 @@ Même pendant que les mains s'affairaient, les têtes se tournaient sans cesse d
 
 Luhai regarda le visage d'une unité ennemie tombée. Une surface lisse, sans rien. Il retourna ce visage du pied, de l'autre côté : pareil. Quand il retira son pied et regarda du côté de Han Jiwoo, il y avait des traits sur le visage de l'androïde. Il posa sa barre de fer.
 
-Le dernier androïde était toujours agenouillé, et la main de Han Jiwoo restait à côté de son visage. Aucun des deux ne bougeait.
+Le dernier androïde était toujours agenouillé, et la main de Han Jiwoo restait à côté du visage. Aucun des deux ne bougeait.
 
 C'est alors que l'enfant qui avait dit tout à l'heure « ça doit faire mal » s'approcha avec beaucoup de précaution jusqu'à côté de Han Jiwoo.
 
@@ -238,4 +238,4 @@ Han Jiwoo regarda cette main, et l'œil optique de l'androïde aussi. Tous les t
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

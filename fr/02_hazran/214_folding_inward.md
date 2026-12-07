@@ -154,7 +154,7 @@ Serakion se tenait dans l'ombre, au fond de l'entrepôt, sans un mot, comme touj
 
 Mais désormais, plus personne ne prenait ce silence pour un vide.
 
-Sern le regarda un instant, puis dit :
+Sern regarda un instant de ce côté, puis dit :
 
 « Cette présence attirera l'attention. »
 
@@ -169,7 +169,7 @@ Sern poursuivit :
 
 Seorin releva la tête.
 
-« Alors plutôt que de laisser Serakion complètement dehors, il vaut mieux forcer sa lecture à l'intérieur d'une hiérarchie. »
+« Alors plutôt que de laisser Serakion complètement dehors, mieux vaut forcer la lecture à l'intérieur d'une hiérarchie. »
 
 « Oui. »
 
@@ -256,4 +256,4 @@ Désormais, c'était le moment d'entrer.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

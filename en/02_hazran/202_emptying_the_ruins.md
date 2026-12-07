@@ -56,14 +56,14 @@ Han Jiwoo spoke very low.
 
 "Now… even knowing what to do must be a first for them."
 
-The last android looked at the three. He looked at his own hand, and at the one with its hand on its face.
-He didn't put a hand to his own face. He had done that once already.
+The last android looked at the three. Then down at one hand, and at the one with its hand on its face.
+No hand went to the face. That had been done once already.
 
 Han Jiwoo said.
 
 "It was a first for you too, wasn't it?"
 
-He looked down at his own hand. He closed it, opened it, and with that hand, only then, touched the lines on his face.
+The android looked down at that hand, closed it, opened it, and with that hand, only then, touched the lines on the face.
 
 Another section down the stairs, the plates of two fallen Serakion robots lay on the floor, and a few androids stood stopped beside them.
 At that distance, before, a command would have come first, but no one moved first.
@@ -179,10 +179,10 @@ The two didn't let go. Forcing it, clumsily.
 
 Kael saw it but didn't go to help, and Han Jiwoo didn't go either.
 
-The last android watched the two for a while. Then, following the angle they were pulling at, he pressed his hand down on an old anchoring axis at the base of the wall, in a spot the two hadn't seen.
+The last android watched the two for a while. Then, following the angle they were pulling at, a hand pressed down on an old anchoring axis at the base of the wall, in a spot the two hadn't seen.
 The whole stuck panel slid down at a slant all at once, and the hands of both came down with it.
-The two looked at him briefly. Thanks, maybe, or a check.
-He looked back at the two, but he gave no command, and they did not obey either.
+The two looked at the android briefly. Thanks, maybe, or a check.
+The android looked back at the two, but gave no command, and they did not obey either.
 The panel lay on the floor, and the three of them looked at it.
 
 Watching that, Ater spoke very low.
@@ -237,4 +237,4 @@ Even without her slowing down, the two kept following.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

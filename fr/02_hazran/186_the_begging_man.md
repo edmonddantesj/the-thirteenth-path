@@ -20,7 +20,7 @@ Sern le dit.
 
 Sion chercha la troisième jointure.
 
-Au centre de tout cela, le dernier androïde ne perçait pas de front. Ses incursions ne visaient que les unités arrêtées, et chacune s'achevait par un retour. À chaque entrée, les rangs de la Légion de Serakion se fendaient une fois ; à chaque retour, l'axe d'épaule grinçait. L'endroit du retour était toujours le même, un endroit d'où Han Jiwoo restait visible. Chaque fois que l'androïde revenait, elle disait :
+Au centre de tout cela, le dernier androïde ne perçait pas de front. Les incursions ne visaient que les unités arrêtées, et chacune s'achevait par un retour. À chaque entrée, les rangs de la Légion de Serakion se fendaient une fois ; à chaque retour, l'axe d'épaule grinçait. L'endroit du retour était toujours le même, un endroit d'où Han Jiwoo restait visible. Chaque fois que l'androïde revenait, elle disait :
 
 « Ici. »
 
@@ -226,4 +226,4 @@ Han Jiwoo regarda ces bouts de doigts propres, puis les siens, marqués de grais
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

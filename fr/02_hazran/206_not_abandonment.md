@@ -176,7 +176,7 @@ Le bout des doigts tremblait.
 Pour la première fois.
 L'enfant ne pleura pas et regarda cette main, les yeux seulement agrandis.
 
-Serakion porta le bout de ces doigts vers sa propre poitrine, les y posa, puis désigna au loin le vaisseau. Il n'y eut pas de mots.
+Serakion porta le bout de ces doigts vers la poitrine, les y posa, puis désigna au loin le vaisseau. Il n'y eut pas de mots.
 
 L'enfant suivit cette main jusqu'au vaisseau, puis revint à Serakion. Après avoir longtemps gardé les lèvres closes, l'enfant demanda, tout bas :
 
@@ -241,4 +241,4 @@ La première traversée commençait.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -113,11 +113,11 @@ He took a few steps forward and stopped, looked up at the figure and made a fist
 He struck the edge of the pedestal the figure sat on, once, with his palm, and it made a small sound, but the hall did not give that sound back.
 He looked at his palm. A curse should have come out, but it didn't.
 
-The last android stood in front of the figure for a long time with his hand on his chest plate, not moving.
-The light on his face was dimmer than a moment ago, but it hadn't gone out.
+The last android stood in front of the figure for a long time, a hand on the chest plate, not moving.
+The light on that face was dimmer than a moment ago, but it hadn't gone out.
 
-Han Jiwoo looked at his back, at the knot, at the one that had come loose.
-She didn't go to him. Not now.
+Han Jiwoo looked at that back, at the knot, at the one that had come loose.
+She didn't go over. Not now.
 
 Outside the hall, the aristocrat robots were still standing.
 The one whose finger had been trembling was still trembling.
@@ -251,22 +251,22 @@ Kael didn't ask anything more.
 While Han Jiwoo closed her eyes and opened them again, Kael let out a long breath.
 Sern closed the record panel and read the figure no further.
 
-The last android slowly lowered his hand from his chest plate.
-Then he took one step back from the figure.
-A sound came from his shoulder axis, and the hall gave it back faintly from the ceiling.
+The last android's hand slowly came down from the chest plate.
+Then one step back from the figure.
+A sound came from the shoulder axis, and the hall gave it back faintly from the ceiling.
 Kael looked up at the ceiling, then at his own palm.
 
 That one step.
 
 It was the first step anyone had taken backward in the hall.
-Han Jiwoo saw that step and went to him.
+Han Jiwoo saw that step and went over.
 She tied the loosened knot and gave it a tug, and it held.
 
 "Let's go."
 
 She said.
 
-He turned away from the figure, but the figure's head did not turn away.
+The android turned away from the figure, but the figure's head did not turn away.
 It was not a request.
 
 When Seorin walked toward the door, Sion, Sern, Kael, Ater, Han Jiwoo, and the last android followed.
@@ -275,11 +275,11 @@ Seven.
 
 The seven went out the door and between the aristocrat robots. The robots didn't move aside, and they didn't block them either.
 The seven passed between them, past the one with the trembling finger.
-Its optical eyes followed the last android, the light on his face.
+Its optical eyes followed the last android, the light on that face.
 One beat.
 They didn't turn back.
 
-The optical eyes Han Jiwoo saw were watching him, not the figure.
+The optical eyes Han Jiwoo saw were watching the android, not the figure.
 
 "That one too."
 
@@ -299,4 +299,4 @@ The door did not close. There was no one to tell it to.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

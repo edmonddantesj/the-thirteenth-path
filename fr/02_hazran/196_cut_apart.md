@@ -215,7 +215,7 @@ Ater le dit.
 
 « C'est la lumière qu'a vue Aka. »
 
-Han Jiwoo se retourna : le dernier androïde regardait aussi cette lumière, et son œil optique cligna, puis revint. Elle resserra encore une fois son nœud, qui ne s'était pas défait.
+Han Jiwoo se retourna : le dernier androïde regardait aussi cette lumière, et l'œil optique cligna, puis revint. Elle resserra encore une fois le nœud, qui ne s'était pas défait.
 
 « Pourquoi ? »
 
@@ -227,4 +227,4 @@ Seorin se mit en marche la première, et les autres la suivirent en une seule fi
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

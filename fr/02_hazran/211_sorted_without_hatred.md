@@ -224,7 +224,7 @@ Sion ne le manqua pas.
 
 Serakion marchait toujours sans un mot.
 
-Certaines personnes regardaient étrangement cette présence, mais personne ne la fixait longtemps.
+Certaines personnes regardaient étrangement cette présence, mais aucun regard ne s'y attardait longtemps.
 
 L'Empire ne comprend pas les gens finement.
 
@@ -276,4 +276,4 @@ Sern dit bas :
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

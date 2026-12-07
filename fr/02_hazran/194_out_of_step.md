@@ -18,7 +18,7 @@ C'était Sion.
 
 « Si l'androïde se montre en premier, c'est par là qu'ils commencent à attacher. Tout à l'heure, ça les obligeait à recompter. Maintenant, ils comptent ça d'abord, et ensuite ils commencent. »
 
-En entendant ces mots, le dernier androïde regarda la lumière derrière la paroi : elle s'était portée de son côté. Quand l'androïde recula d'un demi-pas, la lumière suivit aussi.
+En entendant ces mots, le dernier androïde regarda la lumière derrière la paroi : elle s'était portée de ce côté. Quand l'androïde recula d'un demi-pas, la lumière suivit aussi.
 
 Seorin poursuivit, les yeux sur la lumière qui se diffusait dans la paroi.
 
@@ -224,4 +224,4 @@ Une vieille machine envoya un bref grésillement vers le bas, mais rien ne revin
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

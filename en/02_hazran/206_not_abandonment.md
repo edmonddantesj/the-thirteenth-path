@@ -77,7 +77,7 @@ Kael said.
 
 Han Jiwoo looked at that screw too, but she did not tighten it.
 
-When Sion walked toward the ship, the last android walked beside him. The moment the last android stood before the ship, the air in the hangar trembled faintly, and he stopped and for a long while could not raise his hand, then lifted his fingertips and touched the hull.
+When Sion walked toward the ship, the last android walked beside him. The moment the last android stood before the ship, the air in the hangar trembled faintly, and the android stopped, for a long while unable to raise a hand, then lifted the fingertips and touched the hull.
 
 Deep inside the hull, threads of light slowly came alive.
 One line.
@@ -102,19 +102,19 @@ Han Jiwoo spoke quietly.
 
 "So that's why you stopped here like that."
 
-He did not take his hand off the hull, and under his hand the light brightened once.
+The hand stayed on the hull, and under it the light brightened once.
 
 "Was it like that when you first came here too?"
 
 Sion asked.
 
-He shook his head without taking his hand off the hull.
+A shake of the head, the hand still on the hull.
 
-Aka walked over and stood beside him. After standing like that for a while, she spoke low.
+Aka walked over and stood alongside. After standing like that for a while, she spoke low.
 
 "You should have a name now."
 
-As eyes gathered on him, he turned just slightly toward Aka.
+As eyes gathered there, the android turned just slightly toward Aka.
 
 Aka steadied her breath.
 
@@ -124,7 +124,7 @@ No one breathed.
 
 "Not the name that stayed a prison. A name closer to what it first meant."
 
-He stayed still for a long time: the hand on the hull, and Aka. Then, slowly, he bowed his head so slightly it could hardly be seen. Watching that bow, Han Jiwoo put her hand on the knot.
+A long stillness: the hand on the hull, and Aka. Then, slowly, a bow of the head so slight it could hardly be seen. Watching that bow, Han Jiwoo put her hand on the knot.
 Touched it. Took it away.
 
 Serakion.
@@ -163,27 +163,27 @@ The wall-side machine's optical eye came up, then went down.
 
 Small footsteps came from the edge of the hangar. The child who had first set lines on Serakion's face came over slowly after hesitating, and the adults did not step in. The woman who came with two children raised a hand and lowered it.
 
-The child looked up at him for a while.
+The child looked up at Serakion for a while.
 
 "Do you have to go?"
 
 The hangar went quiet. While Aka held her breath and Han Jiwoo lowered her head, Sion could not look away.
 
-Serakion did not move right away; he took his hand off the hull and looked at the child. As he looked toward the faces the children had drawn, toward the hands that had cleared the debris with him, his body swayed very slightly toward the lowered shoulder.
+Serakion did not move right away; the hand came off the hull, and the gaze went to the child. While it went on toward the faces the children had drawn, toward the hands that had cleared the debris together, the body swayed very slightly toward the lowered shoulder.
 
-He raised his hand slowly. It stopped near the child's head. It did not touch.
-His fingertips trembled.
+A hand rose slowly. It stopped near the child's head. It did not touch.
+The fingertips trembled.
 For the first time.
 The child did not cry, only looked at that hand, eyes wide.
 
-Serakion brought those fingertips to his own chest, rested them there, and then pointed far off, toward the ship. There were no words.
+Serakion brought those fingertips to the chest, rested them there, and then pointed far off, toward the ship. There were no words.
 
-The child's eyes followed the hand to the ship, then came back to him. After pressing their lips together for a long while, the child asked, very small.
+The child's eyes followed the hand to the ship, then came back to Serakion. After pressing their lips together for a long while, the child asked, very small.
 
 "Will you come back?"
 
 Serakion did not hesitate.
-He nodded, slowly and clearly.
+A nod, slow and clear.
 Once.
 
 The child smiled. It had been a face about to cry, but what came out first was a smile.
@@ -215,7 +215,7 @@ The machines.
 The humans.
 The androids finding their faces again.
 
-One by one, slowly. His optical eye gave each of them a beat.
+One by one, slowly. The optical eye gave each of them a beat.
 
 Beyond the hangar the ruins of the upper levels could be seen, and somewhere below them people were moving.
 Machines mending the paths.
@@ -226,7 +226,7 @@ Just before departure, Sion looked at Serakion from the foot of the ladder. The 
 
 "Go, and come back."
 
-At those short words, Serakion turned his body just slightly toward the child and paused, and his optical eye rested on the child for a beat.
+At those short words, Serakion turned just slightly toward the child and paused, and the optical eye rested on the child for a beat.
 
 Far below, from those going back to Hazran and those staying to build a base, two sounds rose together, mixed: the sound of bundles being tied and the sound of wall panels being raised.
 
@@ -234,11 +234,11 @@ The aristocrat robots opened the hangar door clumsily; it did not open on the fi
 
 The ladder.
 
-Han Jiwoo climbed first, and Serakion followed behind her. The sound from his shoulder axis went into the ship. Hearing it from the hangar floor, the child raised a hand.
+Han Jiwoo climbed first, and Serakion followed behind her. The sound from the shoulder axis went into the ship. Hearing it from the hangar floor, the child raised a hand.
 Did not wave it. Just held it up.
 
 The first sailing was beginning.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

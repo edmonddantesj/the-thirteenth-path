@@ -138,19 +138,19 @@ But no one saw that silence as empty anymore.
 
 Sern glanced that way briefly, then spoke.
 
-"He will stand out."
+"Serakion will stand out."
 
 Luhai muttered small.
 
-"He stands out even doing nothing."
+"That one stands out even doing nothing."
 
 Sern continued.
 
-"But he can be misread. As a noble's private soldier, or special guard force."
+"But a misreading is possible. As a noble's private soldier, or special guard force."
 
 Seorin raised her head.
 
-"Then rather than removing him entirely, forcing him into the hierarchy so he reads as something is better."
+"Then rather than leaving that one out entirely, it's better to force a fit into the hierarchy, something they can read."
 
 "Yes."
 
@@ -228,4 +228,4 @@ Now it was time to go inside.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

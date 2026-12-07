@@ -14,11 +14,11 @@ Seorin asked.
 
 Sern said.
 
-Han Jiwoo sat down beside the last android with her back to the wall, but he didn't sit.
+Han Jiwoo sat down beside the last android with her back to the wall, but the android didn't sit.
 
 "Sit."
 
-He sat. Folding his knees took time, and his shoulder axis made a sound meanwhile, but she didn't count the sound. Sion looked at the two of them and laid his blade across his knees.
+The android sat. Folding the knees took time, and the shoulder axis made a sound meanwhile, but she didn't count the sound. Sion looked at the two of them and laid his blade across his knees.
 
 No one rested long.
 
@@ -136,11 +136,11 @@ At the end of the communication line in back, a signal from inside wavered once,
 
 Luhai asked.
 
-"Him."
+"That one."
 
 The first said.
 
-"Their side knows that android. If he is seen, they will bind him first."
+"Their side knows that android. Once seen, that one gets bound first."
 
 Luhai spoke low.
 
@@ -212,7 +212,7 @@ The first said.
 
 "Up to the third gate. All of them together."
 
-"His shoulder?"
+"That one's shoulder?"
 
 "That did not come through."
 
@@ -253,4 +253,4 @@ The child looked at the iron bar, said nothing more, and stayed standing beside 
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

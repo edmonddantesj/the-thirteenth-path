@@ -69,9 +69,9 @@ Sern took it up and drew two lines on the record panel.
 
 Seorin nodded and summed it up, short.
 
-"Act like you're going straight at it. While it's picking what to block, he shows himself once, from the side. Then the gate counts again what it has to block. Sion goes in on that beat."
+"Act like you're going straight at it. While it's picking what to block, that one shows up once, from the side. Then the gate counts again what it has to block. Sion goes in on that beat."
 
-"What does the gate count him as?"
+"What does the gate count that one as?"
 
 Sion asked.
 
@@ -104,24 +104,24 @@ Seorin said.
 
 Sion looked at the spot five paces out, just short of the second line of boundary light.
 
-Beside Han Jiwoo, the last android heard that. His shoulder axis made a sound.
-He looked at the wall that ones like him would have passed through.
+Beside Han Jiwoo, the last android heard that. The shoulder axis made a sound.
+The android looked at the wall that others of the same kind would have passed through.
 
-Han Jiwoo looked at him.
+Han Jiwoo looked at the android.
 
 "Just be seen. Don't go in."
 
-He didn't nod. She took that as a nod.
+No nod. She took that as a nod.
 
-"Why doesn't he nod?"
+"Why doesn't that one nod?"
 
 Kael asked Han Jiwoo.
 
-"He doesn't."
+"Never does."
 
 Han Jiwoo said.
 
-"Not once. But he does what he's told."
+"Not once. But does what's asked."
 
 "That's better than nodding and not doing it."
 
@@ -172,8 +172,8 @@ Block.
 Kael didn't move while he was being counted.
 
 The last android came out from the side line. Not from the front, and not fully exposed either.
-One shoulder, the knot, the faint lines on his face.
-He stood where the gate's threads of light would reach.
+One shoulder, the knot, the faint lines on the face.
+Standing where the gate's threads of light would reach.
 
 One beat.
 
@@ -237,16 +237,16 @@ It was a phrase he had never heard before.
 Seorin came in. Then Sern, with the record panel held against his chest, then Ater, down from above, then Kael.
 The old machine from the right axis was last. Its shoulder caught on the gate, and it got in only after twisting its body.
 
-Han Jiwoo stood in front of the gate. The last android was still on the side line, holding the legion's eyes on himself.
-The optical eyes of two Serakion units were turned not toward the gate but toward him.
+Han Jiwoo stood in front of the gate. The last android was still on the side line, holding the legion's eyes there.
+The optical eyes of two Serakion units were turned not toward the gate but toward the android.
 
 "Come now."
 
 Han Jiwoo said.
 
-He came. From the side line to the gate, half a beat.
-By the time the two units' optical eyes had followed him to the gate, it was too late.
-He was in, and Han Jiwoo was in.
+The android came. From the side line to the gate, half a beat.
+By the time the two units' optical eyes had followed to the gate, it was too late.
+Both were in, the android and Han Jiwoo.
 
 Behind them the gate tried to close but didn't. The inner axle was still off, and it stayed halfway.
 
@@ -304,12 +304,12 @@ Sion looked at the gate once more too. Nothing broken, not a scratch.
 The gate stood there, wrong all on its own.
 He turned away.
 
-The last android looked at the gate. The gate ones like him would have passed through, the gate that couldn't count him.
-Han Jiwoo looked at his shoulder. The knot was still as it had been.
+The last android looked at the gate. The gate others of the same kind would have passed through, the gate that couldn't count this one.
+Han Jiwoo looked at that shoulder. The knot was still as it had been.
 
 "Let's go."
 
-He went. His shoulder axis made a sound.
+The android went. The shoulder axis made a sound.
 The corridor inside the gate didn't give the sound back. The walls swallowed it.
 
 Sern looked at the wall. It was the same as the walls below.
@@ -330,4 +330,4 @@ Sion looked up. The light on the ceiling was still far off.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

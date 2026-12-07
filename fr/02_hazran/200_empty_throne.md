@@ -199,7 +199,7 @@ Sion le demanda.
 Sion se retourna : la porte restait ouverte.
 
 Le dernier androïde s'avança jusqu'au tout premier rang, au pied de la forme, à côté d'Ater, et leva les yeux.
-Sur son visage, la trace de ce qui avait été envoyé tout à l'heure restait encore, en lumière pâle.
+Sur le visage, la trace de ce qui avait été envoyé tout à l'heure restait encore, en lumière pâle.
 Après un long moment d'immobilité, la main se leva lentement vers le visage de la forme. Sans le toucher, à une phalange près.
 Et s'arrêta.
 
@@ -316,7 +316,7 @@ Kael regarda cette tête.
 Sion se tut, et pourtant la tête de la forme resta tournée vers lui.
 Jusqu'à ce que viennent les mots suivants.
 
-Le dernier androïde baissa lentement la main et la posa sur son plastron.
+Le dernier androïde baissa lentement la main et la posa sur le plastron.
 Devant la forme, sans bouger.
 La lumière sur son visage s'éclaira un peu plus, mais le visage de la forme resta tel quel.
 Les deux se faisaient face.
@@ -324,4 +324,4 @@ Un seul des deux regardait.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

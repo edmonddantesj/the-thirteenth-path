@@ -20,29 +20,29 @@ Luhai had asked before they set out.
 
 Seorin had answered.
 
-"Put him on an axis that doesn't shake and only he shakes. Put him on one that does, and they can't tell what shook it."
+"On an axis that doesn't shake, only that one shakes. On one that does, they can't tell what shook it."
 
-Seorin didn't put him at the front; she put him in the middle of the team. One old machine ahead of him, Han Jiwoo behind, and behind her, two Hazran men. The two Hazran men each carried a piece of wall panel, less a weapon than something to block with.
+Seorin didn't put the android at the front but in the middle of the team. One old machine ahead, Han Jiwoo behind, and behind her, two Hazran men. The two Hazran men each carried a piece of wall panel, less a weapon than something to block with.
 
 The man without a younger brother shifted his grip on his panel. When his hands shook, the man beside him held up the bottom of the panel, and they carried it together.
 One beat.
 The man beside him let go. The man carried it alone. His hands didn't shake.
 
-Han Jiwoo walked right beside him.
+Han Jiwoo walked right alongside.
 
-She didn't hold him up; the whole way, she kept to a distance where one outstretched hand could reach him at once. When he staggered, her hand came up, and when he stood straight again, it came down. Three times it came up and three times it came down, and not once did it touch him. The fourth time, it stopped halfway up. He had corrected his footing himself before he could stagger.
+She didn't hold the android up; the whole way, she kept to a distance where one outstretched hand could reach at once. At a stagger, her hand came up, and when the body stood straight again, it came down. Three times it came up and three times it came down, and not once did it touch. The fourth time, it stopped halfway up. The android had corrected the footing before the stagger could come.
 
 "Good."
 
 Han Jiwoo said.
 
-He didn't answer; he looked at the foot he had corrected, and on the next step, too, he corrected it before he could stagger.
+No answer; the android looked at the corrected foot, and on the next step, too, corrected it before any stagger.
 
 The children saw them off from deeper inside until the very moment they left.
 
 Before the last android turned away, one child waved a hand, very small. The hand that had only been held up waved this time.
 
-He looked at that hand for a long while, then let his optical eye flicker, ever so slightly.
+The android looked at that hand for a long while, then let the optical eye flicker, ever so slightly.
 
 As the child lowered the hand, the child beside them took it. A Hazran woman put her arms around both their shoulders and turned them inward, but even as the child was turned, their head craned back. Aka stood in front of the child and blocked the view. When the child craned to the side, Aka moved to that side.
 The child didn't give up. Neither did Aka.
@@ -53,7 +53,7 @@ The gray route of the old layer was quieter than before.
 Three kinds of footsteps.
 Human.
 Machine.
-Him.
+That one.
 
 The walls gave all three back.
 
@@ -123,19 +123,19 @@ At the third fork, the two old machines split off. Before they parted, they look
 
 What remained was Seorin, Sion and Sern, and Han Jiwoo's team.
 
-The last android was still not whole. His stride was ever so slightly slow, and the shoulder axis they had fixed made a sound once every ten steps. Each time it did, Han Jiwoo's hand came up, and each time the raised hand came down, she looked at it.
+The last android was still not whole. The stride was ever so slightly slow, and the shoulder axis they had fixed made a sound once every ten steps. Each time it did, Han Jiwoo's hand came up, and each time the raised hand came down, she looked at it.
 
-He did not stop. Without taking his optical eye off the back of the one ahead, at each fork he turned toward the side Seorin's finger pointed before the one ahead did. The old machine in front noticed and quickened its pace.
+There was no stopping. Without taking the optical eye off the back of the one ahead, at each fork the android turned toward the side Seorin's finger pointed before the one ahead did. The old machine in front noticed and quickened its pace.
 
 Seeing that, Han Jiwoo realized her own feet were a beat late, and she quickened them.
 
 "You turned first."
 
-She said to him.
+She said to the android.
 
 "Before Seorin's finger."
 
-He didn't answer; he looked at the back of the one ahead. At the next fork he turned half a step early again, and Han Jiwoo saw that half step.
+No answer; the gaze stayed on the back of the one ahead. At the next fork the android turned half a step early again, and Han Jiwoo saw that half step.
 
 The corridor lights dimmed once and came back. Serakion's lights were lights that never dimmed. Sern raised his head and wrote something brief on the record panel, and even then Seorin didn't slow her pace.
 
@@ -202,7 +202,7 @@ Han Jiwoo's hand came up.
 
 This time it didn't come down.
 
-Her hand landed on his shoulder, on the knots. He did not stop. Her hand went forward with that shoulder.
+Her hand landed on the android's shoulder, on the knots. No stopping. Her hand went forward with that shoulder.
 
 One step.
 
@@ -210,4 +210,4 @@ She let go.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

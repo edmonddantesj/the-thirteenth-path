@@ -140,7 +140,7 @@ Tous s'arrêtèrent en même temps.
 
 Serakion se tenait vers l'arrière, sans un mot.
 
-Pourtant, sa présence avait maintenant quelque chose d'étrangement rassurant.
+Pourtant, cette présence avait maintenant quelque chose d'étrangement rassurant.
 
 S'il y avait danger, c'est sans doute de ce côté que viendrait le premier mouvement.
 
@@ -284,4 +284,4 @@ Mais Sion le sut.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

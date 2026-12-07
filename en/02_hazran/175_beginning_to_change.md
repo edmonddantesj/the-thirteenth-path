@@ -10,11 +10,11 @@ The children's crying stopped for a moment. One child only breathed, mouth open.
 
 The last android was still standing in front of the children.
 
-His body was already broken in many places. One leg couldn't hold its axis, his shoulder was half ripped away, and the short mouth line on his face kept going dark and coming back.
+The body was already broken in many places. One leg couldn't hold its axis, a shoulder was half ripped away, and the short mouth line on the face kept going dark and coming back.
 
 That body stood. A knee buckled once and straightened again. It stayed straight.
 
-When he pushed an enemy unit that had fallen at his feet off to the edge of the passage with his foot, the floor between the children and him was clear. He stood again in the middle of the floor he had cleared.
+When an enemy unit that had fallen underfoot was pushed off to the edge of the passage with one foot, the floor between the children and the android was clear. The android stood again in the middle of the cleared floor.
 
 On the rear line, Seorin spoke.
 
@@ -42,15 +42,15 @@ Sion held his breath.
 
 The last android moved in a slightly different way.
 
-He did not take them head-on, as before. He turned his body halfway and let the first unit pushing in slide past to the side. While that unit slammed its shoulder into the wall behind him and stopped, he put his hand between the neck and shoulder of the second unit behind it and cut it off in one move.
+Not head-on, as before. A half turn of the body let the first unit pushing in slide past to the side. While that unit slammed its shoulder into the wall behind and stopped, the android's hand went between the neck and shoulder of the second unit behind it and cut it off in one move.
 
-Before the cut unit had fallen, he had already turned toward the first unit stuck in the wall. He broke its knee with his foot. There was no gap between the two movements.
+Before the cut unit had fallen, the android had already turned toward the first unit stuck in the wall. A foot broke its knee. There was no gap between the two movements.
 
-When he pushed the two fallen ones to the edge of the passage as well, they piled on top of the one he had pushed earlier.
+When the two fallen ones were pushed to the edge of the passage as well, they piled on top of the one pushed there earlier.
 
 The moment Ater saw it, he spoke very low.
 
-"He is changing."
+"That one is changing."
 
 Sern said nothing. The hand holding the record panel stopped for a moment, then wrote one short line. After writing it he glanced up at Ater once, but Ater was watching the mouth.
 
@@ -74,7 +74,7 @@ Han Jiwoo kept her hand on the back of the child she was holding and watched the
 
 A child spoke through sobs.
 
-"He's all alone…"
+"That one's all alone…"
 
 A Hazran woman started to cover the child's mouth with her hand, then stopped, and instead held the child deeper in her arms.
 
@@ -86,17 +86,17 @@ The woman said it into the top of the child's head.
 
 The child lifted their face from the woman's chest and looked over there again. The woman did not turn the child away.
 
-He was alone.
+Alone.
 
-A moment ago there had been different faces beside him, each fighting in its own way, and now every one of those places was empty. One body stood in front of that empty width. The width was wider than the body. He picked the middle of that width and stood there.
+A moment ago there had been different faces alongside, each fighting in its own way, and now every one of those places was empty. One body stood in front of that empty width. The width was wider than the body. The middle of that width was where the android chose to stand.
 
 One of the old machines spoke from behind, very low.
 
-"He does not step back."
+"That one does not step back."
 
 Having said it, the machine took a step forward, but the other machine beside it raised an arm to stop it. Stopped, both of them watched the battle. The arm that stopped it did not come down, and the stopped machine did not push against it.
 
-The last android had not once shown his back. Even when he looked behind him, his body stayed facing forward; only his head turned, and turned back.
+The last android never once turned away. Even when looking behind, the body stayed facing forward; only the head turned, and turned back.
 
 This time two Serakion units came in at once, from left and right.
 
@@ -105,13 +105,13 @@ Sern spoke.
 "Left and right."
 
 The last android did not cut one side down first.
-He stepped back one pace. The foot he stepped back with landed on a shard on the floor, and it made a sound.
+Instead, one pace back. The foot that stepped back landed on a shard on the floor, and it made a sound.
 The space between the two closed.
-At the moment the two were closest, he turned his body in one motion and made them crash into each other.
+At the moment the two were closest, one turn of the body made them crash into each other.
 
-The collision rang out loud. One's neck snapped, and the other's inner frame burst. Shards of the burst frame grazed the side of his face and left a scratch right beside the mouth line on his face.
+The collision rang out loud. One's neck snapped, and the other's inner frame burst. Shards of the burst frame grazed the side of the android's face and left a scratch right beside the mouth line.
 
-The last android was not unharmed either. The recoil wrenched what was left of his shoulder axis completely out of true, and one of his optical eyes went dark for an instant, then came back on. After it came on, the focus returned a beat late. Where the refocused optical eye went first was not the mouth but the children, and only after that did it go back to the mouth.
+The last android was not unharmed either. The recoil wrenched what was left of the shoulder axis completely out of true, and one of the optical eyes went dark for an instant, then came back on. After it came on, the focus returned a beat late. Where the refocused optical eye went first was not the mouth but the children, and only after that did it go back to the mouth.
 
 The children caught their breath all at once.
 
@@ -133,7 +133,7 @@ When Han Jiwoo's foot came back half a step, Seorin's arm came down. The hand th
 
 The last android faced forward again.
 
-The arm on the side of the twisted shoulder hung loose. He did not use that arm; he took the next unit with the other arm and his torso. When the loose arm swung with the impact, he twisted his body the other way so that the swinging arm would not fall back toward the children behind him.
+The arm on the side of the twisted shoulder hung loose. That arm went unused; the next unit was taken with the other arm and the torso. When the loose arm swung with the impact, the android twisted the other way so that the swinging arm would not fall back toward the children behind.
 
 Luhai saw it and started to say something, then closed his mouth. He breathed in with his mouth shut, then picked up a piece of wall panel from the floor. He did not throw it, only held it.
 
@@ -141,7 +141,7 @@ On the old machines' side, no one spoke. Even after the arm that had stopped it 
 
 The Serakion legion kept coming in.
 
-When the next two units entered the mouth of the route, the last android had already set his body. It was not the stance he had used to let the first two slide past, nor the stance that had made the second two crash into each other.
+When the next two units entered the mouth of the route, the last android was already set. It was not the stance that had let the first two slide past, nor the stance that had made the second two crash into each other.
 
 This was the third.
 
@@ -163,8 +163,8 @@ Sion was watching the people. The man whose sleeve Sion had caught earlier was s
 
 On the last android's face the short mouth line went dark once.
 Then it came on.
-With that face, he met the next two.
+With that face, the android met the next two.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -199,8 +199,8 @@ Sion asked.
 Sion looked back at the door; it was still open.
 
 The last android walked out to the very front, below the figure, beside Ater, and looked up.
-On his face, the trace of what he had sent earlier still remained as a faint light.
-For a while he did not move; then he slowly raised a hand toward the figure's face, not close enough to touch, a knuckle's width short.
+On that face, the trace of what had been sent earlier still remained as a faint light.
+For a while the android did not move; then a hand slowly rose toward the figure's face, not close enough to touch, a knuckle's width short.
 It stopped.
 
 Han Jiwoo looked at that hand.
@@ -210,28 +210,28 @@ The same distance.
 The figure did not respond to the hand. Its head did not turn toward it.
 It was not a request.
 
-His hand stayed there.
+The hand stayed there.
 
 One beat.
 Two.
 Three.
 
-There was no warmth. He knew it, and still he did not withdraw his hand.
+There was no warmth. That was known, and still the hand did not withdraw.
 
 Four.
 
-Han Jiwoo stood beside him.
+Han Jiwoo stood alongside.
 
 "There's nothing there."
 
 She said.
 
-He did not withdraw his hand.
+The hand did not withdraw.
 
 Five.
 
-He reached a little farther and stopped half a knuckle short.
-The figure did not respond, but he left his hand there.
+The hand reached a little farther and stopped half a knuckle short.
+The figure did not respond, but the hand stayed there.
 
 Sion watched that hand, then lowered his head. He had no shadow on the floor.
 The light came from every side, and there was no room for a shadow.
@@ -251,7 +251,7 @@ While Sern could say nothing at all, Han Jiwoo bit her lip until it bled.
 Kael stood below the structure and could not look away.
 Ater looked at the figure's transparent fingertips, then at his own. Calluses had set in where he had gripped his blade.
 
-The last android still had his hand raised.
+The last android's hand was still raised.
 
 From behind, beyond the door, from below, sounds came up like a late wave.
 Feet stopping, hands bracing on walls, the small sound of metal scraping metal.
@@ -316,12 +316,12 @@ Kael looked at that head.
 Sion closed his mouth, yet the figure's head stayed turned toward him.
 Until the next words came.
 
-The last android slowly lowered his hand and rested it on his own chest plate.
-In front of the figure, he did not move.
-The light on his face grew a little brighter, but the figure's face stayed the same.
+The last android's hand slowly came down and rested on the chest plate.
+In front of the figure, the android did not move.
+The light on that face grew a little brighter, but the figure's face stayed the same.
 The two faced each other.
 Only one of them was looking.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -30,7 +30,7 @@ L'homme d'à côté retira la main. L'homme le porta seul. Rien ne trembla.
 
 Han Jiwoo marchait juste à côté de l'androïde.
 
-Sans le soutenir, elle garda jusqu'au bout une distance où sa main, tendue, l'aurait atteint aussitôt. Quand l'androïde vacillait, la main montait ; quand l'androïde se redressait, elle redescendait. Trois fois elle monta, trois fois elle redescendit, sans jamais toucher. La quatrième fois, elle s'arrêta en montant : avant même de vaciller, l'androïde avait corrigé son pas de lui-même.
+Sans le soutenir, elle garda jusqu'au bout une distance où sa main, tendue, l'aurait atteint aussitôt. Quand l'androïde vacillait, la main montait ; quand l'androïde se redressait, elle redescendait. Trois fois elle monta, trois fois elle redescendit, sans jamais toucher. La quatrième fois, elle s'arrêta en montant : avant même de vaciller, l'androïde avait déjà corrigé le pas, tout seul.
 
 « Tu t'en sors bien. »
 
@@ -42,7 +42,7 @@ Les enfants les regardèrent partir depuis l'intérieur jusqu'au dernier moment.
 
 Avant que le dernier androïde ne se retourne, un enfant agita très faiblement la main. Cette main qui, l'autre fois, était seulement restée levée, cette fois s'agitait.
 
-L'androïde regarda longtemps cette main, puis fit trembler très légèrement son œil optique.
+L'androïde regarda longtemps cette main, puis fit trembler très légèrement l'œil optique.
 
 Quand l'enfant baissa la main, l'enfant d'à côté la prit. La femme de Hazran entoura leurs épaules et les tourna vers l'intérieur, mais l'enfant, tout en se laissant tourner, tordait la tête vers l'arrière. Aka se plaça devant pour lui masquer la vue. Quand l'enfant pencha la tête de côté, Aka se décala de côté.
 L'enfant n'abandonna pas. Aka non plus.
@@ -123,7 +123,7 @@ Au troisième embranchement, les deux vieilles machines se séparèrent. Avant d
 
 Il restait Seorin, Sion, Sern et le groupe de Han Jiwoo.
 
-Le dernier androïde n'était toujours pas entier. Sa marche était très légèrement lente, et l'axe d'épaule fixé émettait un bruit tous les dix pas. Chaque fois que ce bruit se faisait entendre, la main de Han Jiwoo montait, et chaque fois qu'elle redescendait, Han Jiwoo regardait sa propre main.
+Le dernier androïde n'était toujours pas entier. La marche était très légèrement lente, et l'axe d'épaule fixé émettait un bruit tous les dix pas. Chaque fois que ce bruit se faisait entendre, la main de Han Jiwoo montait, et chaque fois qu'elle redescendait, Han Jiwoo regardait sa propre main.
 
 L'androïde ne s'arrêta pas. Sans détacher l'œil optique du dos placé devant, à l'embranchement, l'androïde pivota du côté indiqué par le doigt de Seorin, avant même celui qui marchait devant. La vieille machine de tête le remarqua et pressa le pas.
 
@@ -210,4 +210,4 @@ Elle lâcha.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
