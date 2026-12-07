@@ -18,7 +18,7 @@ Nadie habló primero.
 
 En medio de ese silencio, el último androide seguía allí, con una rodilla en el suelo.
 
-No había caído del todo, pero tampoco se levantaba. El eje del hombro que le quedaba estaba muy torcido, y uno de los ojos ópticos, sin luz, solo vacilaba a ratos. El trazo de la boca corta en la cara pasaba más tiempo apagado que encendido.
+No había caído del todo, pero tampoco se levantaba. El eje del hombro que le quedaba estaba muy torcido, uno de los ojos ópticos seguía apagado y el otro solo vacilaba a ratos. El trazo de la boca corta en la cara pasaba más tiempo apagado que encendido.
 
 La mano apoyada en el suelo seguía agarrando la esquirla. La esquirla se partió dentro de la mano con un ruido pequeño, pero la mano no se abrió. Seguía agarrando lo roto.
 

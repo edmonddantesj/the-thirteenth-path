@@ -149,7 +149,7 @@ Entonces el último androide miró atrás muy brevemente.
 
 Al final de esa mirada estaban un niño que lloraba y Han Jiwoo, que, aun con el niño en brazos, mantenía la cabeza alta hasta el final.
 
-Esa pausa fue más larga que la primera. Al principio solo el ojo óptico había ido y vuelto; esta vez se volvió la cabeza, y así vuelta se quedó un compás.
+Esa pausa fue más larga que la de antes. Antes solo el ojo óptico había ido y vuelto; esta vez se volvió la cabeza, y así vuelta se quedó un compás.
 
 Han Jiwoo recibió esa mirada. No soltó al niño que tenía en brazos. No asintió ni levantó la mano. No apartó los ojos.
 

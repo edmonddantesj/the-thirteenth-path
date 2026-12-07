@@ -30,7 +30,7 @@ Les questions portèrent sur le vaisseau avant de porter sur les noms ou les ori
 
 « Les surfaces de jonction de votre coque présentent de nombreuses traces de corrections manuelles non standard. »
 
-L'une des machines de tête le dit d'une voix très douce.
+La machine de tête le dit d'une voix très douce.
 
 « C'est intéressant. »
 
@@ -258,4 +258,4 @@ Dehors, les six machines regardaient.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

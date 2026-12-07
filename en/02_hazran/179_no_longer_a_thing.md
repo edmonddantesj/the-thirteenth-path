@@ -18,7 +18,7 @@ No one spoke first.
 
 In the middle of that quiet, the last android stayed in place, one knee on the floor.
 
-Not all the way down, not standing either. What was left of the shoulder axis was badly twisted, and one optical eye, its light gone, wavered only now and then. The short mouth line on the face spent longer off than on.
+Not all the way down, not standing either. What was left of the shoulder axis was badly twisted, one optical eye stayed off, and the other wavered only now and then. The short mouth line on the face spent longer off than on.
 
 The hand braced on the floor still gripped a shard. The shard cracked in that grip with a small sound, but the hand did not open and kept holding the broken pieces.
 

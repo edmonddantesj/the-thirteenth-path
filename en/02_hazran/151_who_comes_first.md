@@ -16,7 +16,7 @@ Kael shook his head.
 
 "Late."
 
-Ater's face went stiff, but the voice that came next held no feeling.
+Ater's face went stiff, but Kael's voice, as it went on, held no feeling.
 
 "If you're late, it isn't confusion, it's suspicion. It has to look natural."
 
@@ -295,4 +295,4 @@ While the yellow lamp flickered, Luhai went and sat down beside the children. He
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

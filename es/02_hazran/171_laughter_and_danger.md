@@ -102,7 +102,7 @@ Ater habló muy bajo.
 
 Sern respondió en voz baja.
 
-—Sí. Aunque recibieron la misma cara, no la miran del mismo modo.
+—Sí. Aunque todos recibieron una cara, no la miran del mismo modo.
 
 Luhai murmuró, todavía con cara de no poder creerlo.
 

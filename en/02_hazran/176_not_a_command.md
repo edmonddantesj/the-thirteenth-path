@@ -149,7 +149,7 @@ Just then, the last android looked back, very briefly.
 
 At the end of that look were one crying child and Han Jiwoo, holding the child and still keeping her head up.
 
-That pause was longer than the first. At first only the optical eyes had gone back and returned; this time the head turned, and stayed turned for one beat.
+That pause was longer than the one before. Earlier, only the optical eyes had gone back and returned; this time the head turned, and stayed turned for one beat.
 
 Han Jiwoo met that look. She didn't let go of the child in her arms. She didn't nod, or raise a hand. She didn't look away.
 

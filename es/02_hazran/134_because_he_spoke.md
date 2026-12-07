@@ -8,7 +8,7 @@ El hombre joven que había estado apoyado en la pared todavía no tenía buena c
 
 La mujer que casi se había desplomado junto a los niños había cerrado los ojos un rato, aunque fuera poco, y se había vuelto a levantar para doblar telas. Las manos que se abrían y se cerraban no temblaban. A su lado estaba sentada la mujer del rostro cansado, con uno de los niños en el regazo.
 
-La máquina que había vacilado mientras ordenaba señales tenía uno de los ojos ópticos abierto y recibía en la rodilla la mano de otra máquina. Era mantenimiento, pero aun mientras se lo hacían iba pasando la pantalla con la otra mano.
+La máquina que había vacilado mientras ordenaba señales tenía uno de los ojos ópticos abierto y recibía la mano de otra máquina. Era mantenimiento, pero aun mientras se lo hacían iba pasando la pantalla con la otra mano.
 
 La máquina de la articulación descolocada estaba de pie delante de Han Jiwoo. Han Jiwoo, en cuclillas, le estaba abriendo la rodilla cuyo eje se había salido media falange.
 

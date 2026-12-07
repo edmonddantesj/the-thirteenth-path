@@ -226,7 +226,7 @@ Only when Sern had written all of it down did he look up.
 
 Sern said.
 
-"From above. Since the three of them went up and came back down."
+"From above. Since the five of them went up and came back down."
 
 "Were we spotted?"
 
@@ -332,4 +332,4 @@ Even while the yellow lamp flickered, Sern was not counting; he was writing.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
