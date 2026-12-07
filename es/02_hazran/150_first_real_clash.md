@@ -226,7 +226,7 @@ Sern no levantó la cabeza hasta haber anotado todas esas palabras.
 
 Lo dijo él.
 
-—Vienen de arriba. Desde que los tres subieron y volvieron a bajar.
+—Vienen de arriba. Desde que los cinco subieron y volvieron a bajar.
 
 —¿Nos descubrieron?
 

@@ -16,7 +16,7 @@ Kael negó con la cabeza.
 
 —Llegas tarde.
 
-El rostro de Ater se endureció, pero en la voz que siguió no había emoción.
+El rostro de Ater se endureció, pero en la voz con que Kael siguió no había emoción.
 
 —Si llegas tarde, no es confusión, es sospecha. Tiene que parecer natural.
 

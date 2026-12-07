@@ -149,7 +149,7 @@ Ater répondit sans lâcher la plaque. Sern leva le panneau d'enregistrement et 
 
 Au bout de ce regard se trouvaient un enfant en larmes et Han Jiwoo qui, tout en serrant l'enfant contre elle, gardait la tête levée jusqu'au bout.
 
-L'arrêt fut plus long qu'au début. Au début, seul l'œil optique était allé et revenu ; cette fois, la tête s'était tournée, et était restée tournée un temps.
+L'arrêt fut plus long que tout à l'heure. Tout à l'heure, seul l'œil optique était allé et revenu ; cette fois, la tête s'était tournée, et était restée tournée un temps.
 
 Han Jiwoo reçut ce regard. Elle ne lâcha pas l'enfant qu'elle tenait. Elle n'acquiesça pas, ne leva pas la main. Elle ne détourna pas les yeux.
 

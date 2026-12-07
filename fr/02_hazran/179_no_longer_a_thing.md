@@ -18,7 +18,7 @@ Personne ne parla le premier.
 
 Au milieu de ce silence, le dernier androïde restait là, un genou au sol.
 
-Ni complètement effondré, ni relevé. L'axe d'épaule restant était gravement tordu, et l'œil optique éteint, privé de lumière, ne frémissait plus que par intermittence. Le trait de la bouche courte, sur le visage, restait plus longtemps éteint qu'allumé.
+Ni complètement effondré, ni relevé. L'axe d'épaule restant était gravement tordu, un œil optique restait éteint et l'autre ne frémissait plus que par intermittence. Le trait de la bouche courte, sur le visage, restait plus longtemps éteint qu'allumé.
 
 La main posée au sol serrait toujours l'éclat. L'éclat se brisa dans la main avec un petit bruit, mais la main ne s'ouvrit pas. Les doigts serraient ce qui s'était brisé.
 

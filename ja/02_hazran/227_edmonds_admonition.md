@@ -1,4 +1,4 @@
-# EP227. EDMONDS ADMONITION
+# EP227. EDMOND'S ADMONITION
 
 ## 第二百二十七話　幼きエドモンドの諫言
 
@@ -343,4 +343,4 @@
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>閲覧とリンク共有のみ許可されています。複製、再配布、翻案、商用利用、AI/ML の学習・データセット作成・モデル構築への利用は、明示的な書面による許可なく禁止されています。詳しくは <a href="../../COPYRIGHT.md">COPYRIGHT.md</a> をご確認ください。</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>閲覧とリンク共有のみ許可されています。複製、再配布、翻案、商用利用、AI/ML の学習・データセット作成・モデル構築への利用は、明示的な書面による許可なく禁止されています。詳しくは <a href="../COPYRIGHT.md">COPYRIGHT.md</a> をご確認ください。</sub>

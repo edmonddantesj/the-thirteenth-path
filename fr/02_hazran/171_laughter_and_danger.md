@@ -102,7 +102,7 @@ Ater dit très bas :
 
 Sern enchaîna doucement :
 
-« Oui. Ils ont reçu le même visage, et pourtant ils ne le regardent pas de la même façon. »
+« Oui. Ils ont tous reçu un visage, et pourtant ils ne le regardent pas de la même façon. »
 
 Luhai, l'air de peiner encore à y croire, murmura :
 
@@ -176,4 +176,4 @@ L'air à l'intérieur du secteur se refroidit encore une fois. Le morceau de tis
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

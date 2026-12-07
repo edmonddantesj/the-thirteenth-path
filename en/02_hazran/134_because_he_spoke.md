@@ -8,7 +8,7 @@ The young man who had leaned against the wall still didn't look well, but the pe
 
 The woman who had nearly collapsed by the children had caught a little sleep, however short, and was up again, folding cloth. Her hands opened and closed and didn't shake. The tired-faced woman sat beside her, with one of the children on her lap.
 
-The machine that had faltered while sorting signals had one optical eye opened up and another machine's hand on its knee. It was maintenance, and even while being serviced, it paged through a screen with its other hand.
+The machine that had faltered while sorting signals had one optical eye opened up and was under another machine's hand. It was maintenance, and even while being serviced, it paged through a screen with its other hand.
 
 The machine whose joint had slipped stood in front of Han Jiwoo. Han Jiwoo was crouched, opening up the knee whose axis had been half a knuckle out.
 
@@ -248,4 +248,4 @@ Sion walked that way.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

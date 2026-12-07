@@ -799,7 +799,7 @@ Each language directory is organized by arc:
 - [第二百二十四話　待つ者の敷居](ja/02_hazran/224_waiting_ones_door.md)
 - [第二百二十五話　扉が開く](ja/02_hazran/225_door_opened.md)
 - [EP226. NAMES RETURNED](ja/02_hazran/226_names_returned.md)
-- [EP227. EDMONDS ADMONITION](ja/02_hazran/227_edmonds_admonition.md)
+- [EP227. EDMOND'S ADMONITION](ja/02_hazran/227_edmonds_admonition.md)
 - [EP228. SEALING THE SENTENCE](ja/02_hazran/228_sealing_the_sentence.md)
 - [EP229. RECORDS FIRST PRISON](ja/02_hazran/229_records_first_prison.md)
 - [EP230. BURIED NOT DELETED](ja/02_hazran/230_buried_not_deleted.md)
