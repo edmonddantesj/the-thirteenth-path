@@ -238,3 +238,4 @@ Chapitres publics actuels :
 - [Chapitre 228 — Sceller la sentence](02_hazran/228_sealing_the_sentence.md)
 - [Chapitre 229 — La première prison des archives](02_hazran/229_records_first_prison.md)
 - [Chapitre 230 — Enfoui, pas effacé](02_hazran/230_buried_not_deleted.md)
+- [Chapitre 231 — Le même passé](02_hazran/231_same_past.md)

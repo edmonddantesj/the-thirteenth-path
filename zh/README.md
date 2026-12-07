@@ -238,3 +238,4 @@
 - [第二百二十八章 孩子的过激之言](02_hazran/228_sealing_the_sentence.md)
 - [第二百二十九章 记录的第一间封存室](02_hazran/229_records_first_prison.md)
 - [第二百三十章 留存着埋下的方式](02_hazran/230_buried_not_deleted.md)
+- [第二百三十一章 看见同一段过去的人们](02_hazran/231_same_past.md)

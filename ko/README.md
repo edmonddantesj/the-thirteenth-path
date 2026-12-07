@@ -239,3 +239,4 @@
 - [228화. 아이의 과언](02_hazran/228_sealing_the_sentence.md)
 - [229화. 기록의 첫 감옥](02_hazran/229_records_first_prison.md)
 - [230화. 남긴 채 묻는 방식](02_hazran/230_buried_not_deleted.md)
+- [231화. 같은 과거를 본 사람들](02_hazran/231_same_past.md)
