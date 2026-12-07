@@ -238,3 +238,4 @@ Current public English release:
 - [Episode 228. Sealing the Sentence](02_hazran/228_sealing_the_sentence.md)
 - [Episode 229. Record's First Prison](02_hazran/229_records_first_prison.md)
 - [Episode 230. Buried, Not Deleted](02_hazran/230_buried_not_deleted.md)
+- [Episode 231. Same Past](02_hazran/231_same_past.md)

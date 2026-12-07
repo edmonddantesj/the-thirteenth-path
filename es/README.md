@@ -234,3 +234,4 @@ Capítulos públicos actuales:
 - [Capítulo 228 — Las palabras desmedidas de un niño](02_hazran/228_sealing_the_sentence.md)
 - [Capítulo 229 — La primera prisión del registro](02_hazran/229_records_first_prison.md)
 - [Capítulo 230 — Enterrar sin borrar](02_hazran/230_buried_not_deleted.md)
+- [Capítulo 231 — Los que vieron el mismo pasado](02_hazran/231_same_past.md)

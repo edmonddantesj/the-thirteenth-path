@@ -327,6 +327,7 @@ Each language directory is organized by arc:
 - [228. 아이의 과언](ko/02_hazran/228_sealing_the_sentence.md)
 - [229. 기록의 첫 감옥](ko/02_hazran/229_records_first_prison.md)
 - [230. 남긴 채 묻는 방식](ko/02_hazran/230_buried_not_deleted.md)
+- [231. 같은 과거를 본 사람들](ko/02_hazran/231_same_past.md)
 
 ### English
 
@@ -564,6 +565,7 @@ Each language directory is organized by arc:
 - [228. Sealing the Sentence](en/02_hazran/228_sealing_the_sentence.md)
 - [229. Record's First Prison](en/02_hazran/229_records_first_prison.md)
 - [230. Buried, Not Deleted](en/02_hazran/230_buried_not_deleted.md)
+- [231. Same Past](en/02_hazran/231_same_past.md)
 
 ### Japanese
 
@@ -801,6 +803,7 @@ Each language directory is organized by arc:
 - [EP228. SEALING THE SENTENCE](ja/02_hazran/228_sealing_the_sentence.md)
 - [EP229. RECORDS FIRST PRISON](ja/02_hazran/229_records_first_prison.md)
 - [EP230. BURIED NOT DELETED](ja/02_hazran/230_buried_not_deleted.md)
+- [EP231. SAME PAST](ja/02_hazran/231_same_past.md)
 
 ### Chinese
 
@@ -1038,6 +1041,7 @@ Each language directory is organized by arc:
 - [第二百二十八章 孩子的过激之言](zh/02_hazran/228_sealing_the_sentence.md)
 - [第二百二十九章 记录的第一间封存室](zh/02_hazran/229_records_first_prison.md)
 - [第二百三十章 留存着埋下的方式](zh/02_hazran/230_buried_not_deleted.md)
+- [第二百三十一章 看见同一段过去的人们](zh/02_hazran/231_same_past.md)
 
 ### French
 
@@ -1275,6 +1279,7 @@ Each language directory is organized by arc:
 - [Chapitre 228 — Sceller la sentence](fr/02_hazran/228_sealing_the_sentence.md)
 - [Chapitre 229 — La première prison des archives](fr/02_hazran/229_records_first_prison.md)
 - [Chapitre 230 — Enfoui, pas effacé](fr/02_hazran/230_buried_not_deleted.md)
+- [Chapitre 231 — Le même passé](fr/02_hazran/231_same_past.md)
 
 ### Spanish
 
@@ -1512,7 +1517,8 @@ Each language directory is organized by arc:
 - [Capítulo 228 — Las palabras desmedidas de un niño](es/02_hazran/228_sealing_the_sentence.md)
 - [Capítulo 229 — La primera prisión del registro](es/02_hazran/229_records_first_prison.md)
 - [Capítulo 230 — Enterrar sin borrar](es/02_hazran/230_buried_not_deleted.md)
+- [Capítulo 231 — Los que vieron el mismo pasado](es/02_hazran/231_same_past.md)
 
 ## Status
 
-Public archive currently published through Episode 230 in Korean, Episode 230 in English, Episode 230 in Japanese, Episode 230 in French, Episode 230 in Chinese (Simplified), and Episode 230 in Spanish.
+Public archive currently published through Episode 231 in Korean, Episode 231 in English, Episode 231 in Japanese, Episode 231 in French, Episode 231 in Chinese (Simplified), and Episode 231 in Spanish.
