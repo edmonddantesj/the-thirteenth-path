@@ -268,7 +268,7 @@ Seorin vio que la piedra que había puesto de pie en la placa seguía en pie, y 
 
 La máquina vieja despegó el cuerpo del pilar y dio un paso hacia el sector.
 
-La novena.
+La décima.
 
 Sion contó, y Han Jiwoo también contó. Esta vez Luhai vio temblar la superficie del androide del fondo.
 
