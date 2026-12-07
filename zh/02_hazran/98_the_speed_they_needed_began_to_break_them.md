@@ -18,7 +18,7 @@
 
 “说了。”
 
-希昂想反驳，又作罢了。她说得对。这条队列现在能省时间的地方，只有那里。
+希昂想反驳，又作罢了。这条队列现在能省时间的地方，只有那里。
 
 “去掉两步会怎么样？”
 
@@ -345,4 +345,4 @@
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>

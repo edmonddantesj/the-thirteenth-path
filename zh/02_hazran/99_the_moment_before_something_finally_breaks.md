@@ -1,6 +1,6 @@
 # 第九十九章 某物终于折断前的一瞬
 
-在记数板上那道短短的刻痕旁边，希昂划下了第五道。
+希昂看着记数板上那道短短的刻痕。
 
 一个小时到了。
 
@@ -339,4 +339,4 @@
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>

@@ -203,17 +203,6 @@
 
 韩智宇短短地吐了口气，又把手放了下去。
 
-话不多。可两人都明白。
-
-外面不管谁买了什么回来，
-谁打听到什么消息回来，
-谁怎么看了哈兹兰再回来，
-最后在这里侧重新接起来的时候，所有东西都会再被检验一次。
-
-哈兹兰给每个人看的东西都不一样。
-
-可那些各不相同的碎片，奇怪地，正一点一点地朝着救活同一艘船的方向聚拢。
-
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>

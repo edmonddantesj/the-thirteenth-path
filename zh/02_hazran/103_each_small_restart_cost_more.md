@@ -38,7 +38,7 @@
 
 “来了一看，是四个。”
 
-希昂想问问这几天是怎么过的，话到嘴边又咽了回去。问了他就会答，答要花时间。
+希昂想问问那边是怎么过的，话到嘴边又咽了回去。问了他就会答，答要花时间。
 
 板子边上撕裂了。从角上往里裂开长长一道，每压一下，裂口就又张开一点。
 
@@ -351,4 +351,4 @@
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>
