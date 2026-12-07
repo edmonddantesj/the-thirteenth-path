@@ -63,14 +63,14 @@ Le doigt de Sern se posa sur deux endroits du panneau d'enregistrement. L'endroi
 
 Le dernier androïde bougea.
 
-Sans abandonner le front, sans non plus se ruer droit vers l'homme. D'une très brève torsion du corps, l'androïde prit, entre l'homme et la brèche dans son dos, une place de la largeur de ses épaules, et s'y arrêta.
+Sans abandonner le front, sans non plus se ruer droit vers l'homme. D'une très brève torsion du corps, l'androïde prit, entre l'homme et la brèche derrière, une place de la largeur des épaules, et s'y arrêta.
 L'œil optique regarda une fois en haut. Une fois la brèche. Une fois l'homme.
 
 Depuis l'endroit où elle avait fait un pas, Han Jiwoo parla, presque dans un souffle.
 
 « Maintenant, à gauche. Une case seulement. »
 
-Au moment où l'androïde se déplaçait d'un demi-pas vers la gauche, un panneau tombé d'en haut frôla l'arrière de son épaule et se planta dans le sol. Il se planta là où l'androïde s'était tenu.
+Au moment où l'androïde se déplaçait d'un demi-pas vers la gauche, un panneau tombé d'en haut frôla l'arrière de l'épaule et se planta dans le sol. Il se planta là où l'androïde s'était tenu.
 
 La bouche de Han Jiwoo s'ouvrit sans qu'aucun son n'en sorte, puis se referma.
 
@@ -154,7 +154,7 @@ Comme l'homme ne répondait pas, Luhai ramassa sa barre de fer, se releva, et re
 
 Les deux hochèrent la tête.
 
-Le dernier androïde, dos au mur refermé, se tenait entre l'homme et le mur. L'épaule tordue était descendue plus bas que tout à l'heure, mais l'androïde ne la regardait pas. Son œil optique était sur le poignet de l'homme, que tenait Han Jiwoo.
+Le dernier androïde, dos au mur refermé, se tenait entre l'homme et le mur. L'épaule tordue était descendue plus bas que tout à l'heure, mais l'androïde ne la regardait pas. L'œil optique était sur le poignet de l'homme, que tenait Han Jiwoo.
 
 Seorin parla bas.
 
@@ -204,10 +204,10 @@ Puis elle baissa la main et regarda devant elle.
 
 L'homme ne parvenait pas à se relever du sol. Les deux hommes de Hazran le prirent chacun sous un bras.
 
-Le dernier androïde détacha son dos du mur refermé et fit un pas en avant. La jambe droite traîna une fois ; l'androïde la remit en place et posa le deuxième pas. Han Jiwoo suivait à un demi-pas derrière, les yeux sur la poussière collée à ce dos.
+Le dernier androïde détacha le dos du mur refermé et fit un pas en avant. La jambe droite traîna une fois ; l'androïde la remit en place et posa le deuxième pas. Han Jiwoo suivait à un demi-pas derrière, les yeux sur la poussière collée à ce dos.
 
 Seorin se mit en marche la première.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

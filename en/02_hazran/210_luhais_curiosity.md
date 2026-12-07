@@ -230,9 +230,9 @@ Jiwoo was already reading the cockpit-side responses.
 
 Ater's gaze wavered for just an instant.
 
-Serakion raised his head too.
+Serakion looked up too.
 
-Standing silently until now, he was very quietly listening to the stirring that had just begun inside the ship.
+The one who had stood wordless until now was very quietly listening to the stirring that had just begun inside the ship.
 
 Luhai looked at everyone in turn and asked carefully.
 
@@ -316,4 +316,4 @@ And Sion understood then. The place they were heading toward was not simply the 
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

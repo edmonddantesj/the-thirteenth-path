@@ -16,11 +16,11 @@ Seorin nodded.
 
 No one spoke first.
 
-In the middle of that quiet, the last android stayed where he was, one knee on the floor.
+In the middle of that quiet, the last android stayed in place, one knee on the floor.
 
-He had not gone all the way down, nor had he stood up. What was left of his shoulder axis was badly twisted, and one optical eye, its light gone, wavered only now and then. The short mouth line on his face spent longer off than on.
+Not all the way down, not standing either. What was left of the shoulder axis was badly twisted, and one optical eye, its light gone, wavered only now and then. The short mouth line on the face spent longer off than on.
 
-The hand braced on the floor still gripped a shard. The shard cracked in his hand with a small sound, but he did not open his hand. He kept holding the broken pieces.
+The hand braced on the floor still gripped a shard. The shard cracked in that grip with a small sound, but the hand did not open and kept holding the broken pieces.
 
 Han Jiwoo moved first.
 
@@ -34,7 +34,7 @@ Luhai looked at Seorin.
 
 "Stopping what."
 
-"You stopped her before. From going to him."
+"You stopped her before. From going to that one."
 
 "Before, we were in a fight."
 
@@ -46,21 +46,21 @@ Luhai shut his mouth.
 
 Han Jiwoo walked very slowly. With every step she avoided the shards on the floor, and where she couldn't avoid them, she nudged them aside with the tip of her foot so they made no sound.
 
-The children couldn't stop crying, but they didn't run, either. Crying, they kept looking toward where he was.
+The children couldn't stop crying, but they didn't run, either. Crying, they kept looking toward where the android was.
 
 The Hazran people, the old machines, Sion's party—none of them said anything. Luhai opened his mouth, and shut it again when Sern looked his way. Sern held the record panel against his chest and wrote nothing. Ater stood on the wreckage of the structure; he did not come down, and watched from above.
 
-Han Jiwoo stopped right in front of him. Up close, he was broken in more places. The crack in his chest plate, the twist in his shoulder, the lines on his face with only half of them left. She looked at that half.
+Han Jiwoo stopped right in front of the android. Up close, there were more broken places. The crack in the chest plate, the twist in the shoulder, the lines on the face with only half of them left. She looked at that half.
 
-Kneeling, he held his head at the height of her chest as she stood. When she knelt there with him, the shards on the floor met her knees.
+The kneeling android's head came to the height of her chest as she stood. When she knelt there too, the shards on the floor met her knees.
 
 Then, very slowly, she raised her hand.
 
 The last android's optical eye shook faintly.
 
-He did not draw back. He did not pull his body away. The fingers braced on the floor only gripped the shard a little harder.
+The android did not draw back, did not pull away. The fingers braced on the floor only gripped the shard a little harder.
 
-Han Jiwoo's hand, very carefully, touched the undamaged surface at the side of his face.
+Han Jiwoo's hand, very carefully, touched the undamaged surface at the side of the face.
 
 It was not warm. Nor was it like human skin. The leftover heat of a battle only just past, and something like an inner vibration that had not yet died out, reached her fingertips, very faintly.
 
@@ -74,7 +74,7 @@ Luhai asked from behind.
 
 Han Jiwoo said.
 
-"It hasn't cooled."
+"Not cooled."
 
 "What's the difference."
 
@@ -88,7 +88,7 @@ Behind her, a child stopped mid-sob and asked in a very small voice.
 
 The child didn't wait for an answer; having asked, the child clapped a hand over their own mouth. The Hazran woman lowered the child's hand for them.
 
-The last android did not answer. Instead, his optical eye turned once toward the child. When the child met that optical eye and drew a breath, the Hazran woman took the child in her arms, and held there, the child watched that optical eye. The optical eye went back to Han Jiwoo's hand.
+The last android did not answer. Instead, the optical eye turned once toward the child. When the child met that optical eye and drew a breath, the Hazran woman took the child in her arms, and held there, the child watched that optical eye. The optical eye went back to Han Jiwoo's hand.
 
 Sion watched it all, leaning against the wall. His hand was still pressed to the wall. He took it away and tried to sheathe his blade, but the tip was bent, and it would not go into the sheath. He set the blade on the floor beside the wall, then looked at his hand.
 
@@ -128,7 +128,7 @@ Even while hands were busy, heads kept turning the same way. The man laying down
 
 Luhai looked at the face of one of the fallen enemy units. It was a smooth surface with nothing on it. He turned that face the other way with his foot, and it was the same. When he took his foot away and looked toward Han Jiwoo, there were lines on the android's face. He set down his iron bar.
 
-The last android was still on his knees, and Han Jiwoo's hand was beside his face. Neither of them moved.
+The last android was still kneeling, and Han Jiwoo's hand was beside that face. Neither of them moved.
 
 Just then, the child who had said "must be hurting" earlier came, very carefully, all the way to Han Jiwoo's side.
 
@@ -156,13 +156,13 @@ It was a small response. A line as long as a child's finger.
 
 The child held their breath, and Han Jiwoo did not blink. Behind them, the hands laying down the wounded stopped. Ater looked down from the structure.
 
-The last android, very slowly, truly very slowly, raised his head.
+The last android's head, very slowly, truly very slowly, came up.
 
-As his head rose, his twisted shoulder made a sound, but he did not stop, and raised it all the way.
+As it rose, the twisted shoulder made a sound, but the head did not stop, and came all the way up.
 
-And he looked at the child.
+And the android looked at the child.
 
-His one lit optical eye came to rest on the child's face, and stayed there without moving.
+The one lit optical eye came to rest on the child's face, and stayed there without moving.
 
 The child met that gaze and did not step back. One hand held Han Jiwoo's shoulder; the other was still near the android's face.
 
@@ -238,4 +238,4 @@ Han Jiwoo looked at that hand, and the android's optical eye looked at it too. T
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

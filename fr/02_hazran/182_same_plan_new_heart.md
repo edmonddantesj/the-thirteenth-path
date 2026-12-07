@@ -284,7 +284,7 @@ Han Jiwoo précisa.
 
 « Quand on partira. »
 
-Quand l'androïde retira sa main du mur, Han Jiwoo se leva la première et posa brièvement la main sur l'épaule qui restait. Ce ne fut qu'après qu'une vibration fut venue une fois sous sa main qu'elle la retira.
+Quand l'androïde retira la main du mur, Han Jiwoo se leva la première et posa brièvement la main sur l'épaule qui restait. Ce ne fut qu'après qu'une vibration fut venue une fois sous sa main qu'elle la retira.
 
 L'enfant regarda cette main, puis la sienne.
 
@@ -312,4 +312,4 @@ Seorin hocha une fois la tête.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -213,9 +213,9 @@ Han Jiwoo put her shoulder to the edge of the inner light line. Her shoulder was
 "Go."
 
 The remaining old machine twisted twice and went in.
-The last android went in, and his shoulder on the side with the knot hit the wall.
+The last android went in, and the shoulder on the side with the knot hit the wall.
 Han Jiwoo took one bracing hand away and pushed that shoulder, and the light came down half a knuckle.
-He was through.
+The android was through.
 
 The instant Kael's foot came out of the groove, the light grazed his collar and the end of his arm.
 He was through.
@@ -247,10 +247,10 @@ Han Jiwoo checked the last android's knot; it had not come loose. Beside the kno
 
 She said.
 
-Seorin moved off first, and the nine followed her in one line down the narrow corridor. Whoever's shoulders touched the walls turned sideways; the two old machines turned twice, and the last android turned once, toward his lowered shoulder.
+Seorin moved off first, and the nine followed her in one line down the narrow corridor. Whoever's shoulders touched the walls turned sideways; the two old machines turned twice, and the last android turned once, toward the lowered shoulder.
 
 The gaps were getting shorter, and this time Sern did not write on the record panel. There was no gap left to write in, so he counted as he walked.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

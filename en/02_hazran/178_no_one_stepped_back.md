@@ -10,13 +10,13 @@ Seorin moved first.
 
 She spoke low and fast.
 
-"He's got the front. We cut the flanks."
+"That one's got the front. We cut the flanks."
 
-"And if he's alone on the front?"
+"And if that one's alone on the front?"
 
 Luhai said.
 
-"He's not alone. We're behind the front. If the flanks break, his back breaks. Flanks first."
+"Not alone. We're behind the front. If the flanks break, the front gets broken from behind. Flanks first."
 
 Before she finished, Luhai ran to the left. Sern started after him, then stopped and looked toward the route.
 
@@ -38,9 +38,9 @@ The tired-faced woman was pressing a cloth to a wounded person's blood, and when
 
 And at the center of it, still, was the last android.
 
-He was already all but falling apart. What was left of his shoulder axis kept grinding, and one optical eye wavered again and again as if about to go out. The short mouth line left on his face glowed faintly above his cracked chest plate.
+The android was already all but falling apart. What was left of the shoulder axis kept grinding, and one optical eye wavered again and again as if about to go out. The short mouth line left on the face glowed faintly above the cracked chest plate.
 
-That body was still holding the front. His feet were planted in the same place as before.
+That body was still holding the front. The feet were planted in the same place as before.
 
 Han Jiwoo looked at those feet, planted in the same place. Then she looked down at her own. They had come half a step forward, but she did not draw them back.
 
@@ -72,15 +72,15 @@ Ater kicked a piece of collapsed structure aside and threw off the path of the u
 
 In that short opening, the last android moved.
 
-He didn't take on the three in front all at once. Checking behind him very briefly, he looked at where the children were, and Han Jiwoo met that optical eye.
+Not the three in front all at once. A very brief check behind, toward where the children were, and Han Jiwoo met that optical eye.
 
 Half a beat.
 
 She nodded, but she did not know what she was nodding to.
 
-He looked ahead, then broke the axis of the one unit that could drive toward them first. He turned and rammed the second unit into the wreckage of the first, and took the last one on his own body, driving it straight into the wall.
+Then, looking ahead, the android broke the axis of the one unit that could drive toward them first, turned and rammed the second unit into the wreckage of the first, and took the last one bodily, driving it straight into the wall.
 
-The collision rang out loud, and with the recoil his knee nearly buckled and one of his optical eyes went out completely.
+The collision rang out loud, and with the recoil the android's knee nearly buckled and one of the optical eyes went out completely.
 
 While the children caught their breath in their throats, Han Jiwoo, too, took half a step forward. This time Seorin was over by the gap, so there was no arm of hers to stop her. Han Jiwoo stopped on her own feet.
 
@@ -94,7 +94,7 @@ Aka said.
 
 Aka nodded once and stood with her.
 
-He did not fall. He pushed off the floor with one hand, as if bracing on a wall, and stood himself up again, and with the one optical eye he had left, took aim at the front again. When the dark optical eye did not come back on, he turned his head toward the side still lit and looked at the front.
+The android did not fall. One hand pushed off the floor, as if bracing on a wall, the body came upright again, and the one optical eye left took aim at the front again. When the dark optical eye did not come back on, the head turned toward the side still lit and looked at the front.
 
 Sion knew his hand was pressed to the wall, but not since when. The blade was in his other hand. He took his hand off the wall and stepped out. To the left gap, beside Luhai.
 
@@ -144,17 +144,17 @@ At the front, the last android remained.
 
 Two Serakion units came in one last time, almost hurling themselves.
 
-He did not dodge. He set his body at the front, took both units all the way, and then, with his nearly broken arm and shoulder together, bent their cores downward.
+The android did not dodge, but set the body at the front, took both units all the way, and then, with the nearly broken arm and shoulder together, bent their cores downward.
 
 Metal tore.
 Light burst.
-His knee buckled.
+A knee buckled.
 
 Halfway.
 
-He held.
+Held.
 
-The two units lay fallen at his feet. He did not step over them; he stood where he was.
+The two units lay fallen underfoot. The android did not step over them, only stood there.
 
 The flow at the front was cut.
 
@@ -162,18 +162,18 @@ No next unit stepped into the mouth of the route, and the shudder through the fl
 
 No one moved. Seorin's foot was still up on the wall panel, and Ater's hand was still gripping the wreckage of the structure. At the left gap, Luhai turned only his head.
 
-The last android stood there for a while in the middle of that quiet. His feet were still planted in the same place, and the mouth of the route that his lit optical eye was watching was empty.
+The last android stood there for a while in the middle of that quiet. The feet were still planted in the same place, and the mouth of the route that the lit optical eye was watching was empty.
 
-Very slowly, he looked back.
+Very slowly, the android looked back.
 
-The crying children, the people gasping for breath, the old machines that had barely pulled away from the front. Han Jiwoo, who had never let her eyes leave him.
+The crying children, the people gasping for breath, the old machines that had barely pulled away from the front. Han Jiwoo, who had never let her eyes leave the android.
 
-His optical eye rested once on each of them.
+The optical eye rested once on each of them.
 On Luhai, too. Luhai met that optical eye and lowered his iron bar.
 On Sion, too. Sion lowered his blade.
 On Aka, too. Aka did not look away.
 
-Only after he had seen them all did his body shake hard.
+Only after all of them had been seen did the android's body shake hard.
 
 Sion's breath caught.
 
@@ -183,27 +183,27 @@ A child cried out, almost a scream.
 
 The child tried to run out, and when the Hazran woman caught hold of them, their feet kicked at the air; Aka crouched in front of the child and turned the child's eyes toward her own.
 
-"Look. He's still there."
+"Look. Still there."
 
 The child looked.
 
-He did not go all the way down.
+The android did not go all the way down.
 
-One knee touched the floor first, and his one remaining hand braced against the metal floor. The bracing fingers closed around a shard on the floor. He stopped in that posture.
+One knee touched the floor first, and the one remaining hand braced against the metal floor. The bracing fingers closed around a shard on the floor. The body stopped in that posture.
 
 Tears ran down Han Jiwoo's cheeks, but she didn't wipe them away. The child in her arms looked up at her face.
 
 When Seorin took her foot off the wall panel, Ater let go of the wreckage too. While Luhai walked out of the left gap, the two old machines turned away from the places they had been blocking.
 
-No one went to him. No one took their eyes off him.
+No one went over. No one looked away.
 
 A child tugged at the hem of Han Jiwoo's clothes.
 
-"Is he dying?"
+"Dying?"
 
 Han Jiwoo couldn't answer right away.
 
-"I don't know. He's still bracing himself. His hand is."
+"I don't know. Still bracing. The hand is."
 
 The child looked at that hand, and the hand gripping the shard was still gripping it.
 
@@ -211,4 +211,4 @@ The mouth of the route was empty.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

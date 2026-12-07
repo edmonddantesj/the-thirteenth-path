@@ -93,9 +93,9 @@ The voice that came down was polite, every sentence the same length. No breath. 
 
 The last android's optical eye wavered.
 "Every android collective."
-It was at those words. His body went half a step forward, under the grate, into the pattern of light.
+It was at those words. The android's body went half a step forward, under the grate, into the pattern of light.
 
-He stopped when Han Jiwoo grabbed his arm hard; his foot was at the edge of the light pattern. Han Jiwoo pulled, and the last android came back, but his optical eye was still on what was above.
+The stop came when Han Jiwoo grabbed that arm hard; the foot was at the edge of the light pattern. Han Jiwoo pulled, and the last android came back, but the optical eye was still on what was above.
 
 "Not you."
 
@@ -103,7 +103,7 @@ Han Jiwoo spoke very low.
 
 "Those words aren't yours."
 
-He did not answer, only lowered his optical eye to her hand, the hand holding his arm. She did not let go of that arm.
+No answer; only the optical eye lowered to her hand, the hand holding the android's arm. She did not let go of that arm.
 
 Sern looked at Ater and whispered.
 
@@ -238,13 +238,13 @@ Sion asked.
 
 "Up. If we go down, they'll all be standing on the way to the kids."
 
-Only then did Han Jiwoo let go of the last android's arm. He looked up at the light above the grate, then down at the floor where the sound was coming up from, and his optical eye blinked, then came back.
+Only then did Han Jiwoo let go of the last android's arm. The gaze went up to the light above the grate, then down to the floor where the sound was coming up from, and the optical eye blinked, then came back.
 
 "You okay?"
 
 Han Jiwoo asked.
 
-He looked at her, looked ahead, and walked. His shoulder axis made a sound, but the hall above the grate did not hear it. Up there, no one looked down.
+The android looked at her, looked ahead, and walked. The shoulder axis made a sound, but the hall above the grate did not hear it. Up there, no one looked down.
 
 As he walked, Sern looked at the record panel, with its three lines drawn close together and the fingers he had not once managed to fold. He wrote beside them.
 No gap.
@@ -253,4 +253,4 @@ One of the old machines put a hand to its own chest plate once, then took it awa
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

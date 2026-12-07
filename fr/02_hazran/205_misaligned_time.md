@@ -67,13 +67,13 @@ Han Jiwoo regarda les trois. L'enfant qui, lors du troisième sauvetage, avait p
 
 Le dernier androïde se tenait à côté d'elle et regardait les trois.
 
-Sa main avança, dans la forme d'une main qui pousse, puis s'arrêta.
+La main avança, dans la forme d'une main qui pousse, puis s'arrêta.
 
 « Oui. L'enfant qui a poussé. C'est comme ça que l'autre a pu passer. Et l'enfant a gardé sa place. »
 
 Han Jiwoo l'avait dit.
 
-Sans émettre aucun son, le dernier androïde regarda sa propre épaule, du côté descendu.
+Sans émettre aucun son, le dernier androïde regarda l'épaule, du côté descendu.
 
 Dans un secteur éloigné, un des hommes descendus d'en haut retrouva sa sœur. Un autre appela trois fois le nom d'un compagnon, et quand une réponse vint à la troisième, celui qui appelait rit, l'air hébété. Dans un passage, deux personnes se tenaient par les épaules sans pouvoir parler, et ceux qui portaient des débris les contournaient. Personne ne leur dit de s'écarter.
 
@@ -163,7 +163,7 @@ Quelques-uns autour rirent, tout bas, brièvement, et ce rire résonna longtemps
 
 En écoutant ce rire, Sion regarda lentement les places vides, ce qui n'était pas revenu. La place où s'étaient tenues les deux vieilles machines n'était pas ici ; elle était là-haut. Il expira.
 
-Au bout de son regard, l'enfant qui, avant tous les autres, avait posé des lignes sur le visage du dernier androïde tournait encore aujourd'hui à ses côtés. Sans un mot, l'enfant resta longtemps à côté, leva les yeux vers le dos de la main de l'androïde, puis secoua la poudre de ses propres mains. Le dernier androïde ne bougea pas, et ne partit pas.
+Au bout de son regard, l'enfant qui, avant tous les autres, avait posé des lignes sur le visage du dernier androïde tournait encore aujourd'hui tout près. Sans un mot, l'enfant resta longtemps à côté, leva les yeux vers le dos de la main de l'androïde, puis secoua la poudre de ses propres mains. Le dernier androïde ne bougea pas, et ne partit pas.
 L'enfant ne partit pas non plus.
 
 De loin, Aka les regarda tous les deux, baissa lentement les paupières, puis les rouvrit.
@@ -180,4 +180,4 @@ Le vieil homme de Hazran dressa sa plaque contre le mur, les dix-sept traits vis
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

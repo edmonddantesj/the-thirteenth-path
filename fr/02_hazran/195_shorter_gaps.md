@@ -213,7 +213,7 @@ Han Jiwoo cala son épaule contre le bord de la ligne lumineuse intérieure. L'�
 « En avant. »
 
 La vieille machine restante se tordit deux fois et entra.
-Le dernier androïde entra à son tour, et l'épaule du côté du nœud heurta le mur.
+Le dernier androïde entra ensuite, et l'épaule du côté du nœud heurta le mur.
 Han Jiwoo détacha l'une des mains avec lesquelles elle tenait bon et poussa cette épaule ; la lumière descendit d'une demi-phalange.
 Passé.
 
@@ -247,10 +247,10 @@ Han Jiwoo vérifia le nœud du dernier androïde : il ne s'était pas défait. �
 
 Han Jiwoo le dit.
 
-Seorin se mit en marche la première, et, à neuf, ils avancèrent en file dans le couloir étroit. Ceux dont l'épaule touchait le mur se tournaient de biais ; les deux vieilles machines se tournaient deux fois, et le dernier androïde une fois, du côté de son épaule affaissée.
+Seorin se mit en marche la première, et, à neuf, ils avancèrent en file dans le couloir étroit. Ceux dont l'épaule touchait le mur se tournaient de biais ; les deux vieilles machines se tournaient deux fois, et le dernier androïde une fois, du côté de l'épaule affaissée.
 
 Les brèches raccourcissaient, et cette fois Sern n'écrivit rien sur le panneau d'enregistrement. Il n'avait pas le temps d'écrire : il comptait en marchant.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

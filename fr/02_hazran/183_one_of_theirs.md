@@ -148,7 +148,7 @@ La lueur retomba.
 
 L'enfant regarda son propre doigt : la terre était passée sur le trait, et l'enfant ne l'essuya pas.
 
-Un moment après, le dernier androïde bougea de lui-même.
+Un moment après, le dernier androïde bougea, sans que personne n'ait rien demandé.
 
 Han Jiwoo tendit la main pour le soutenir. Avant que cette main ne l'atteigne, l'androïde s'appuya au mur et se leva lentement.
 
@@ -162,7 +162,7 @@ Ce demi-tour prit trois pas. À chaque pas, l'épaule tordue oscillait et les tr
 
 Sion compta ces trois pas, puis regarda sa lame. Une lame neuve, sans une ébréchure, que lui avait donnée un homme de Hazran. Il la serra ; elle n'était pas encore faite à sa main.
 
-Une fois retourné, le dernier androïde regarda Seorin. Seorin hocha la tête une fois, mais pas de hochement en retour : les deux pieds plantés dans le sol, l'androïde resta debout à sa place.
+Une fois retourné, le dernier androïde regarda Seorin. Seorin hocha la tête une fois, mais pas de hochement en retour : les deux pieds plantés dans le sol, l'androïde resta debout sur place.
 
 « Un petit signe de tête, ce serait bien. »
 
@@ -225,4 +225,4 @@ Elle compta. Aucun ne s'était défait.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

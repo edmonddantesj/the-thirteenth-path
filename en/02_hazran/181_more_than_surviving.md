@@ -6,15 +6,15 @@ It was a pause to catch their breath before Serakion came again, enough to lay t
 
 The last android was moved farther inside.
 
-It took four to move him. Two old machines held him up under both arms while Han Jiwoo pressed the twisted shoulder in place with her hand. Luhai went in front, kicking the shards on the floor aside to clear a way.
+It took four for the move. Two old machines held the android up under both arms while Han Jiwoo pressed the twisted shoulder in place with her hand. Luhai went in front, kicking the shards on the floor aside to clear a way.
 
-They took him not right to the front line but to a quiet sector a little apart from where the children and the wounded were gathered. A place where he could sit with his back against the wall.
+They took the android not right to the front line but to a quiet sector a little apart from where the children and the wounded were gathered. A place to sit back against the wall.
 
-Han Jiwoo stayed by his side.
+Han Jiwoo stayed close by.
 
-Even after laying out her tools, she didn't touch him for a long while. She picked up a piece of broken casing and put it down again; she reached for the misaligned axis, then drew back. Before, she would have gone straight in.
+Even after laying out her tools, she didn't touch the android for a long while. She picked up a piece of broken casing and put it down again; she reached for the misaligned axis, then drew back. Before, she would have gone straight in.
 
-When she reached out again, she looked at his optical eye first, before taking hold of the casing.
+When she reached out again, she looked at the optical eye first, before taking hold of the casing.
 
 "Hold on."
 
@@ -26,7 +26,7 @@ The words broke off there, and her hands stopped with them. It was the face of s
 
 A child nearby seemed to have heard it, and looked at the last android with a face about to cry.
 
-Then, very carefully, with a much more familiar motion than a little while ago, the child sat down by his side. The child drew their knees together and rested their hands on them.
+Then, very carefully, with a much more familiar motion than a little while ago, the child sat down close by. The child drew their knees together and rested their hands on them.
 
 "Will it be over soon?"
 
@@ -69,7 +69,7 @@ Luhai asked.
 
 Luhai pushed the water bowl toward the children and left.
 
-One by one, the children gathered near him again.
+One by one, the children gathered near the android again.
 
 They were all careful. One child stopped three steps away, and another stood behind that child's back. A third came all the way to Han Jiwoo's side and sat. None of them pushed.
 
@@ -89,17 +89,17 @@ The child drew their hand back and set it on their own knee.
 
 Another child looked at the android's dark optical eye and asked.
 
-"Is he asleep?"
+"Is this one asleep?"
 
 "Machines don't sleep."
 
 Han Jiwoo answered, looking at the axis.
 
-"Then what's he doing?"
+"Then doing what?"
 
 Han Jiwoo's hands stopped. When she looked at the android's lit optical eye, that optical eye was looking at the child.
 
-"…He's listening."
+"…Listening."
 
 The child closed their mouth. The child beside them closed theirs too, and the one next to that put a finger to their lips. The other children lowered their voices. No one had told them to.
 
@@ -187,12 +187,12 @@ Seorin wiped out the lines in the dust with her palm. She left the dot. She stoo
 
 People took their backs off the wall, but the children stayed by the android. Han Jiwoo pressed the shoulder axis one last time, and as she got up she laid a hand on one child's head.
 
-One child didn't get up. The child sat leaning beside the android's knee, eyes half closed. When Han Jiwoo laid the last of the cloth over the child's shoulders, the child leaned their head against the android's leg. The android did not move his leg away.
+One child didn't get up. The child sat leaning beside the android's knee, eyes half closed. When Han Jiwoo laid the last of the cloth over the child's shoulders, the child leaned their head against the android's leg. The android's leg did not move away.
 
 Han Jiwoo looked at the twisted side of that leg. The side the child leaned on was the sound side. She pulled the edge of the cloth up to just under the child's chin.
 
-Leaning against the wall, the last android looked at Han Jiwoo's hand. Then at the dot Seorin had left, and then at the head of the child leaning on his leg. His optical eye stayed there.
+Leaning against the wall, the last android looked at Han Jiwoo's hand. Then at the dot Seorin had left, and then at the head of the child leaning on that leg. The optical eye stayed there.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

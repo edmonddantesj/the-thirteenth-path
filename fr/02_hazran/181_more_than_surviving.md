@@ -187,12 +187,12 @@ Seorin effaça de la paume les lignes dans la poussière. Elle laissa le point. 
 
 Les gens décollèrent leur dos du mur, mais les enfants restèrent auprès de l'androïde. Han Jiwoo appuya une dernière fois sur l'axe d'épaule et, en se relevant, posa la main sur la tête d'un enfant.
 
-Un enfant ne se leva pas : l'enfant restait contre le genou de l'androïde, les yeux mi-clos. Quand Han Jiwoo posa sur les épaules de l'enfant le dernier tissu qui restait, l'enfant appuya la tête contre la jambe de l'androïde. L'androïde ne retira pas sa jambe.
+Un enfant ne se leva pas : l'enfant restait contre le genou de l'androïde, les yeux mi-clos. Quand Han Jiwoo posa sur les épaules de l'enfant le dernier tissu qui restait, l'enfant appuya la tête contre la jambe de l'androïde. L'androïde ne retira pas la jambe.
 
 Han Jiwoo regarda le côté tordu de cette jambe. Le côté où l'enfant s'appuyait était le côté intact. Elle remonta le bord du tissu jusque sous le menton de l'enfant.
 
-Le dos au mur, le dernier androïde regarda la main de Han Jiwoo. Puis le point laissé par Seorin, puis la tête de l'enfant appuyée contre sa jambe. L'œil optique s'y arrêta.
+Le dos au mur, le dernier androïde regarda la main de Han Jiwoo. Puis le point laissé par Seorin, puis la tête de l'enfant appuyée contre la jambe. L'œil optique s'y arrêta.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

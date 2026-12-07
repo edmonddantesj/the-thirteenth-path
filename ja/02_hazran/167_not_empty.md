@@ -268,7 +268,7 @@
 
 古い機械が柱から体を離し、区画のほうへ一歩出た。
 
-九回目。
+十回目。
 
 シオンが数え、ハン・ジウも数えた。ルハイは今度、いちばん奥の面が震えるのを見た。
 
@@ -282,4 +282,4 @@
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>閲覧とリンク共有のみ許可されています。複製、再配布、翻案、商用利用、AI/ML の学習・データセット作成・モデル構築への利用は、明示的な書面による許可なく禁止されています。詳しくは <a href="../../COPYRIGHT.md">COPYRIGHT.md</a> をご確認ください。</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>閲覧とリンク共有のみ許可されています。複製、再配布、翻案、商用利用、AI/ML の学習・データセット作成・モデル構築への利用は、明示的な書面による許可なく禁止されています。詳しくは <a href="../COPYRIGHT.md">COPYRIGHT.md</a> をご確認ください。</sub>

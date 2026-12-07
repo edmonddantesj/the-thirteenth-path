@@ -112,13 +112,13 @@ Seorin did not answer right away; she looked at the two machines' heavy feet, no
 
 "You stay at the back to the end. Get read along with everyone, then cross at the very last."
 
-He took the words without a sound and went to the very end, behind Han Jiwoo. Han Jiwoo looked back at him.
+The android took the words without a sound and went to the very end, behind Han Jiwoo. Han Jiwoo looked back.
 
 "Stay there. I can see you."
 
 She spoke.
 
-He was there.
+The android was there.
 
 The light deeper in the corridor spread thin, and the walls on both sides opened. Two androids and two Serakion robots, but in a different formation: the androids in front, spread apart, and the robots behind, holding closing plates.
 
@@ -171,8 +171,8 @@ In one line on the verge of breaking, they pushed into the next section.
 
 Kael's foot caught on the edge of the splitting floor and his ankle bent, but he wrenched the caught foot free as he came across. The instant the last foot crossed the seam, the floor beneath it gave, and the last android's foot slid half a span toward the splitting side.
 
-Without looking back, Han Jiwoo reached behind her. What her hand caught was not his arm but the knot, and she gripped it hard and pulled.
-He came across. The floor closed behind him.
+Without looking back, Han Jiwoo reached behind her. What her hand caught was not an arm but the knot, and she gripped it hard and pulled.
+The android came across. The floor closed behind.
 
 The two old machines looked back at where the plate had fallen, one span ahead, as Kael had said. One of them dipped its head toward Kael, once, but Kael held his ankle and pretended not to see.
 
@@ -215,7 +215,7 @@ He said.
 
 "The light Aka saw."
 
-When Han Jiwoo looked back, the last android was looking at the light too; his optical eye blinked, then came back. She tied his knot, which had not come loose, one more time.
+When Han Jiwoo looked back, the last android was looking at the light too; the optical eye blinked, then came back. She tied the knot, which had not come loose, one more time.
 
 "Why?"
 
@@ -227,4 +227,4 @@ Seorin moved off first, and the rest followed as one line on an unbroken beat. T
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

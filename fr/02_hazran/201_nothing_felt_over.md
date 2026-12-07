@@ -113,8 +113,8 @@ Il fit quelques pas en avant et s'arrêta ; levant les yeux vers la forme, il se
 Quand il frappa une fois du plat de la main l'arête du socle où siégeait la forme, un petit bruit s'éleva, mais la salle ne le renvoya pas.
 Il regarda sa paume. Un juron aurait dû sortir ; il ne sortit pas.
 
-Le dernier androïde resta longtemps immobile devant la forme, la main posée sur son plastron.
-La lumière sur son visage avait faibli depuis tout à l'heure, mais ne s'était pas éteinte.
+Le dernier androïde resta longtemps immobile devant la forme, la main posée sur le plastron.
+La lumière sur le visage avait faibli depuis tout à l'heure, mais ne s'était pas éteinte.
 
 Han Jiwoo regarda ce dos, le nœud, celui qui s'était défait.
 Elle n'y alla pas. Pas maintenant.
@@ -251,7 +251,7 @@ Kael ne demanda rien de plus.
 Pendant que Han Jiwoo fermait puis rouvrait les yeux, Kael expira longuement.
 Sern referma le panneau d'enregistrement et cessa de lire la forme.
 
-Le dernier androïde abaissa lentement la main de son plastron.
+Le dernier androïde abaissa lentement la main du plastron.
 Puis ce fut un pas en arrière, devant la forme.
 L'axe d'épaule grinça, et la salle renvoya ce bruit, faiblement, depuis le plafond.
 Kael leva les yeux vers le plafond, puis regarda sa paume.
@@ -275,7 +275,7 @@ Sept.
 
 Passé la porte, les sept avancèrent entre les robots nobles. Les robots ne s'écartèrent pas, et ne leur barrèrent pas la route non plus.
 Les sept passèrent entre eux, à côté de l'unité au doigt tremblant.
-L'œil optique de cette unité suivit le dernier androïde, et la lumière sur son visage.
+L'œil optique de cette unité suivit le dernier androïde, et la lumière sur ce visage.
 Un temps.
 L'œil ne se détourna pas.
 
@@ -299,4 +299,4 @@ La porte ne se ferma pas. Personne n'avait dit de la fermer.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

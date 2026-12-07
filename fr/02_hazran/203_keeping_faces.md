@@ -86,7 +86,7 @@ L'un de ces numéros avait été la main qui avait reposé dans la sienne, l'enf
 Le dernier androïde vint près d'Ater et, sans hésiter, saisit de la main l'une des lignes d'approbation du faisceau.
 La ligne se plia.
 Trois minces filets de lumière tremblèrent brièvement, puis s'éteignirent.
-Dans sa main restait une ligne sans lumière, que le dernier androïde posa sur le sol.
+Dans la main restait une ligne sans lumière, que le dernier androïde posa sur le sol.
 
 Ater le vit et murmura très bas :
 
@@ -220,8 +220,8 @@ Personne ne répondit tout de suite.
 Sern traça sur le panneau d'enregistrement un axe de restauration, mais comme il n'y avait pas de numéro à inscrire, il n'écrivit rien à côté.
 
 Le dernier androïde retira la main de l'axe de fixation et regarda cette main.
-Son regard alla ensuite à l'androïde assis, à celui qui était adossé au mur, à celui qui touchait son visage.
-Sa main monta jusqu'aux lignes de son visage et les toucha.
+Le regard alla ensuite à l'androïde assis, à celui qui était adossé au mur, à celui qui touchait son visage.
+La main monta jusqu'aux lignes du visage et les toucha.
 Cette fois, la main ne redescendit pas tout de suite.
 
 Han Jiwoo regardait cette main sans rien dire.
@@ -247,4 +247,4 @@ Celui-là, elle le comptait.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

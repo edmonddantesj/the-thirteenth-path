@@ -1,10 +1,10 @@
 # Episode 177. Before the Word Soul
 
-While the last android held on alone, every eye in the old layer was on him.
+While the last android held on alone, every eye in the old layer was there.
 
-The Serakion legion kept pushing in, and he had already been whittling his own body away again and again to stop that wave.
+The Serakion legion kept pushing in, and the android's own body had already been whittled away again and again to stop that wave.
 
-The people on the rear line no longer counted. At first they had counted the enemy units that fell, then the parts that dropped from his body. Now they counted nothing and only watched.
+The people on the rear line no longer counted. At first they had counted the enemy units that fell, then the parts that dropped from the android's body. Now they counted nothing and only watched.
 
 Only Sern was still counting.
 
@@ -26,9 +26,9 @@ Han Jiwoo looked behind her. It was the wall. The children's backs were against 
 
 Seorin looked at that wall and, saying nothing more, looked toward the rear gap. Past the gap was a passage, but what lay past the passage, no one could tell. She did not send the children that way.
 
-Once again the last android crossed two Serakion units into each other. He caught the first unit's arm and shoved it toward the second unit, and while the two collided he broke the central axis of the third unit coming in behind them. Three motions ran together into one. Each motion was shorter than when he had first fought.
+Once again the last android crossed two Serakion units into each other. The first unit's arm was caught and shoved toward the second unit, and while the two collided, the central axis of the third unit coming in behind them broke. Three motions ran together into one. Each motion was shorter than in the first fight.
 
-He pushed the three he had broken to the edge of the passage. What was piled there now came up to his waist, so the heap was blocking one of the side lines. The Serakion units did not climb over the heap; they came only from the front.
+The three broken ones went to the edge of the passage. What was piled there now came up to the android's waist, so the heap was blocking one of the side lines. The Serakion units did not climb over the heap; they came only from the front.
 
 Luhai looked at the heap, then moved his eyes to the piece of wall panel he was holding. When he stood the wall panel up beside the heap, the heap rose by a hand's width. As he drew back to the rear line again, he looked once at the android's back.
 
@@ -36,7 +36,7 @@ A child was looking at that back. The Hazran woman tried to turn the child's sho
 
 That child barely swallowed a sob and spoke in a very small voice.
 
-"He… must be hurting."
+"That one… must be hurting."
 
 The words were so small that only the few people close by heard them.
 
@@ -46,7 +46,7 @@ The Hazran woman looked down at the child, but the child was looking at the andr
 
 Almost in the same moment, the last android's movement wavered, very briefly.
 
-He was a beat late taking his hand off the third unit he had just cut down. Through that opening, a Serakion unit's arm raked deep across his flank. Metal tore and light rippled, and his body was pushed back.
+The hand came off the third unit, just cut down, a beat late. Through that opening, a Serakion unit's arm raked deep across the android's flank. Metal tore and light rippled, and the body was pushed back.
 
 Sion saw only that the waver had come at the same time as the child's words.
 
@@ -58,19 +58,19 @@ Seorin looked at Han Jiwoo.
 
 Han Jiwoo shook her head once, and Seorin turned her eyes toward the android.
 
-The last android straightened again. Light was leaking from the raked flank. He pressed a hand over the light once. The leaking did not stop. When he took the hand away, there was light on it. He looked at that hand.
+The last android straightened again. Light was leaking from the raked flank. A hand pressed over the light once. The leaking did not stop. When the hand came away, there was light on it. The android looked at that hand.
 
 One beat.
 
-Then he took the next unit with that hand.
+Then that hand took the next unit.
 
-And very briefly, truly very briefly, he looked behind him.
+And very briefly, truly very briefly, the android looked back.
 
 At the end of that look was the child who had said those words.
 
-A face worn out from crying, eyes that were terrified and still kept looking his way. Dirt-stained fingers clutching the hem of the child's own clothes.
+A face worn out from crying, eyes that were terrified and still kept looking that way. Dirt-stained fingers clutching the hem of the child's own clothes.
 
-The child looked at him, too. Their eyes held for as long as it takes to lift a foot once.
+The child looked back, too. Their eyes held for as long as it takes to lift a foot once.
 
 The child took hold of the Hazran woman's hand. The woman looked down, but the child was looking at the android.
 
@@ -82,15 +82,15 @@ Sern spoke.
 
 The last android's response was different.
 
-Instead of cutting them down at once as before, he first turned his body farther inward, covering the direction of the children behind him with his torso. The front narrowed by as much as he had turned. He took the two on that narrowed front.
+Instead of cutting them down at once as before, the android first turned farther inward, the torso covering the direction of the children behind. The front narrowed by as much as that turn. The two were taken on that narrowed front.
 
-The collision rang out loud. What was left of his shoulder axis twisted deeper, and one optical eye could not come back on for a while. A crack opened in his chest plate and climbed to just below the mouth line the child had drawn for him.
+The collision rang out loud. What was left of the shoulder axis twisted deeper, and one optical eye could not come back on for a while. A crack opened in the chest plate and climbed to just below the mouth line the child had drawn.
 
 The children swallowed their screams.
 
-He did not give a single step.
+The android did not give a single step.
 
-Of the two he had taken, he broke one's neck with his remaining arm and drove the other against the wall with his wrenched shoulder. When that unit tried to move again, he pressed it down with his own torso and did not pull away until its light went out. Once he had, he shoved the unit under the bottom of the heap at the edge so the heap would not collapse.
+Of the two, one's neck broke under the remaining arm, and the other was driven against the wall by the wrenched shoulder. When that unit tried to move again, the android pressed it down with the torso and did not pull away until its light went out. Then the unit was shoved under the bottom of the heap at the edge so the heap would not collapse.
 
 When Han Jiwoo loosened the arm holding the child, the freed hand stopped in front of her chest. It was a hand reaching to take hold of something, but there was nothing to take hold of, so she brought it back to the child's back.
 
@@ -100,7 +100,7 @@ Sion saw her lips. He had been watching the people, as Seorin had told him to, a
 
 One of the old machines muttered, very low.
 
-"…He hears."
+"…That one hears."
 
 Who it was meant for, no one asked.
 
@@ -124,7 +124,7 @@ The child did not say the words again, but the hand gripping Han Jiwoo's clothes
 
 The child looked up at Han Jiwoo.
 
-"What do you do if he's hurting?"
+"What do you do when it hurts?"
 
 Han Jiwoo didn't answer right away; she looked at the android's flank, at the light leaking from it, and then at her own hands.
 
@@ -140,7 +140,7 @@ When the child looked at the android again, the hand gripping Han Jiwoo's clothe
 
 The Hazran woman looked at Han Jiwoo.
 
-"Can it be fixed?"
+"Can that be fixed?"
 
 Han Jiwoo didn't look at the woman.
 
@@ -152,9 +152,9 @@ Sion saw the two of them, and he had seen Han Jiwoo look at her own hands, too. 
 
 The last android moved again.
 
-This time it was rougher. He didn't wait for the unit coming into the mouth of the route; he stepped out and took it. While he pressed the unit he had taken to the floor and broke it, the light leaking from his flank dripped onto the floor. The light on the floor stayed for a beat, then vanished. He stood where he was and waited for the next unit.
+This time it was rougher. No waiting for the unit coming into the mouth of the route; the android stepped out and took it. While that unit was pressed to the floor and broken, the light leaking from the flank dripped onto the floor. The light on the floor stayed for a beat, then vanished. The android stood there and waited for the next unit.
 
-Sion looked at where he stood. It was one step ahead of where he had stood when he looked back earlier. The space between him and the children had widened by one step, and the space between him and the enemy had narrowed by that same step.
+Sion looked at where the android stood. It was one step ahead of the spot of that earlier look back. The space to the children had widened by one step, and the space to the enemy had narrowed by that same step.
 
 Seorin saw that one step too.
 
@@ -178,4 +178,4 @@ It did not.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -79,7 +79,7 @@ Han Jiwoo said.
 
 "It's not yours. It's from the one who went before."
 
-He drew his finger back.
+The finger drew back.
 
 Kael's voice was very low.
 
@@ -161,18 +161,18 @@ Sern said.
 
 "They pour. Like water."
 
-The last android looked at the rows one groove at a time, his optical eye moving up, then down. The same body, the same shoulders, the same hands. His hand rose toward his own face, where the lines were, stopped before touching, and came down.
+The last android looked at the rows one groove at a time, the optical eye moving up, then down. The same body, the same shoulders, the same hands. A hand rose toward the face, where the lines were, stopped before touching, and came down.
 
 "Don't look."
 
 Han Jiwoo said.
 
-Without turning his head, still looking at the grooves, he brought his hand to his own chest plate, then pointed toward the grooves. The same place. Han Jiwoo looked at that hand.
+Without a turn of the head, still looking at the grooves, the android brought a hand to the chest plate, then pointed toward the grooves. The same place. Han Jiwoo looked at that hand.
 
 "I know. Don't look anyway."
 
-He looked.
-Han Jiwoo said nothing more and looked at the knot on his shoulder, the one that had not come undone.
+The android looked.
+Han Jiwoo said nothing more and looked at the knot on the android's shoulder, the one that had not come undone.
 
 "If that's you—"
 
@@ -180,7 +180,7 @@ Sion asked.
 
 "What makes you any different?"
 
-The last android looked at Sion and raised a hand over the lines on his own face, but it stopped before touching. Then it went down to his shoulder, to the knot, and his hand stayed there.
+The last android looked at Sion and raised a hand over the lines on that face, but it stopped before touching. Then it went down to the shoulder, to the knot, and stayed there.
 
 Sion looked at his blade.
 
@@ -216,15 +216,15 @@ Sern heard that, but he did not write it down.
 
 Seorin set the positions, briefly.
 
-"Sion in front. Sern beside him. Kael outside. Ater inside. Jiwoo behind. The machines in the middle. He goes at the very back."
+"Sion in front. Sern beside him. Kael outside. Ater inside. Jiwoo behind. The machines in the middle. That one goes at the very back."
 
-"At the very back he's the last one."
+"The very back means the last one through."
 
 Sion said.
 
-"He has to be last. If he shows up in front, those things count him first. He can't be counted now."
+"Last is how it has to be. If that one shows up in front, those things count that one first. No getting counted now."
 
-"What happens if they count him?"
+"What happens if they count?"
 
 Han Jiwoo asked.
 
@@ -232,18 +232,18 @@ Han Jiwoo asked.
 
 Seorin said.
 
-"Android collective. He's in that too. By their count."
+"Android collective. That one's in it too. By their count."
 
 Han Jiwoo looked at the last android, who was looking at the grooves.
 
-"He isn't."
+"Not in it."
 
 She said.
 
-"By their count he is. So, the back."
+"By their count, in it. So, the back."
 
-The last android went to the very back, behind Han Jiwoo. Han Jiwoo did not look back; she listened to the footsteps, to the sound of his shoulder axis.
-He was there.
+The last android went to the very back, behind Han Jiwoo. Han Jiwoo did not look back; she listened to the footsteps, to the sound of the shoulder axis.
+Still there.
 
 Farther down the corridor a metallic sound rang out, low and long. Not just one but layer on layer, it spread along the levels from top to bottom, into the grooves, into the androids' bodies, and the floor thrummed. Sion heard the sound through the soles of his feet.
 
@@ -280,13 +280,13 @@ Sern spoke very low.
 
 "They are coming."
 
-Seorin looked farther in and swallowed, briefly, without a word. Han Jiwoo looked behind her: the last android was there, his optical eye on what lay ahead, on the grooves, on the ones that were the same as him.
+Seorin looked farther in and swallowed, briefly, without a word. Han Jiwoo looked behind her: the last android was there, the optical eye on what lay ahead, on the grooves, on the ones that were the same.
 
 "Stay behind me."
 
 She said.
 
-He stood at her back, and his chest plate touched her back, but Han Jiwoo looked ahead.
+The android stood at her back, the chest plate touching her back, but Han Jiwoo looked ahead.
 
 At the end of the corridor, the first android tilted forward, very slightly. Its feet were still in the groove; only its shoulders had moved.
 
@@ -319,4 +319,4 @@ They sounded like a single step.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

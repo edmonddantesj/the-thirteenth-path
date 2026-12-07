@@ -20,17 +20,17 @@ He said.
 
 Sion found the third seam.
 
-In the middle of it all, the last android did not break through the front. He went in only toward the stopped units, and came back. Each time he went in, a row of the Serakion legion split once, and each time he came back, his shoulder axis made a sound. The place he came back to was always the same one, where Han Jiwoo could see him. Each time he came back, she spoke.
+In the middle of it all, the last android did not break through the front. The android went in only toward the stopped units, and came back. Each time going in, a row of the Serakion legion split once, and each time coming back, the shoulder axis made a sound. The place of return was always the same one, in Han Jiwoo's sight. At each return, she spoke.
 
 "Here."
 
-He stood there, and not once did he stand anywhere else.
+The android stood there, and not once anywhere else.
 
 Han Jiwoo stood on the same axis.
 
-She did not move right alongside him; from behind cover one step back, she listened to the sound his shoulder axis made and the enemy units' footsteps together. Her fingers on the edge of the wall panel had gone white long ago.
+She did not move right alongside; from behind cover one step back, she listened to the sound of the android's shoulder axis and the enemy units' footsteps together. Her fingers on the edge of the wall panel had gone white long ago.
 
-When she tossed out a short, low signal, he reacted, very briefly. That one reaction set the first line of Serakion's legion back by a beat each time.
+When she tossed out a short, low signal, the android reacted, very briefly. That one reaction set the first line of Serakion's legion back by a beat each time.
 
 The two Hazran men held their wall panels up behind her. Their arms were shaking, but they did not lower them.
 
@@ -116,7 +116,7 @@ One step.
 
 She said it, and looked down at her own foot; it was out past the cover, but she did not pull it back. The hand that had gripped the wall panel's edge had come away from the wall.
 
-The last android's optical eye came to her foot, out past the cover. Then to the man, then back to the foot. He came half a step out in front of her. Not blocking her; standing in front.
+The last android's optical eye came to her foot, out past the cover. Then to the man, then back to the foot. The android came half a step out in front of her. Not blocking her; standing in front.
 
 Seorin did not look at the man. She looked at the gap he had come out of and the dark beyond it, then at where each of her teams stood, one by one: the left axis, the upper level, Han Jiwoo and the android, the ground under her own feet. Only then did she look at the man. The man got the shortest look of all.
 
@@ -158,15 +158,15 @@ Sern looked at the record panel, but he did not write.
 
 The last android's optical eye flickered, very briefly.
 
-He was looking that way too. His optical eye, which had been on the man's shaking hands, passed over the man and rested on the gap behind him, and rested longer on the dark beyond the gap. It did not come back to the man.
+The android was looking that way too. The optical eye, which had been on the man's shaking hands, passed over the man and rested on the gap behind him, and rested longer on the dark beyond the gap. It did not come back to the man.
 
 Seeing that, Han Jiwoo looked at the man, then again at where the android's optical eye was turned, but it was dark there. To her eyes, nothing was there.
 
 "What's there?"
 
-She asked him.
+She asked the android.
 
-He did not answer. His optical eye stayed turned toward the dark. She looked into that dark again, and still there was nothing. Even so, without taking her eyes off where his optical eye pointed, she took hold of the wall panel's edge again.
+No answer. The optical eye stayed turned toward the dark. She looked into that dark again, and still there was nothing. Even so, without taking her eyes off where that optical eye pointed, she took hold of the wall panel's edge again.
 
 Sern murmured, low.
 
@@ -204,11 +204,11 @@ From the dark behind him came the click of metal locking into place.
 
 It was a sound hard for a person to hear. The two old machines turned their heads that way at once, and the last android's body turned.
 
-His twisted shoulder came forward—not toward the man, but into the space between the gap behind the man and their own side.
-He took one step out. His shoulder made a sound.
-He stood where he was.
+The android's twisted shoulder came forward—not toward the man, but into the space between the gap behind the man and their own side.
+One step out. The shoulder made a sound.
+And stood there.
 
-Han Jiwoo looked at his back. She looked at the man's two outstretched hands, then at that back again. Her foot came half a step back toward the cover. Only half a step.
+Han Jiwoo looked at the android's back. She looked at the man's two outstretched hands, then at that back again. Her foot came half a step back toward the cover. Only half a step.
 
 Ater, eyes still on the upper level, raised one finger.
 Then two.
@@ -226,4 +226,4 @@ Han Jiwoo looked at those clean fingertips, then at her own, still marked with o
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

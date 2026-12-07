@@ -46,7 +46,7 @@ Han Jiwoo le dit.
 
 L'androïde ne lâcha pas. Han Jiwoo saisit le coin du panneau mural, et à deux ils le tinrent.
 Un temps.
-Puis l'androïde retira sa main. Han Jiwoo tenait le panneau mural.
+Puis l'androïde retira la main. Han Jiwoo tenait le panneau mural.
 
 Tandis que le couloir se déplaçait, le son de guidage arriva de loin, bas et égal.
 « L'itinéraire a été réaffecté. »
@@ -129,7 +129,7 @@ L'unité plia.
 
 Quand l'androïde revint à l'endroit d'où Han Jiwoo restait visible, l'axe d'épaule grinça.
 
-Revenu à sa place, l'androïde porta une fois son œil optique sur Han Jiwoo, puis le tourna vers le couloir.
+Revenu en place, l'androïde porta une fois l'œil optique sur Han Jiwoo, puis le tourna vers le couloir.
 
 « Ne va pas plus loin. Ma voix ne porte pas jusque-là. »
 
@@ -274,4 +274,4 @@ Sion hocha la tête et passa sa lame dans la main gauche. Il frotta sa paume dro
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

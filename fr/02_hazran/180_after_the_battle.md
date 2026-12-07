@@ -8,7 +8,7 @@ Les mains étaient occupées, mais les yeux revenaient sans cesse au même endro
 
 Le dernier androïde.
 
-Han Jiwoo était toujours assise à ses côtés. Elle avait retiré sa main de la surface, à côté du visage, mais ses genoux restaient au sol. Là où l'éclat s'était planté, elle saignait un peu, et pourtant elle n'y jetait pas un regard.
+Han Jiwoo était toujours assise à côté. Elle avait retiré sa main de la surface, à côté du visage, mais ses genoux restaient au sol. Là où l'éclat s'était planté, elle saignait un peu, et pourtant elle n'y jetait pas un regard.
 
 Le trait de la bouche courte, que l'enfant avait retracé tout à l'heure, restait faiblement allumé. Un œil optique demeurait éteint ; celui qui restait ne faisait trembler sa lumière que par intermittence. Chaque fois qu'elle tremblait, les yeux de Han Jiwoo allaient de ce côté.
 
@@ -166,4 +166,4 @@ Au-delà de la structure effondrée, le bruit de la ligne de circulation qui tou
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

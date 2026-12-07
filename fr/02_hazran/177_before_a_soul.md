@@ -2,9 +2,9 @@
 
 Tant que le dernier androïde tenait seul, tous les regards de l'ancienne couche restaient posés sur cette silhouette.
 
-La Légion de Serakion continuait d'affluer, et cette vague, le dernier androïde la contenait déjà depuis plusieurs assauts en rognant sur son propre corps.
+La Légion de Serakion continuait d'affluer, et cette vague, le dernier androïde la contenait déjà depuis plusieurs assauts en rognant chaque fois un peu plus sur ce corps.
 
-À l'arrière, les gens ne comptaient plus. Au début, ils avaient compté les unités ennemies qui tombaient ; ensuite, les pièces qui se détachaient de son corps. À présent, ils ne comptaient plus rien et se contentaient de regarder.
+À l'arrière, les gens ne comptaient plus. Au début, ils avaient compté les unités ennemies qui tombaient ; ensuite, les pièces qui se détachaient de ce corps. À présent, ils ne comptaient plus rien et se contentaient de regarder.
 
 Seul Sern comptait encore.
 
@@ -28,7 +28,7 @@ Seorin regarda ce mur, n'ajouta rien et tourna les yeux vers la brèche de l'arr
 
 Le dernier androïde fit de nouveau se croiser deux unités de Serakion. Le bras de la première fut saisi et poussé vers la deuxième ; pendant qu'elles se heurtaient, l'axe central de la troisième unité, qui entrait derrière, vola en éclats. Les trois gestes s'enchaînèrent en un seul. Chacun était plus court qu'au premier combat.
 
-Les trois unités brisées furent poussées au bord du couloir. Le tas qui s'y accumulait arrivait maintenant à hauteur de sa taille et bouchait une ligne latérale. Les unités de Serakion ne franchissaient pas ce tas et ne venaient plus que de face.
+Les trois unités brisées furent poussées au bord du couloir. Le tas qui s'y accumulait arrivait maintenant à hauteur de la taille de l'androïde et bouchait une ligne latérale. Les unités de Serakion ne franchissaient pas ce tas et ne venaient plus que de face.
 
 Luhai regarda ce tas, puis baissa les yeux sur le morceau de panneau mural qu'il tenait. Quand il le dressa contre le tas, celui-ci gagna un empan de hauteur. En se retirant vers l'arrière, il jeta un regard au dos de l'androïde.
 
@@ -46,7 +46,7 @@ La femme de Hazran baissa les yeux sur l'enfant, mais l'enfant regardait l'andro
 
 Presque au même instant, le mouvement du dernier androïde vacilla, très brièvement.
 
-Lâcher la troisième unité tout juste abattue prit un temps de trop. Dans cet intervalle, le bras d'une unité de Serakion laboura profondément son flanc. Le métal se déchira, la lumière ondoya, et le corps fut repoussé en arrière.
+Lâcher la troisième unité tout juste abattue prit un temps de trop. Dans cet intervalle, le bras d'une unité de Serakion laboura profondément le flanc. Le métal se déchira, la lumière ondoya, et le corps fut repoussé en arrière.
 
 Sion vit seulement que ce vacillement était arrivé en même temps que les mots de l'enfant.
 
@@ -64,7 +64,7 @@ Un temps.
 
 Puis, de cette même main, l'androïde reçut l'unité suivante.
 
-Et très brièvement, vraiment très brièvement, son regard se tourna vers l'arrière.
+Et très brièvement, vraiment très brièvement, le regard se tourna vers l'arrière.
 
 Au bout de ce regard se trouvait l'enfant qui avait prononcé ces mots.
 
@@ -178,4 +178,4 @@ Le trait ne s'éteignit pas.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

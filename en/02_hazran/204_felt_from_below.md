@@ -186,15 +186,15 @@ Luhai heard the laugh but did not turn around. He picked up a panel and looked f
 
 Sion watched the scene for a while. His hand held no blade. With that hand he picked up a piece of debris.
 
-The last android stood a little way off. The child who had first set lines on his face came over, hesitated, then stood in front of him and looked up.
+The last android stood a little way off. The child who had first set lines on that face came over, hesitated, then stood in front and looked up.
 
 "Do you… already have a name?"
 
 Han Jiwoo, Aka, Luhai: a few people looked that way.
 
 The last android went still and did not answer, but the child waited.
-He shook his head slowly. It was the first time he had shaken his head.
-The child nodded and stood beside him, and did not ask his name, having asked once.
+The head shook slowly. It was the first time that head had ever shaken.
+The child nodded and stood alongside, and did not ask the name, having asked once.
 
 Aka watched the two of them and blinked slowly. She did not go over; she kept watching.
 
@@ -218,4 +218,4 @@ The old Hazran man stood holding his own plate, sixteen lines on the front and o
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

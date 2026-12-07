@@ -191,14 +191,14 @@ Han Jiwoo, still holding the child, met that gaze.
 
 Then the android turned forward again.
 
-Two lay on the floor ahead, and at the mouth of the side passage one had gone dark standing. He set his foot down between the two on the floor. He did not step on either body. The Serakion units had stepped on them. He did not.
+Two lay on the floor ahead, and at the mouth of the side passage one had gone dark standing. The android set a foot down between the two on the floor. Not on either body. The Serakion units had stepped on them. This one did not.
 
 One step.
 A pause.
 One step.
 A pause.
 
-Han Jiwoo watched his feet. The child watched too. The child's crying stopped.
+Han Jiwoo watched those feet. The child watched too. The child's crying stopped.
 
 One beat.
 
@@ -206,4 +206,4 @@ It started again.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -105,7 +105,7 @@ Seorin parla.
 Sion regarda l'endroit, à cinq pas, devant la deuxième ligne de lumières de délimitation.
 
 À côté de Han Jiwoo, le dernier androïde entendit ces mots. L'axe d'épaule fit un bruit.
-L'œil optique se porta sur le mur par où ses semblables avaient dû passer.
+L'œil optique se porta sur le mur par où d'autres, tout pareils, avaient dû passer.
 
 Han Jiwoo regarda l'androïde.
 
@@ -304,7 +304,7 @@ Sion aussi regarda encore une fois la porte. Rien de cassé, pas une éraflure.
 La porte se tenait là, d'elle-même, dans l'erreur.
 Il se détourna.
 
-Le dernier androïde regarda la porte. La porte par où ses semblables avaient dû passer, la porte qui n'avait pas su compter l'androïde.
+Le dernier androïde regarda la porte. La porte par où d'autres, tout pareils, avaient dû passer, la porte qui n'avait pas su compter l'androïde.
 Han Jiwoo regarda cette épaule. Le nœud était toujours là.
 
 « On y va. »
@@ -330,4 +330,4 @@ Sion leva les yeux. La lumière du plafond était encore loin.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

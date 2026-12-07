@@ -63,13 +63,13 @@ C'était celui qui se trouvait le plus en arrière. Sur son visage restaient deu
 
 Ses gestes étaient plus lents que ceux des deux de devant. Un temps de retard déjà, et d'autant moins d'écart avec les unités ennemies.
 
-Pendant que les deux autres arrêtaient les unités ennemies de front, ce dernier androïde s'immobilisa brièvement. Son œil optique alla une fois du front à l'enfant à plat ventre, puis le choix se fit : d'abord, non pas le front, mais le chemin le plus court vers l'enfant au sol.
+Pendant que les deux autres arrêtaient les unités ennemies de front, ce dernier androïde s'immobilisa brièvement. L'œil optique alla une fois du front à l'enfant à plat ventre, puis le choix se fit : d'abord, non pas le front, mais le chemin le plus court vers l'enfant au sol.
 
 Une unité de Serakion lut ce chemin et s'y rua presque au même instant.
 
-Le dernier androïde pivota et se glissa le premier entre l'enfant et l'unité ennemie. Le choc éclata, et l'une des lignes des yeux de son visage trembla violemment sous l'impact. Dans son dos, l'enfant, à plat ventre, se couvrait la tête de ses deux mains.
+Le dernier androïde pivota et se glissa le premier entre l'enfant et l'unité ennemie. Le choc éclata, et l'une des lignes des yeux, sur le visage, trembla violemment sous l'impact. Derrière l'androïde, l'enfant, à plat ventre, se couvrait la tête de ses deux mains.
 
-Même repoussé, l'androïde ne céda pas la place. Son pied, en glissant, s'arrêta juste devant les doigts de l'enfant. Corps baissé, l'androïde saisit l'unité ennemie à la taille, la ploya comme pour la soulever, et bascula avec elle du côté opposé à l'enfant. Même dans la chute, sa main tenait la tête de l'unité plaquée vers le sol.
+Même repoussé, l'androïde ne céda pas la place. Le pied, en glissant, s'arrêta juste devant les doigts de l'enfant. Corps baissé, l'androïde saisit l'unité ennemie à la taille, la ploya comme pour la soulever, et bascula avec elle du côté opposé à l'enfant. Même dans la chute, la main tenait la tête de l'unité plaquée vers le sol.
 
 Pendant ces quelques secondes, les deux autres furent brisés presque ensemble, plus loin.
 
@@ -95,7 +95,7 @@ Il n'en restait qu'un.
 
 La Légion de Serakion déferlait toujours.
 
-Le dernier androïde se relevait de sa chute quand sa jambe droite, incapable de tenir son axe, plia encore une fois. Son épaule gauche était à moitié arrachée, et le trait de la bouche courte, sur son visage, ne subsistait plus que par clignotements.
+Le dernier androïde se relevait de la chute quand la jambe droite, incapable de tenir l'axe, plia encore une fois. L'épaule gauche était à moitié arrachée, et le trait de la bouche courte, sur le visage, ne subsistait plus que par clignotements.
 
 Malgré tout, ce corps se releva — et se releva devant les enfants.
 
@@ -147,9 +147,9 @@ Le corps de la vieille machine plia avec les deux unités de Serakion. Les trois
 
 Le dernier androïde se figea, dans la posture même de la poussée.
 
-Un long moment, aucun mouvement. Son œil optique vacilla une fois, et ce qui restait du trait de la bouche courte se coupa très légèrement, puis revint.
+Un long moment, aucun mouvement. L'œil optique vacilla une fois, et ce qui restait du trait de la bouche courte se coupa très légèrement, puis revint.
 
-D'une main, l'androïde toucha une fois l'épaule qui avait été poussée, puis regarda l'endroit où la vieille machine était tombée. Cet endroit, puis sa propre épaule : trois fois, le regard alla de l'un à l'autre.
+D'une main, l'androïde toucha une fois l'épaule qui avait été poussée, puis regarda l'endroit où la vieille machine était tombée. Cet endroit, puis cette épaule : trois fois, le regard alla de l'un à l'autre.
 
 Han Jiwoo abaissa la main restée en l'air, la posa sur sa poitrine et prit une respiration.
 
@@ -165,7 +165,7 @@ Le dernier androïde leva la tête, regarda les enfants, les gens repoussés ver
 
 Puis vint le demi-tour, face au côté d'où arrivait la Légion de Serakion.
 
-La jambe droite plia encore une fois. Ramenant cette jambe sous son corps, l'androïde se redressa et déplaça sa place d'un demi-pas sur le côté. C'était l'endroit le plus étroit entre les enfants et l'ennemi.
+La jambe droite plia encore une fois. Ramenant cette jambe sous le corps, l'androïde se redressa et se déplaça d'un demi-pas sur le côté. C'était l'endroit le plus étroit entre les enfants et l'ennemi.
 
 Luhai, serrant sa barre de fer, se détacha du mur. Sern raffermit sa prise sur le panneau d'enregistrement. En haut, Ater appuya du pied sur un joint de la structure, et le joint trembla. Dans le dos de Sion, le panneau mural grinçait, mais il n'en détacha pas son dos.
 
@@ -175,4 +175,4 @@ La ligne suivante de la Légion de Serakion entrait, emplissant le couloir.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

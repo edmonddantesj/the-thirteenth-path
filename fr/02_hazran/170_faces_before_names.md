@@ -111,7 +111,7 @@ Personne ne répondit. La main de Sern se mit à bouger sur le panneau d'enregis
 
 L'androïde restait silencieux.
 
-Un peu plus tard, l'androïde inclina très lentement la tête de côté. Puis de l'autre côté. Là où la tête s'arrêta une fois, toujours inclinée, c'était du côté où son propre visage se reflétait dans une plaque de métal.
+Un peu plus tard, l'androïde inclina très lentement la tête de côté. Puis de l'autre côté. Là où la tête s'arrêta une fois, toujours inclinée, c'était du côté où ce visage même se reflétait dans une plaque de métal.
 
 L'enfant murmura très bas :
 
@@ -227,4 +227,4 @@ L'enfant s'endormit en serrant cette main.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

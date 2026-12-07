@@ -10,11 +10,11 @@ Les pleurs des enfants s'interrompirent un instant. L'un d'eux, la bouche ouvert
 
 Le dernier androïde se tenait toujours devant les enfants.
 
-Son corps était déjà brisé en plusieurs endroits. Une jambe ne tenait plus vraiment son axe, une épaule était à moitié arrachée, et le trait de la bouche courte, sur son visage, s'éteignait et revenait sans cesse.
+Le corps était déjà brisé en plusieurs endroits. Une jambe ne tenait plus vraiment l'axe, une épaule était à moitié arrachée, et le trait de la bouche courte, sur le visage, s'éteignait et revenait sans cesse.
 
 Ce corps tenait debout. Un genou plia une fois, puis se redressa. Et resta tendu.
 
-D'un pied, le dernier androïde repoussa vers le bord du couloir une unité ennemie effondrée à ses pieds, et le sol se vida entre les enfants et son propre corps. Au milieu de ce sol vidé, le corps se replaça debout.
+D'un pied, le dernier androïde repoussa vers le bord du couloir une unité ennemie effondrée devant, et le sol se vida entre les enfants et le corps de l'androïde. Au milieu de ce sol vidé, le corps se replaça debout.
 
 À l'arrière, Seorin parla.
 
@@ -96,7 +96,7 @@ Une vieille machine parla très bas, derrière.
 
 Cette machine, après avoir dit cela, fit un pas en avant, mais l'autre machine, à côté, leva le bras pour l'arrêter. Arrêtées ainsi, toutes deux regardaient le champ de bataille. Le bras levé ne redescendit pas, et la machine arrêtée ne repoussa pas ce bras.
 
-Le dernier androïde ne montra jamais son dos. Même au moment de regarder derrière, le corps restait face à l'avant ; seule la tête se tournait, puis revenait.
+Le dernier androïde ne montra jamais le dos. Même au moment de regarder derrière, le corps restait face à l'avant ; seule la tête se tournait, puis revenait.
 
 Cette fois, deux unités de Serakion entrèrent en même temps, à gauche et à droite.
 
@@ -167,4 +167,4 @@ Ce fut avec ce visage-là que le dernier androïde accueillit les deux suivantes
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

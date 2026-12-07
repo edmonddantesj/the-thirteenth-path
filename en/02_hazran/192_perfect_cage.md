@@ -92,11 +92,11 @@ Up.
 Sideways.
 Down.
 
-He didn't stand toward any of them.
+Turned toward none of them.
 
 Seorin cut the axes again.
 
-"Sion, one of the old machines. Left. Ater. Up top. Jiwoo and him, front. Don't go in. Touch only the line that gets read first."
+"Sion, one of the old machines. Left. Ater. Up top. Jiwoo and that one, front. Don't go in. Touch only the line that gets read first."
 
 "Which one gets read first?"
 
@@ -160,12 +160,12 @@ Up above, Ater set both palms on the wall and took them away. The wall brightene
 He moved two steps sideways and set them again. Two more.
 The line at the top of the wall wavered after those hand shapes, upward, sideways.
 
-The last android stood at the front, in the middle row, right before the first square he had not entered, at the spot just before being read, and Han Jiwoo stood beside him, one step back.
+The last android stood at the front, in the middle row, right before the first square, not yet entered, at the spot just before being read, and Han Jiwoo stood alongside, one step back.
 
 "There. No farther."
 
-He stopped. No one had stepped on it, but the middle square lit.
-To count him.
+The android stopped. No one had stepped on it, but the middle square lit.
+To count that one.
 
 As the sorting floor's light spread thin through the whole corridor, the threads of light under the walls split three ways. The floor lines became three as well, one toward Sion, one toward Ater, one toward the middle, running in different directions.
 Serakion was dividing.
@@ -176,14 +176,14 @@ Sion saw that the left guide line and the front blocking line were both trying t
 
 Sern shouted.
 
-The last android moved half a step onto the first square, and his optical eye and the faint lines on his face came over the square.
-The square read him.
+The last android moved half a step onto the first square, and the optical eye and the faint lines on the face came over the square.
+The square read the android.
 
 It lit.
 It went out.
 It lit again.
 
-It couldn't decide what to count him as.
+It couldn't decide what to count the android as.
 
 The sorting floor began to close.
 
@@ -222,9 +222,9 @@ Han Jiwoo pulled the last android's arm.
 
 "Now."
 
-He lifted his foot from the first square, and the square went out without having counted him.
+The android's foot came off the first square, and the square went out with no count made.
 
-His shoulder axis made a sound as he came into the dark row, but the dark floor did not read that sound either. While Han Jiwoo fell in behind him, Kael came in from the outside and Ater came down from above, and the last was Sern.
+The shoulder axis made a sound as the android came into the dark row, but the dark floor did not read that sound either. While Han Jiwoo fell in behind, Kael came in from the outside and Ater came down from above, and the last was Sern.
 
 The wall surfaces trembled very low, and the guide light came.
 "Resuming sorting."
@@ -269,7 +269,7 @@ Kael looked at the two standing motionless inside the lit squares.
 
 "Until it is decided."
 
-Han Jiwoo looked at the two, at the faceless surfaces inside the lit squares, and didn't look away. The last android looked at them too, and his optical eye rested there for a while.
+Han Jiwoo looked at the two, at the faceless surfaces inside the lit squares, and didn't look away. The last android looked at them too, and the optical eye rested there for a while.
 
 One beat.
 Two.
@@ -278,8 +278,8 @@ Two.
 
 Seorin said.
 
-He looked one beat longer and turned away, and his shoulder axis made a sound. The inner corridor didn't give the sound back.
+One beat longer, then a turn away, and the shoulder axis made a sound. The inner corridor didn't give the sound back.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -2,7 +2,7 @@
 
 The one with the smiling mouth, the one with the round eyes, the one with the narrow eyes, the scowling mouth and the crooked mouth—all of them were on the floor now. All that was left was one: a body nearly broken, and the trace of a face not yet entirely dark.
 
-Every time he moved, a move the five lying on the floor had used came out, one at a time.
+Every time the android moved, a move the five lying on the floor had used came out, one at a time.
 
 The brace that spread its arms and never closed them to the end was what the round eyes had done at the last.
 The hand that caught an opponent's two arms and wrenched them back was what the smiling mouth had done.
@@ -46,19 +46,19 @@ When the two old machines set their shoulders to the rear-line wall panel, it ga
 
 It was a formation no one could hold by blocking a single direction.
 
-Once again, he held in a slightly different way.
+Once again, the android held in a slightly different way.
 
-He didn't cut down the unit pressing from the front right away; he stepped back and opened space. The opened space was wide enough for two people. Two units from the side line drove into that gap together.
+The unit pressing from the front was not cut down right away; a step back opened space instead. The opened space was wide enough for two people. Two units from the side line drove into that gap together.
 
-He made his body the pivot and tangled all three lines of approach at once. The first unit's shoulder struck the second unit's chest, and its foot caught on the third unit's foot.
+With the android's own body as the pivot, all three lines of approach tangled at once. The first unit's shoulder struck the second unit's chest, and its foot caught on the third unit's foot.
 
 They collided, and three Serakion units shoved against one another and stopped for an instant.
 
-In that short gap, he broke the core of the rearmost unit first. He left the two in front where they were and reached past them. When the rear unit collapsed, the two in front fell over on top of it.
+In that short gap, the core of the rearmost unit broke first. The two in front were left where they were; the hand reached past them. When the rear unit collapsed, the two in front fell over on top of it.
 
-The two that had fallen tried to get up. With his foot he dragged over one of the enemy units he had pushed to the edge of the passage earlier and laid it in front of the two.
+The two that had fallen tried to get up. One foot dragged over an enemy unit pushed to the edge of the passage earlier and laid it in front of the two.
 The first unit's foot caught on that body as it rose.
-In that moment he broke the second unit's neck.
+In that moment the android broke the second unit's neck.
 The first unit snapped where it was caught.
 
 Ater watched the scene without breathing. The fingers gripping the edge of the passage went white.
@@ -81,11 +81,11 @@ Han Jiwoo stood among the crying children, watching the battle. She was still ca
 
 A child stopped mid-sob and muttered, very low.
 
-"He's… still looking at us."
+"That one's… still looking at us."
 
 Han Jiwoo couldn't answer; instead of answering, she only lifted her eyes to the last android.
 
-Even in the middle of the fight, whenever there was an opening, he looked back, very briefly. Once after bringing a unit down, once before the next unit came into the mouth of the passage. The space between grew shorter and shorter. At first he had turned his whole head; now only his optical eyes went back and returned.
+Even in the middle of the fight, whenever there was an opening, the android looked back, very briefly. Once after bringing a unit down, once before the next unit came into the mouth of the passage. The space between grew shorter and shorter. At first the whole head had turned; now only the optical eyes went back and returned.
 
 Han Jiwoo spoke, the child's hand in hers.
 
@@ -93,7 +93,7 @@ Han Jiwoo spoke, the child's hand in hers.
 
 The child looked up at her. She didn't look at the child.
 
-"He's looking."
+"Still looking."
 
 Beside her, the Hazran woman with her arm around another child's shoulders was watching the battle too. The hand around the child's shoulders squeezed once.
 
@@ -107,13 +107,13 @@ Ater shouted.
 
 By the time Sion looked, the body was already over their heads.
 
-The last android turned, as though heaving his body upward. He took the falling unit's flank on his shoulder and turned it aside. It was over before the children could even scream.
+The last android turned, as though heaving upward, took the falling unit's flank on one shoulder and turned it aside. It was over before the children could even scream.
 
 The falling unit slammed into the side wall, its waist half bent, and the recoil wrenched the last android's remaining shoulder axis hard out of true. There was the sound of metal grinding. One optical eye flickered as if about to go out.
 
-He didn't stop.
+The android didn't stop.
 
-Leaving the wrenched shoulder as it was, he turned toward the next unit, and a part dropped from his shoulder. He didn't look down at it.
+Leaving the wrenched shoulder as it was, the android turned toward the next unit, and a part dropped from that shoulder. No glance went down to it.
 
 The fallen part rolled across the floor toward the rear line and stopped in front of Han Jiwoo's feet. She only looked down at it; she didn't pick it up, and she didn't push it aside with her foot, either. She left it where it was.
 
@@ -149,19 +149,19 @@ Just then, the last android looked back, very briefly.
 
 At the end of that look were one crying child and Han Jiwoo, holding the child and still keeping her head up.
 
-That pause was longer than the first. At first only his optical eyes had gone back and returned; this time his head turned, and stayed turned for one beat.
+That pause was longer than the first. At first only the optical eyes had gone back and returned; this time the head turned, and stayed turned for one beat.
 
 Han Jiwoo met that look. She didn't let go of the child in her arms. She didn't nod, or raise a hand. She didn't look away.
 
 The last android faced forward again.
 
-In the meantime, a Serakion unit had come within ten steps. The front was open. From where he stood, he could have cut that unit down at once.
+In the meantime, a Serakion unit had come within ten steps. The front was open. From where the android stood, that unit could have been cut down at once.
 
-He didn't cut it down.
+It was not cut down.
 
-First he moved one step to the side, between the direction where the child had been when he looked back and that unit. Then he took it.
+First, one step to the side, between that unit and the direction where the child had been at the look back. Then the android took it.
 
-He was a beat late taking it. By that one beat, his chest plate caved in deeper.
+That made the android a beat late taking it. By that one beat, the chest plate caved in deeper.
 
 Sion saw that one step.
 
@@ -179,4 +179,4 @@ Sern did not hold up the record panel.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

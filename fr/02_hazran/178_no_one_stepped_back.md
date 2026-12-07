@@ -78,7 +78,7 @@ Un demi-temps.
 
 Elle hocha la tête, sans savoir à quoi elle acquiesçait.
 
-L'androïde regarda devant, puis brisa l'axe de l'unité qui pouvait percer la première de ce côté-là. Le corps pivota et poussa la deuxième unité contre les débris de la première ; la dernière, l'androïde la reçut de tout son corps et l'écrasa droit contre le mur.
+L'androïde regarda devant, puis brisa l'axe de l'unité qui pouvait percer la première de ce côté-là. Le corps pivota et poussa la deuxième unité contre les débris de la première ; la dernière, l'androïde la reçut de tout le corps et l'écrasa droit contre le mur.
 
 Le choc retentit avec force ; sous le contrecoup, le genou plia presque, et l'un des yeux optiques s'éteignit complètement.
 
@@ -111,7 +111,7 @@ Un temps.
 
 La suivante.
 
-La Légion de Serakion, elle aussi, montrait désormais ses limites.
+La Légion de Serakion aussi montrait désormais ses limites.
 
 La première ligne continuait de se briser, et le flux qui poussait derrière n'était plus aussi fluide qu'au début : l'intervalle, jusque-là régulier, s'élargissait et se resserrait. Partout où les vieilles machines, les gens et le dernier androïde faisaient barrage, le passage s'emmêlait. Là où il s'emmêlait, les unités se heurtaient dans le dos les unes des autres.
 
@@ -211,4 +211,4 @@ L'entrée du passage était vide.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

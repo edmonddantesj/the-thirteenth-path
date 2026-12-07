@@ -16,9 +16,9 @@ Seorin spoke low.
 
 Sion asked.
 
-"If he shows first, they bind him first. Up to now they recounted because of him. Now they count him first and start from there."
+"If that one shows first, they bind that one first. Up to now they recounted because of that one. Now that's the first thing they count, and they start from there."
 
-The last android heard that and looked at the light inside the wall; the light had come to him. When he stepped back half a step, the light followed.
+The last android heard that and looked at the light inside the wall; the light had come that way. At a half step back, the light followed.
 
 Watching the light spread across the wall, Seorin went on.
 
@@ -110,7 +110,7 @@ Left.
 Stop.
 Back.
 
-While the last android watched her fingers, Sern counted the response speed inside the wall, moving only his lips. Sion dropped low, waiting only for the moment the center line went empty. When the last android stood not at the front but half a step back, the light inside the wall followed him back half a step.
+While the last android watched her fingers, Sern counted the response speed inside the wall, moving only his lips. Sion dropped low, waiting only for the moment the center line went empty. When the last android stood not at the front but half a step back, the light inside the wall followed, back half a step.
 
 Seorin spoke.
 
@@ -173,12 +173,12 @@ The static from the two machines behind them crossed and overlapped, one on the 
 The alignment could not lock onto one side.
 Two targets to block, two lines to close.
 The barrier failed to cut the center and came down half a square to the side.
-The two androids' face surfaces failed to line up. One on Sion, one on him.
+The two androids' face surfaces failed to line up. One on Sion, one on the last android.
 
 That half square.
 That half beat.
 
-This time the last android did not step out first. Behind the gap the wavering had opened, he moved late into the center line Sion and Seorin had emptied, from the side line, at a less bound angle. Up front the two responses were already crossing each other, so Serakion could not make him its reference.
+This time the last android did not step out first. Behind the gap the wavering had opened, the android moved late into the center line Sion and Seorin had emptied, from the side line, at a less bound angle. Up front the two responses were already crossing each other, so Serakion could not take that one as its reference.
 
 Sern spoke low.
 
@@ -186,7 +186,7 @@ Sern spoke low.
 
 Sion pushed his shoulder into the gap in the barrier first, his collar scraping on the edge, and Seorin followed. Han Jiwoo rolled in along the outer line Kael had kept empty; the moment her shoulder hit the floor, she was up again.
 
-Ater came down from above and followed. Sern came in with the record panel pressed to his chest, and the two old machines came after him. The last android crossed onto the inner line half a step late, and his shoulder axis caught once. Kael was last. When he drew his toe out of the groove, the plate came down behind him.
+Ater came down from above and followed. Sern came in with the record panel pressed to his chest, and the two old machines came after him. The last android crossed onto the inner line half a step late, and the shoulder axis caught once. Kael was last. When he drew his toe out of the groove, the plate came down behind him.
 
 Metal rang, short and thin.
 
@@ -224,4 +224,4 @@ One of the old machines sent a short static downward, but nothing came back. The
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

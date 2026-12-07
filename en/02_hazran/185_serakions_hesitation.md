@@ -2,7 +2,7 @@
 
 The change in the circulation hum inside Serakion reached the last android first.
 
-His optical eye flickered, very briefly, and beside him, holding her breath, Han Jiwoo watched that flicker. The old machine took its hand off the wall.
+The optical eye flickered, very briefly, and alongside, holding her breath, Han Jiwoo watched that flicker. The old machine took its hand off the wall.
 
 "Is it here?"
 
@@ -105,25 +105,25 @@ Han Jiwoo said.
 
 "Only the stopped ones."
 
-He turned from the same axis as Han Jiwoo toward the two units that had stopped at the very front.
+The android turned from the same axis as Han Jiwoo toward the two units that had stopped at the very front.
 
 One step.
 A short turn.
 Stop.
 
-When he stood there, the two units' optical eyes turned to follow him. Their bodies did not turn. Optical eyes and bodies facing different ways, they stopped a beat longer.
+With the android standing there, the two units' optical eyes turned to follow. Their bodies did not turn. Optical eyes and bodies facing different ways, they stopped a beat longer.
 
 To Sion, their eyes and their bodies looked like two separate things. In a person, that stance ended in a fall, but they didn't fall; they stood there, wrong.
 
 The last android went into that one beat.
-He buckled the front unit's knee and shoved the buckled unit into the one behind.
+The front unit's knee buckled under the android's blow, and the buckled unit was shoved into the one behind.
 The two went down in a heap.
 
-His shoulder axis made a sound, but he didn't grab the shoulder; he stepped back once, to his original place. Han Jiwoo looked at the shoulder. The three knots were as they had been.
+The shoulder axis made a sound, but no hand went to the shoulder; one step back, to the original place. Han Jiwoo looked at the shoulder. The three knots were as they had been.
 
 "You okay?"
 
-He looked ahead, and she took that as an answer and gripped the edge of the wall panel again.
+The android looked ahead, and she took that as an answer and gripped the edge of the wall panel again.
 
 Watching it, Sern spoke almost under his breath.
 
@@ -175,19 +175,19 @@ When Kael stopped his hands, the old machine took its hand off the panel too. Th
 
 Han Jiwoo held the same axis as the last android.
 
-Not right beside him but from behind cover one step back, one hand on the edge of a wall panel, she looked from him to the enemy units and back. Whenever it was needed, she spoke short and low.
+Not right alongside but from behind cover one step back, one hand on the edge of a wall panel, she looked from the android to the enemy units and back. Whenever it was needed, she spoke short and low.
 
 "Left."
 
-He turned left.
+The android turned left.
 
 "Don't stop now."
 
-He did not stop.
+No stop.
 
 "One more coming."
 
-He took it.
+It was taken.
 
 There was no gap between word and movement. The tips of Han Jiwoo's fingers on the edge of the wall panel went white. The man without a younger brother looked at that hand, then at his own hand on his wall panel; it was white too, and he gripped harder.
 
@@ -195,7 +195,7 @@ One of the Serakion legion suddenly broke off the main line.
 
 Not toward the last android. Toward the safe axis at the rear, where the children were. Only that unit's footsteps were different. Fast.
 
-The last android's optical eye turned that way, and his body started to turn.
+The last android's optical eye turned that way, and the body started to turn.
 
 The right-hand recovery axis got there first. Luhai's team cut the unit off from the side.
 The iron bar went into its knee joint.
@@ -211,11 +211,11 @@ As the unit slid down the wall, Luhai pulled the iron bar free and looked at it.
 Not yet.
 He gripped it again.
 
-The last android's body stopped halfway through the turn. His optical eye rested for one beat on the spot where the unit had fallen, and Han Jiwoo saw that beat.
+The last android's body stopped halfway through the turn. The optical eye rested for one beat on the spot where the unit had fallen, and Han Jiwoo saw that beat.
 
 "Aka's with the kids. Eyes front."
 
-Then he came back to face the front.
+Then the android came back to face the front.
 
 Almost at the same time, Seorin widened the gap in the middle of the main line.
 
@@ -237,7 +237,7 @@ Two steps lay between them.
 
 The same body. The same height, the same shoulder width, the same optical eyes.
 
-One had no face. The other still kept the child's faded lines on his face.
+One had no face. The other's face still kept the child's faded lines.
 
 The Serakion unit's optical eyes stopped on those lines.
 
@@ -253,13 +253,13 @@ The unit's hand came halfway up toward its own face. It stopped. It did not come
 
 The last android's foot lifted first.
 
-It was one beat. In that one beat he closed the two steps. His hand went in between the unit's neck and shoulder.
+It was one beat. In that one beat the two steps closed. The android's hand went in between the unit's neck and shoulder.
 
-He stood where he was until the fallen unit's optical eyes went dark, and only after they had did he slowly draw his hand out, while Han Jiwoo watched his back.
+The android stayed there until the fallen unit's optical eyes went dark, and only then slowly drew the hand out, while Han Jiwoo watched that back.
 
-He looked at the raised hand of the fallen unit. It had stopped halfway up from the floor. He didn't lower it for the unit; he only looked.
+The raised hand of the fallen unit had stopped halfway up from the floor. No lowering it for the unit; only looking.
 One beat.
-He turned away.
+The android turned away.
 
 The next line of the Serakion legion, standing at the mouth of the route, was out of step.
 
@@ -305,4 +305,4 @@ Luhai let out a short laugh and gripped his iron bar again.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

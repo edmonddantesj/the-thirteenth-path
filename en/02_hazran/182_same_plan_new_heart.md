@@ -52,7 +52,7 @@ Seorin went straight on.
 
 Only then did everyone's eyes drift once toward where the last android was.
 
-He was propped against the wall, close to it. On the shoulder axis Han Jiwoo had just finished fixing in place for now, three knot marks showed. The one lit optical eye was looking at Seorin, and Seorin met it.
+The android was propped against the wall, close to it. On the shoulder axis Han Jiwoo had just finished fixing in place for now, three knot marks showed. The one lit optical eye was looking at Seorin, and Seorin met it.
 
 "Can you hear me?"
 
@@ -66,7 +66,7 @@ Seorin spoke with that gaze still on her.
 
 A Hazran woman covered a child's ears with her hands and then took them away, but the child was already listening.
 
-"If he doesn't move on commands, what does he move on?"
+"If not commands, then what moves that one?"
 
 The man without a younger brother asked.
 
@@ -76,31 +76,31 @@ Seorin didn't answer right away; she looked at Han Jiwoo.
 
 Han Jiwoo said.
 
-"I saw him move. I don't know what moves him."
+"I saw that one move. What does the moving, I don't know."
 
 The man didn't ask anything more.
 
 Ater was the first to ask, his voice low.
 
-"Will you put him at the front?"
+"Will you put that one at the front?"
 
 Han Jiwoo raised her head, and Sion's breath stopped. When Luhai leaned forward where he sat, the wound cloth pulled tight.
 
 Seorin looked at Ater.
 
-"No. I'm not having him carry all of it for us."
+"No. I'm not having that one carry all of it for us."
 
 As Han Jiwoo's shoulders came down, Luhai settled back against the wall again. Ater nodded once.
 
-"What happens if he's in front?"
+"What happens with that one in front?"
 
 Sion asked.
 
-"They look at him first."
+"They look at that one first."
 
 Seorin said.
 
-"If they only look at him, they don't see us. Sounds good, right? It isn't. If he breaks, we're next."
+"If they only look at that one, they don't see us. Sounds good, right? It isn't. If that one breaks, we're next."
 
 When Sion looked at the android, the three knots caught his eye.
 
@@ -128,11 +128,11 @@ Seorin answered.
 
 Sion asked.
 
-"They stop when they see him."
+"They stop when they see that one."
 
 Seorin said.
 
-"You saw it. Two units couldn't move their feet in front of him. We use that."
+"You saw it. Two units couldn't move their feet in front of that one. We use that."
 
 "Why do they stop?"
 
@@ -142,7 +142,7 @@ Sern turned the record panel to a fresh page. He copied the three old lines over
 
 Luhai asked from where he sat.
 
-"His shoulder going to last on that?"
+"That one's shoulder going to last on that?"
 
 Han Jiwoo answered without looking at the android's shoulder.
 
@@ -174,7 +174,7 @@ Sion looked at the dot on the floor. On the day this plan was first made, the li
 
 Han Jiwoo asked, very low.
 
-"Then… where do we put him?"
+"Then… where do we put that one?"
 
 Even after asking, she didn't look toward the android; she looked at her hands. There was oil where she had gripped the tools. She tried wiping it off on her trousers, but it didn't come off.
 
@@ -192,17 +192,17 @@ Seorin looked at the last android for a moment.
 
 She spoke low.
 
-"Put him on the shakiest axis. Not for breaking straight through, but for shaking up the flow."
+"Put that one on the shakiest axis. Not for breaking straight through, but for shaking up the flow."
 
 Ater heard that, nodded slowly, and leaned his back against the wall. In the empty square on the record panel, beside the dot, Sern wrote a single character.
 
 One of the old machines spoke, very low.
 
-"He shakes the commands."
+"Shakes the commands."
 
 Seorin turned her head toward that machine.
 
-"Right. We're not trying to win with him. We'll win through the gaps that open because he's there."
+"Right. We're not trying to win with that one. We'll win through the gaps that open now that we have that one."
 
 "And if the gaps do not open?"
 
@@ -212,7 +212,7 @@ Ater asked.
 
 Seorin said.
 
-"That plan was made without him. It works without him. Having him is just better."
+"That plan was made without that one. It works without. Having that one is just better."
 
 Ater nodded and looked at Sern's record panel; the three old lines were still there.
 
@@ -250,7 +250,7 @@ Sion asked.
 
 A little way off, a child looking toward the last android spoke, very softly.
 
-"Does he have to go with you?"
+"Does that one have to go with you?"
 
 The room went quiet.
 
@@ -276,7 +276,7 @@ Han Jiwoo, still not getting up, looked at the last android, and the android loo
 
 She asked.
 
-He didn't answer. He put a hand to the wall but didn't get up; he only braced it there.
+No answer. A hand went to the wall, but the android didn't get up, only braced it there.
 
 "Not now."
 
@@ -284,7 +284,7 @@ Han Jiwoo said.
 
 "When we go."
 
-When he took his hand away, she stood up first, laying a hand briefly on his remaining shoulder. Only after a vibration came once under that hand did she take it away.
+When the hand came away, she stood up first, laying a hand briefly on the remaining shoulder. Only after a vibration came once under that hand did she take it away.
 
 The child looked at that hand, then at their own.
 
@@ -312,4 +312,4 @@ Seorin nodded once.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

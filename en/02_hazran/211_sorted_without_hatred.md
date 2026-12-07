@@ -224,7 +224,7 @@ Sion did not miss it.
 
 Serakion was still walking without a word.
 
-Some people looked at him strangely, but no one held their gaze for long.
+Some people looked at that presence strangely, but no one held their gaze for long.
 
 The Empire does not understand people finely.
 
@@ -276,4 +276,4 @@ Sern said it low.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

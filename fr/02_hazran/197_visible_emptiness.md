@@ -95,7 +95,7 @@ L'œil optique du dernier androïde vacilla.
 “Tous les ensembles d'androïdes.”
 C'était à ces mots. Son corps avança d'un demi-pas, sous la grille, dans le motif de lumière.
 
-Han Jiwoo saisit avec force le bras du dernier androïde, qui s'arrêta ; son pied touchait le bord du motif de lumière. Quand Han Jiwoo tira, l'androïde revint, mais son œil optique était encore là-haut.
+Han Jiwoo saisit avec force le bras du dernier androïde, qui s'arrêta ; le pied touchait le bord du motif de lumière. Quand Han Jiwoo tira, l'androïde revint, mais l'œil optique était encore là-haut.
 
 « Pas toi. »
 
@@ -103,7 +103,7 @@ Han Jiwoo le dit, très bas.
 
 « Ces mots-là ne sont pas à toi. »
 
-Sans répondre, l'androïde abaissa son œil optique vers la main de Han Jiwoo, celle qui tenait son bras. Elle ne lâcha pas ce bras.
+Sans répondre, l'androïde abaissa l'œil optique vers la main de Han Jiwoo, celle qui tenait le bras. Elle ne lâcha pas ce bras.
 
 Sern regarda Ater et chuchota :
 
@@ -238,7 +238,7 @@ Sion demanda.
 
 « On monte. Si on descend, ils seront tous sur le chemin des enfants. »
 
-Alors seulement, Han Jiwoo lâcha le bras du dernier androïde. L'androïde leva l'œil optique vers la lumière au-dessus de la grille, puis regarda le sol d'en bas, d'où montait le son ; son œil optique cligna, puis revint.
+Alors seulement, Han Jiwoo lâcha le bras du dernier androïde. L'androïde leva l'œil optique vers la lumière au-dessus de la grille, puis regarda le sol d'en bas, d'où montait le son ; l'œil optique cligna, puis revint.
 
 « Ça va ? »
 
@@ -253,4 +253,4 @@ Une des vieilles machines posa une fois la main sur son plastron, puis la retira
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

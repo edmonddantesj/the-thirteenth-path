@@ -63,14 +63,14 @@ Sern's finger touched two spots on the record panel: where the man stood, and th
 
 The last android moved.
 
-He did not abandon the front, but nor did he rush straight at the man. Turning his body very briefly, he took a space the width of his shoulders between the man and the gap behind him, and stopped there.
-His optical eye looked up once. At the gap once. At the man once.
+Not abandoning the front, not rushing straight at the man either. With one brief turn, the android took a space as wide as those shoulders between the man and the gap behind him, and stopped there.
+The optical eye looked up once. At the gap once. At the man once.
 
 From where she had stepped out, Han Jiwoo spoke almost like a breath.
 
 "Now, left. Just one space."
 
-The moment he shifted half a step left, a panel falling from above grazed past behind his shoulder and drove into the floor. Where it drove in was where he had been standing.
+The moment the android shifted half a step left, a panel falling from above grazed past behind that shoulder and drove into the floor. Where it drove in was the spot just vacated.
 
 Han Jiwoo's mouth opened, but no sound came, and it closed again.
 
@@ -96,7 +96,7 @@ She spoke very low.
 
 "We can't abandon him either."
 
-The last android's optical eye flickered, very briefly. It turned toward the man, then toward the gap. His body stayed between the two.
+The last android's optical eye flickered, very briefly. It turned toward the man, then toward the gap. The body stayed between the two.
 
 "Now!"
 
@@ -106,17 +106,17 @@ Sion sliced clean through one of the wall's folding axes. The plate that had bee
 
 Ater dropped the upper drop-plate first. Falling two beats before it should have, the plate struck floor where no one stood. Sern set the two old machines in front of the main-line gap that had been about to open behind them, and when the two put their shoulders together, the gap was covered.
 
-The last android, just before the very last space closed, twisted his body and slipped in front of the man.
+The last android, just before the very last space closed, twisted and slipped in front of the man.
 
-He didn't run in a straight line.
-He shoved the folding angle with his shoulder and wrenched it aside. It was the twisted shoulder.
-His shoulder made a sound.
-So that the man's body would not be pulled in, he pushed the man's back with his other arm.
+Not in a straight line.
+A shoulder shoved the folding angle and wrenched it aside. It was the twisted shoulder.
+The shoulder made a sound.
+So that the man's body would not be pulled in, the other arm pushed the man's back.
 The man rolled outward.
 
 The sound of metal closing burst out right behind them.
 
-The closed wall was a palm's width from his back.
+The closed wall was a palm's width from the android's back.
 
 Even as Sion let out his breath, the hand holding his blade was shaking, so he shifted his grip on the blade.
 
@@ -154,7 +154,7 @@ When the man didn't answer, Luhai picked up the iron bar, stood, and looked at t
 
 The two of them nodded.
 
-The last android stood with his back to the closed wall, between the man and the wall. The twisted shoulder hung lower than before, but he did not look at that shoulder. He was looking at the man's wrist in Han Jiwoo's hand.
+The last android stood back to the closed wall, between the man and the wall. The twisted shoulder hung lower than before, but the gaze did not go to that shoulder. It was on the man's wrist in Han Jiwoo's hand.
 
 Seorin spoke low.
 
@@ -196,7 +196,7 @@ She said that, then let go of the man's wrist and stood.
 
 She put her hand on the android's shoulder, pulled the loose cloth and tied it again. While she tied it, the android's optical eye watched her hands. When she had tied it she gave it a tug, and it held.
 
-She stood beside the last android and looked at his lowered shoulder. She put her hand on the knot. It touched.
+She stood beside the last android and looked at the lowered shoulder. She put her hand on the knot. It touched.
 
 Briefly.
 
@@ -204,10 +204,10 @@ Then she lowered her hand and looked ahead.
 
 The man could not get himself up off the floor. The two Hazran men hooked his arms on either side.
 
-The last android took his back off the closed wall and stepped out once. When his right leg dragged, he set that leg right and took the second step. Han Jiwoo kept close half a step behind, looking at the dust on his back.
+The last android came off the closed wall and stepped out once. When the right leg dragged, that leg was set right for the second step. Han Jiwoo kept close half a step behind, looking at the dust on that back.
 
 Seorin walked first.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

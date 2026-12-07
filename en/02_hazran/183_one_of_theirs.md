@@ -34,7 +34,7 @@ Sern said.
 
 Sern said.
 
-"I did not know whether I should put him in the line for people."
+"I did not know whether I should put that one in the line for people."
 
 Seorin didn't answer; she went over each team's role again, briefly. One word per team, and still no one asked anything.
 
@@ -48,7 +48,7 @@ What Han Jiwoo took was cloth for the third knot.
 
 Even in the middle of all that, people's heads kept turning back toward the last android.
 
-He was still in the quiet sector. Checking the last fastening device, Han Jiwoo tugged the three knots one by one, and none came loose. An old machine set a newly brought scrap of parts down beside her; it was the third one. When Han Jiwoo picked it up and fitted it inside the shoulder axis, it went in.
+The android was still in the quiet sector. Checking the last fastening device, Han Jiwoo tugged the three knots one by one, and none came loose. An old machine set a newly brought scrap of parts down beside her; it was the third one. When Han Jiwoo picked it up and fitted it inside the shoulder axis, it went in.
 
 "Where did you get it?"
 
@@ -62,7 +62,7 @@ Han Jiwoo stopped her hands and looked at the scrap, but she left it where it wa
 
 "It fits. Same body, after all."
 
-Beside him, the children were keeping their voices down. When one child tugged another's sleeve to make them quieter still, the child who was tugged shut their mouth.
+Close by, the children were keeping their voices down. When one child tugged another's sleeve to make them quieter still, the child who was tugged shut their mouth.
 
 One of the children crouched beside the last android and spoke in a very small voice.
 
@@ -76,7 +76,7 @@ Sern's hand stopped above the record panel, and Ater took his finger off the wal
 
 For a long while Han Jiwoo couldn't bring herself to speak. Her grip on the fastening device tightened, and one knot cinched a little tighter. Only after she loosened that hand did she turn toward the child.
 
-"If he stays here…"
+"If that one stays here…"
 
 She spoke very low.
 
@@ -86,11 +86,11 @@ The child blinked, looked at Han Jiwoo, then at the android. The android's optic
 
 Han Jiwoo glanced at the last android, then looked back at the child.
 
-"They'll come looking for him. Then it gets dangerous here too."
+"They'll come looking for that one. Then it gets dangerous here too."
 
-"Why would they look for him?"
+"Why would they look for that one?"
 
-"Because he was one of theirs. They don't know they've lost something of theirs. If they count, they'll know. They'll be counting."
+"Because that one was one of theirs. They don't know they've lost something of theirs. If they count, they'll know. They'll be counting."
 
 The child looked at the android's face.
 
@@ -112,7 +112,7 @@ Sion didn't turn his head; he looked at the child's hand. It lay close to the an
 
 The last android's optical eye moved slowly toward the child.
 
-And for a long time, a really long time, he stayed like that. The child held his gaze and didn't move either. Between them, Han Jiwoo held her breath.
+And for a long time, a really long time, the eye stayed like that. The child held that gaze and didn't move either. Between them, Han Jiwoo held her breath.
 
 The old machine standing at the sector entrance took one step in and stopped. The optical eye of that machine, the one that had drawn the cloth back over the dead, was turned toward the child's dirt-marked fingers. The machine looked at its own hand. There was no dirt on it.
 
@@ -120,7 +120,7 @@ Seorin came over quietly.
 
 She lowered herself a little, as if to meet the child at eye level, and spoke briefly.
 
-"I know it's nice being together. That's why we're taking him."
+"I know it's nice being together. That's why we're taking that one."
 
 The child looked at Seorin, but Seorin didn't look away. She watched the child's hand touch the android's knee once and come away, and then she stood.
 
@@ -136,7 +136,7 @@ She told the children.
 
 The children listened without taking their eyes off the android.
 
-The child who had been sticking close to the last android all along touched the faint line of his mouth one last time with a fingertip, as if pressing it on again. The finger stayed on the line. It pressed once more before it lifted.
+The child who had been sticking close to the last android all along touched the faint mouth line one last time with a fingertip, as if pressing it on again. The finger stayed on the line. It pressed once more before it lifted.
 
 "Come back."
 
@@ -148,31 +148,31 @@ Then it went back.
 
 The child looked at their finger and saw that the dirt had rubbed off onto the line, but didn't wipe it away.
 
-A moment later, he moved on his own.
+A moment later, the android moved without help.
 
-Han Jiwoo held out a hand to support him. Before her hand reached him, he braced a hand against the wall and slowly stood.
+Han Jiwoo held out a hand to give support. Before her hand got there, the android braced a hand against the wall and slowly stood.
 
-He didn't use the hand on the side of the twisted shoulder; he pushed against the wall with the other hand and got himself upright. His knee buckled once. The hand on the wall tightened. His fingers scraped the wall. He stood again. Once he was up, the mouth line the child had drawn sat above the child's eye level, so the child tipped their head back to look at it.
+Not the hand on the side of the twisted shoulder; the other hand pushed against the wall and brought the body upright. A knee buckled once. The hand on the wall tightened. The fingers scraped the wall. Upright again. Once standing, the mouth line the child had drawn sat above the child's eye level, so the child tipped their head back to look at it.
 
 Han Jiwoo's outstretched hand was left in the air. She slowly drew it back and held it in her other hand.
 
-He looked once toward the children. He looked in turn at the three standing hand in hand, the fourth holding on to a leg, and the child who had touched the mouth line, and then he turned toward Sion's group and Seorin.
+The android looked once toward the children: in turn at the three standing hand in hand, the fourth holding on to a leg, and the child who had touched the mouth line, and then turned toward Sion's group and Seorin.
 
-The turn took three steps. With each step the twisted shoulder swayed and the three knots pulled tight and slackened, but he didn't grab the shoulder.
+The turn took three steps. With each step the twisted shoulder swayed and the three knots pulled tight and slackened, but no hand went to the shoulder.
 
 Sion counted those three steps, then looked at his blade. It was the new one a Hazran man had given him, with no chips in its edge. He gripped it, but it didn't sit right in his hand yet.
 
-Once he had turned, the last android looked at Seorin. Seorin nodded once, but he didn't nod back; he stood where he was, both feet planted on the floor.
+Turned around, the last android looked at Seorin. Seorin nodded once, but no nod came back; the android stood there, both feet planted on the floor.
 
-"Would be nice if he nodded back."
+"Would be nice to get a nod back."
 
 Luhai said.
 
-"He won't."
+"Won't happen."
 
 Han Jiwoo said.
 
-"Standing is his nod. That's him."
+"Standing is the nod. For that one."
 
 Han Jiwoo closed her eyes and opened them, then murmured, very low.
 
@@ -182,11 +182,11 @@ Han Jiwoo closed her eyes and opened them, then murmured, very low.
 
 Seorin asked.
 
-"He stood up on his own."
+"That one stood up alone."
 
 Han Jiwoo said.
 
-"Nobody holding him. So he's going."
+"Nobody holding on. So that one's going."
 
 Seorin nodded.
 
@@ -206,18 +206,18 @@ Two old machines moved toward the route first. As they passed the sector entranc
 
 Two Hazran men, each carrying a wall panel, fell in behind them. The man without a younger brother was one of them. When the woman with the tired face pressed a cloth into his hand, he took it and carried it along with the wall panel.
 
-The last android took a step. His knee held.
+The last android took a step. The knee held.
 It held on the second step too.
-On the third, a sound came from his shoulder.
-His stride didn't break.
+On the third, a sound came from the shoulder.
+The stride didn't break.
 
-Han Jiwoo walked beside him at the same pace. Half a step behind him, where she could see his back.
+Han Jiwoo walked alongside at the same pace. Half a step behind, where she could see that back.
 
 The child's hand was still raised.
 
-All the way through the sector entrance and around the corner, Han Jiwoo didn't look back, but the android looked back once. The hand was still raised. Once they rounded the corner the hand was out of sight, and he looked ahead.
+All the way through the sector entrance and around the corner, Han Jiwoo didn't look back, but the android looked back once. The hand was still raised. Once they rounded the corner the hand was out of sight, and the gaze went ahead.
 
-From half a step behind, Han Jiwoo watched his back.
+From half a step behind, Han Jiwoo watched that back.
 
 Three knots.
 
@@ -225,4 +225,4 @@ She counted. None had come loose.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

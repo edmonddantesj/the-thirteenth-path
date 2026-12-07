@@ -8,7 +8,7 @@ Their hands were busy, but their eyes kept going back to the same place.
 
 The last android.
 
-Han Jiwoo was still sitting beside him. She had taken her hand back from the surface at the side of his face, but her knees were still on the floor. Where the shard had lodged, she was bleeding a little, and she didn't look at it.
+Han Jiwoo was still sitting beside the android. She had taken her hand back from the surface at the side of that face, but her knees were still on the floor. Where the shard had lodged, she was bleeding a little, and she didn't look at it.
 
 The short mouth line the child had traced over earlier was faintly lit. One optical eye stayed dark, and the other gave a flicker of light only now and then. Every time it flickered, Han Jiwoo's eyes went to it.
 
@@ -92,7 +92,7 @@ The child brushed the shards off the floor by hand before sitting. Han Jiwoo saw
 
 Looking at the last android, the child asked, very small.
 
-"Does he… have to fight again?"
+"Does this one… have to fight again?"
 
 The hands in the room stopped. A man holding up a wounded person's arm stopped just as he was, and Sern's hand stopped over the record panel too. Seorin looked at the child.
 
@@ -112,15 +112,15 @@ She went from child to child, looking at their feet for the shoe's owner, and pu
 
 Sern began writing again, and Seorin took her eyes off the child and looked at the last android.
 
-He still could not move properly. He was still kneeling, just as before.
+The android still could not move properly, and was still kneeling, just as before.
 
-The hand braced on the floor let go of the shard it had been gripping. The shard made a sound as it hit the floor, and the child flinched at the sound. The android's hand was empty, and he left the empty hand where it was on the floor.
+The hand braced on the floor let go of the shard it had been gripping. The shard made a sound as it hit the floor, and the child flinched at the sound. The android's hand was empty, and the empty hand stayed where it was on the floor.
 
-Seorin looked at him once more. Then at Han Jiwoo.
+Seorin looked at the android once more. Then at Han Jiwoo.
 
 She spoke briefly.
 
-"We're keeping him alive."
+"We're keeping that one alive."
 
 When Han Jiwoo raised her head, Seorin had already turned away. Behind her turned back she raised a hand once, and the hand pointed toward the mouth of the route.
 
@@ -158,7 +158,7 @@ Han Jiwoo rested a hand over her inside pocket, then brought that hand close to 
 
 One of the old machines turned away from the mouth of the route, came three steps toward Han Jiwoo and the android, and stopped. As it lowered itself to the height of the kneeling android, its old joints made a sound. It stayed like that.
 
-Sion looked at the three of them. The one kneeling, Han Jiwoo sitting beside him, and the old machine, lowered, three steps off.
+Sion looked at the three of them. The one kneeling, Han Jiwoo sitting beside, and the old machine, lowered, three steps off.
 
 One more line was added to Sern's record panel.
 
@@ -166,4 +166,4 @@ From beyond the collapsed structure, the sound of the circulation line running c
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

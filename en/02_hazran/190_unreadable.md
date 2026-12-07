@@ -65,39 +65,39 @@ Luhai said.
 
 The old machine lowered its arm and stood beside Luhai, half a step ahead of him.
 
-Han Jiwoo was on the same axis as the last android, at the drawn-back distance, beside the wall panel. The arms of the two Hazran men holding up the wall panel shook. She watched what he looked at first and what he reacted to first, then spoke short.
+Han Jiwoo was on the same axis as the last android, at the drawn-back distance, beside the wall panel. The arms of the two Hazran men holding up the wall panel shook. She watched what the android looked at first and reacted to first, then spoke short.
 
 "Not the front. Behind."
 
-He looked behind.
+The android looked behind.
 
 "Third row now."
 
-He stood in front of the third row.
+And stood in front of the third row.
 
 "Stop there and the right opens."
 
-When he stopped, the right opened, and Luhai and the old machine went in there.
+At the stop, the right opened, and Luhai and the old machine went in there.
 
-The gaps between her words grew shorter, and the gaps between his moves too. As Sion saw it, between Han Jiwoo's mouth and the android's feet there was no gap at all.
+The gaps between her words grew shorter, and the gaps between moves too. As Sion saw it, between Han Jiwoo's mouth and the android's feet there was no gap at all.
 
-The last android was on the edge. Every time he came back his shoulder axis made a sound, and his optical eye lost its light.
+The last android was on the edge. At every return the shoulder axis made a sound, and the optical eye lost its light.
 
 A flicker.
 It came back.
 A flicker.
 
-He didn't touch his optical eye with his hand. Han Jiwoo counted the flickers. Four, five.
+No hand went to the optical eye. Han Jiwoo counted the flickers. Four, five.
 
 "Are you okay?"
 
-He didn't answer; he looked at her once with the optical eye that had come back, then looked ahead again.
+No answer; the optical eye that had come back looked at her once, then ahead again.
 
-Han Jiwoo passed the wall panel to a Hazran man, set both empty hands on his shoulder, over the knot, and pressed. The shoulder came up half a knuckle, and when she took her hands away it sank back down.
+Han Jiwoo passed the wall panel to a Hazran man, set both empty hands on the android's shoulder, over the knot, and pressed. The shoulder came up half a knuckle, and when she took her hands away it sank back down.
 
 "I can't fix it now. When it's over."
 
-He was looking ahead.
+The android was looking ahead.
 
 Seorin drew a breath.
 
@@ -131,7 +131,7 @@ Luhai looked at the wall panel, turned his eyes to the narrow inner corridor, th
 
 The two Hazran men set the wall panel down and let their arms hang. Luhai looked at Han Jiwoo, then at the last android.
 
-"His shoulder."
+"That shoulder."
 
 "I know. Go."
 
@@ -143,7 +143,7 @@ Luhai looked back from the corner.
 
 Han Jiwoo looked at him.
 
-"If his shoulder goes, you come down too. Come back together, the two of you."
+"If that shoulder goes, you come down too. Come back together, the two of you."
 
 "Okay."
 
@@ -237,13 +237,13 @@ Han Jiwoo looked at the wall panel she had left standing, and left it there.
 
 Ater came down from above without brushing the dust off his shoulder. Sern tucked the record panel under his arm, and Kael came over from the left axis and tossed away the fragment of panel in his hand. The two old machines stood behind.
 
-The last android stood beside Han Jiwoo. His shoulder axis made a sound, and Han Jiwoo heard it.
+The last android stood beside Han Jiwoo. The shoulder axis made a sound, and Han Jiwoo heard it.
 
 "The front isn't yours. Behind. After they're shaken."
 
-He turned his head and looked at her, then looked ahead again.
+The head turned toward her, then faced ahead again.
 
-Seorin crossed the bulkhead first. Sion, Sern, Ater, Kael, the two old machines, Han Jiwoo. The last android was last. His shoulder touched the edge of the bulkhead, but he didn't stop.
+Seorin crossed the bulkhead first. Sion, Sern, Ater, Kael, the two old machines, Han Jiwoo. The last android was last. A shoulder touched the edge of the bulkhead, without a stop.
 
 Behind them the bulkhead closed quietly. The guidance tone came once more and announced the closed path as closed. This time it was right.
 
@@ -285,7 +285,7 @@ Sern said.
 
 Sion looked at the end of the corridor, but there was no end. His own shadow wasn't on the three rows of light; the light was coming from below. He lifted his foot and set it down, and the boundary light under his foot didn't change color. Not yet.
 
-The last android stood beside him, lifted his foot and set it down. The boundary light under him changed color once and went back.
+The last android stood beside him, lifted a foot and set it down. The boundary light under it changed color once and went back.
 
 "You, it reads."
 
@@ -299,8 +299,8 @@ He said.
 
 "Us, they do not know yet."
 
-Han Jiwoo looked at the color that had gone back under his foot. She set her own foot beside it, but the color didn't change. Their two feet were side by side, one read and one not.
+Han Jiwoo looked at the color that had gone back under the android's foot. She set her own foot beside it, but the color didn't change. Their two feet were side by side, one read and one not.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

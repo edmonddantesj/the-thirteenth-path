@@ -107,7 +107,7 @@ Ater cria.
 
 Quand Sion la vit, ce corps était déjà au-dessus des têtes.
 
-Le dernier androïde pivota comme pour soulever son propre corps. Son épaule reçut le flanc de l'unité qui tombait et en dévia la course. Le mouvement fut fini avant même que les enfants aient pu crier.
+Le dernier androïde pivota comme pour soulever le corps entier. L'épaule reçut le flanc de l'unité qui tombait et en dévia la course. Le mouvement fut fini avant même que les enfants aient pu crier.
 
 L'unité qui tombait alla s'écraser contre le mur d'à côté, la taille à moitié brisée, et le contrecoup tordit fortement l'axe d'épaule qui restait au dernier androïde. Il y eut un bruit de métal qui grinçait. Un des yeux optiques vacilla, sur le point de s'éteindre.
 
@@ -179,4 +179,4 @@ Sern ne leva pas le panneau d'enregistrement pour le montrer.
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

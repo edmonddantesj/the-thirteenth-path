@@ -65,7 +65,7 @@ Luhai parla.
 
 La vieille machine baissa le bras et se plaça à côté de Luhai, un demi-pas devant.
 
-Han Jiwoo était sur le même axe que le dernier androïde. À distance, en retrait, près du panneau mural. Les bras des deux hommes de Hazran qui soutenaient le panneau mural tremblaient. Elle observait ce que l'androïde regardait d'abord, ce à quoi allait sa première réaction, puis parla brièvement.
+Han Jiwoo était sur le même axe que le dernier androïde. À distance, en retrait, près du panneau mural. Les bras des deux hommes de Hazran qui soutenaient le panneau mural tremblaient. Elle observait ce que l'androïde regardait d'abord, ce à quoi allait la première réaction, puis parla brièvement.
 
 « Pas devant. Derrière. »
 
@@ -131,7 +131,7 @@ Luhai regarda le panneau mural, tourna les yeux vers l'étroit couloir intérieu
 
 Les deux hommes de Hazran posèrent le panneau mural et laissèrent pendre leurs bras. Luhai regarda Han Jiwoo, puis le dernier androïde.
 
-« Son épaule. »
+« L'épaule. »
 
 « Je sais. Va. »
 
@@ -243,7 +243,7 @@ Le dernier androïde vint se placer à côté de Han Jiwoo. L'axe d'épaule fit 
 
 La tête de l'androïde se tourna vers elle, puis revint vers l'avant.
 
-Seorin franchit la cloison la première. Sion, Sern, Ater, Kael, les deux vieilles machines, Han Jiwoo. Le dernier androïde passa en dernier. Son épaule heurta le bord de la cloison, mais l'androïde ne s'arrêta pas.
+Seorin franchit la cloison la première. Sion, Sern, Ater, Kael, les deux vieilles machines, Han Jiwoo. Le dernier androïde passa en dernier. L'épaule heurta le bord de la cloison, mais l'androïde ne s'arrêta pas.
 
 Derrière eux, la cloison se referma sans bruit. Le son de guidage revint une fois encore et annonça fermé le chemin fermé. Cette fois, c'était juste.
 
@@ -303,4 +303,4 @@ Han Jiwoo regarda, sous ce pied, la couleur revenue. Elle posa son propre pied �
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

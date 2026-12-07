@@ -132,7 +132,7 @@ Her voice stayed low.
 
 "I'm watching the second reaction."
 
-The last android didn't nod; he waited without moving.
+The last android didn't nod, only waited, motionless.
 
 "What's the second?"
 
@@ -156,9 +156,9 @@ While Luhai looked at the line, a unit came back onto it and stepped on it exact
 
 "I've seen it three times. That's the fourth."
 
-The last android went out and stood at the head of one row. The row re-formed around him, its shoulders lining up on him.
-At that moment he stepped aside.
-When the row tried to step aside with him, the spot that should have been filled perfectly doubled up. Two in one spot.
+The last android went out and stood at the head of one row. The row re-formed around the android, its shoulders lining up on that spot.
+At that moment, a step aside.
+When the row tried to step aside too, the spot that should have been filled perfectly doubled up. Two in one spot.
 Shoulder plates collided.
 
 On the left axis, Kael cut the panel beside the doubled spot, and the light in the circulation line slowed. The doubled two shoved at each other in the slowed light until both stopped.
@@ -213,7 +213,7 @@ Han Jiwoo didn't ask any more and looked at her own wrist. It was the hand that 
 
 Just then, one of the units facing the last android stopped.
 
-Two steps in front of him, very briefly. With its optical eyes on the faded lines on his face, its feet didn't lift.
+Two steps in front of the android, very briefly. With its optical eyes on the faded lines on that face, its feet didn't lift.
 
 Before, this would have been reaction lag, but this time it was different. A recovery line ran on behind that unit, and the recovery line reached the unit's back and stopped. As what was behind it stopped, the whole row fell behind.
 
@@ -246,13 +246,13 @@ Sern drew a short line on the record panel.
 
 Seorin looked at that line, shorter than the others.
 
-The last android didn't move. Han Jiwoo looked at his back as he stood in front of the unit that had stopped two steps away, not going in.
+The last android didn't move. Han Jiwoo looked at the android's back, standing before the unit that had stopped two steps away, not going in.
 
 "Don't go in."
 
-He didn't go in.
+The android didn't go in.
 
-The stopped unit's optical eyes were on his face, on the faded lines a child had drawn. On that unit's face there was nothing, only a smooth surface. The two stood two steps apart, the same height, the same shoulder width, but only one had a lowered shoulder, and only one had a knot at the shoulder.
+The stopped unit's optical eyes were on the android's face, on the faded lines a child had drawn. On that unit's face there was nothing, only a smooth surface. The two stood two steps apart, the same height, the same shoulder width, but only one had a lowered shoulder, and only one had a knot at the shoulder.
 
 Sern counted on his fingers without saying it aloud.
 
@@ -289,19 +289,19 @@ Sern said.
 
 Han Jiwoo looked at the light that had come on alone. The last android, too, saw the unit standing on it without moving.
 One beat.
-He turned and came back to Han Jiwoo, and his shoulder axis made a sound.
+Then a turn, and back to Han Jiwoo; the shoulder axis made a sound.
 
-"Why didn't he go in?"
+"Why didn't that one go in?"
 
 Luhai asked.
 
-"I told him not to."
+"I said not to."
 
 Han Jiwoo said.
 
-"He listened to you?"
+"That one listened to you?"
 
-"I don't know. He didn't go in."
+"I don't know. Didn't go in, though."
 
 The light Seorin saw was still on. Lit later than the lights beside it, it would go out later than them too.
 
@@ -315,4 +315,4 @@ The light that had come on alone was still lit. Luhai came back without stepping
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
