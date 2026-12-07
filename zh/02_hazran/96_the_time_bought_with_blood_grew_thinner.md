@@ -285,7 +285,7 @@
 
 “这个别数。”
 
-这话希昂以前听过。第一天，这个人也是一模一样地说的。说数了，就会连最后一次是什么时候也知道。
+这话希昂以前听过。刚才，这个人也是一模一样地说的。说数了，就会连最后一次是什么时候也知道。
 
 那时候他以为说的是船的趟数。
 
@@ -309,4 +309,4 @@
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>

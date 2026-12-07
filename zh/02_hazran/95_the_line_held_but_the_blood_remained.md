@@ -60,7 +60,7 @@
 
 瑟恩没有回答，而是把手伸向了自己的腰侧。
 
-那里缠着布。是几天前被划伤时缠上的，如今那个地方也又湿透了。
+那里缠着布。是早上被划伤时缠上的，如今那个地方也又湿透了。
 
 “别这样。”
 
@@ -356,4 +356,4 @@
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>

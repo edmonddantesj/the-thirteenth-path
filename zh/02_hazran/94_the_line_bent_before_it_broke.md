@@ -216,9 +216,9 @@
 
 他用右手重新握好武器，没用左手。
 
-希昂一开始没察觉。察觉是在哈隆走到记数板那边划记号的时候。哈隆一直是用左手划的。
+希昂一开始没察觉。察觉是在哈隆走到记数板那边、替纳森划记号的时候。
 
-这次是用右手划的。把武器夹在腋下。
+是用右手划的。把武器夹在腋下。左手连记数板都没搭上来。
 
 “哈隆。”
 
@@ -266,4 +266,4 @@
 
 ---
 
-<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>
+<sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>
