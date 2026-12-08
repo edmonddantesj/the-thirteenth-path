@@ -239,3 +239,4 @@
 - [第二百二十九章 记录的第一间封存室](02_hazran/229_records_first_prison.md)
 - [第二百三十章 留存着埋下的方式](02_hazran/230_buried_not_deleted.md)
 - [第二百三十一章 看见同一段过去的人们](02_hazran/231_same_past.md)
+- [第二百三十二章 不那么虚假的地图](02_hazran/232_less_false_map.md)

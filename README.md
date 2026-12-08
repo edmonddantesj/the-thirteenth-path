@@ -328,6 +328,7 @@ Each language directory is organized by arc:
 - [229. 기록의 첫 감옥](ko/02_hazran/229_records_first_prison.md)
 - [230. 남긴 채 묻는 방식](ko/02_hazran/230_buried_not_deleted.md)
 - [231. 같은 과거를 본 사람들](ko/02_hazran/231_same_past.md)
+- [232. 덜 거짓된 지도](ko/02_hazran/232_less_false_map.md)
 
 ### English
 
@@ -566,6 +567,7 @@ Each language directory is organized by arc:
 - [229. Record's First Prison](en/02_hazran/229_records_first_prison.md)
 - [230. Buried, Not Deleted](en/02_hazran/230_buried_not_deleted.md)
 - [231. Same Past](en/02_hazran/231_same_past.md)
+- [232. Less False Map](en/02_hazran/232_less_false_map.md)
 
 ### Japanese
 
@@ -804,6 +806,7 @@ Each language directory is organized by arc:
 - [EP229. RECORDS FIRST PRISON](ja/02_hazran/229_records_first_prison.md)
 - [EP230. BURIED NOT DELETED](ja/02_hazran/230_buried_not_deleted.md)
 - [EP231. SAME PAST](ja/02_hazran/231_same_past.md)
+- [EP232. LESS FALSE MAP](ja/02_hazran/232_less_false_map.md)
 
 ### Chinese
 
@@ -1042,6 +1045,7 @@ Each language directory is organized by arc:
 - [第二百二十九章 记录的第一间封存室](zh/02_hazran/229_records_first_prison.md)
 - [第二百三十章 留存着埋下的方式](zh/02_hazran/230_buried_not_deleted.md)
 - [第二百三十一章 看见同一段过去的人们](zh/02_hazran/231_same_past.md)
+- [第二百三十二章 不那么虚假的地图](zh/02_hazran/232_less_false_map.md)
 
 ### French
 
@@ -1280,6 +1284,7 @@ Each language directory is organized by arc:
 - [Chapitre 229 — La première prison des archives](fr/02_hazran/229_records_first_prison.md)
 - [Chapitre 230 — Enfoui, pas effacé](fr/02_hazran/230_buried_not_deleted.md)
 - [Chapitre 231 — Le même passé](fr/02_hazran/231_same_past.md)
+- [Chapitre 232 — Une carte moins fausse](fr/02_hazran/232_less_false_map.md)
 
 ### Spanish
 
@@ -1518,7 +1523,8 @@ Each language directory is organized by arc:
 - [Capítulo 229 — La primera prisión del registro](es/02_hazran/229_records_first_prison.md)
 - [Capítulo 230 — Enterrar sin borrar](es/02_hazran/230_buried_not_deleted.md)
 - [Capítulo 231 — Los que vieron el mismo pasado](es/02_hazran/231_same_past.md)
+- [Capítulo 232 — Un mapa menos falso](es/02_hazran/232_less_false_map.md)
 
 ## Status
 
-Public archive currently published through Episode 231 in Korean, Episode 231 in English, Episode 231 in Japanese, Episode 231 in French, Episode 231 in Chinese (Simplified), and Episode 231 in Spanish.
+Public archive currently published through Episode 232 in Korean, Episode 232 in English, Episode 232 in Japanese, Episode 232 in French, Episode 232 in Chinese (Simplified), and Episode 232 in Spanish.
