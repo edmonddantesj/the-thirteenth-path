@@ -329,6 +329,7 @@ Each language directory is organized by arc:
 - [230. 남긴 채 묻는 방식](ko/02_hazran/230_buried_not_deleted.md)
 - [231. 같은 과거를 본 사람들](ko/02_hazran/231_same_past.md)
 - [232. 덜 거짓된 지도](ko/02_hazran/232_less_false_map.md)
+- [233. 닫히지 않은 선](ko/02_hazran/233_unclosed_line.md)
 
 ### English
 
@@ -568,6 +569,7 @@ Each language directory is organized by arc:
 - [230. Buried, Not Deleted](en/02_hazran/230_buried_not_deleted.md)
 - [231. Same Past](en/02_hazran/231_same_past.md)
 - [232. Less False Map](en/02_hazran/232_less_false_map.md)
+- [233. Unclosed Line](en/02_hazran/233_unclosed_line.md)
 
 ### Japanese
 
@@ -807,6 +809,7 @@ Each language directory is organized by arc:
 - [EP230. BURIED NOT DELETED](ja/02_hazran/230_buried_not_deleted.md)
 - [EP231. SAME PAST](ja/02_hazran/231_same_past.md)
 - [EP232. LESS FALSE MAP](ja/02_hazran/232_less_false_map.md)
+- [EP233. UNCLOSED LINE](ja/02_hazran/233_unclosed_line.md)
 
 ### Chinese
 
@@ -1046,6 +1049,7 @@ Each language directory is organized by arc:
 - [第二百三十章 留存着埋下的方式](zh/02_hazran/230_buried_not_deleted.md)
 - [第二百三十一章 看见同一段过去的人们](zh/02_hazran/231_same_past.md)
 - [第二百三十二章 不那么虚假的地图](zh/02_hazran/232_less_false_map.md)
+- [第二百三十三章 没有关上的线](zh/02_hazran/233_unclosed_line.md)
 
 ### French
 
@@ -1285,6 +1289,7 @@ Each language directory is organized by arc:
 - [Chapitre 230 — Enfoui, pas effacé](fr/02_hazran/230_buried_not_deleted.md)
 - [Chapitre 231 — Le même passé](fr/02_hazran/231_same_past.md)
 - [Chapitre 232 — Une carte moins fausse](fr/02_hazran/232_less_false_map.md)
+- [Chapitre 233 — La ligne non refermée](fr/02_hazran/233_unclosed_line.md)
 
 ### Spanish
 
@@ -1524,7 +1529,8 @@ Each language directory is organized by arc:
 - [Capítulo 230 — Enterrar sin borrar](es/02_hazran/230_buried_not_deleted.md)
 - [Capítulo 231 — Los que vieron el mismo pasado](es/02_hazran/231_same_past.md)
 - [Capítulo 232 — Un mapa menos falso](es/02_hazran/232_less_false_map.md)
+- [Capítulo 233 — La línea sin cerrar](es/02_hazran/233_unclosed_line.md)
 
 ## Status
 
-Public archive currently published through Episode 232 in Korean, Episode 232 in English, Episode 232 in Japanese, Episode 232 in French, Episode 232 in Chinese (Simplified), and Episode 232 in Spanish.
+Public archive currently published through Episode 233 in Korean, Episode 233 in English, Episode 233 in Japanese, Episode 233 in French, Episode 233 in Chinese (Simplified), and Episode 233 in Spanish.

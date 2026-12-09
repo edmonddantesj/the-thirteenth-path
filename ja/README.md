@@ -240,3 +240,4 @@
 - [EP230. BURIED NOT DELETED](02_hazran/230_buried_not_deleted.md)
 - [EP231. SAME PAST](02_hazran/231_same_past.md)
 - [EP232. LESS FALSE MAP](02_hazran/232_less_false_map.md)
+- [EP233. UNCLOSED LINE](02_hazran/233_unclosed_line.md)

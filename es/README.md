@@ -236,3 +236,4 @@ Capítulos públicos actuales:
 - [Capítulo 230 — Enterrar sin borrar](02_hazran/230_buried_not_deleted.md)
 - [Capítulo 231 — Los que vieron el mismo pasado](02_hazran/231_same_past.md)
 - [Capítulo 232 — Un mapa menos falso](02_hazran/232_less_false_map.md)
+- [Capítulo 233 — La línea sin cerrar](02_hazran/233_unclosed_line.md)
