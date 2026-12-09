@@ -241,3 +241,4 @@
 - [230화. 남긴 채 묻는 방식](02_hazran/230_buried_not_deleted.md)
 - [231화. 같은 과거를 본 사람들](02_hazran/231_same_past.md)
 - [232화. 덜 거짓된 지도](02_hazran/232_less_false_map.md)
+- [233화. 닫히지 않은 선](02_hazran/233_unclosed_line.md)

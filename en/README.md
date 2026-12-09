@@ -240,3 +240,4 @@ Current public English release:
 - [Episode 230. Buried, Not Deleted](02_hazran/230_buried_not_deleted.md)
 - [Episode 231. Same Past](02_hazran/231_same_past.md)
 - [Episode 232. Less False Map](02_hazran/232_less_false_map.md)
+- [Episode 233. Unclosed Line](02_hazran/233_unclosed_line.md)
