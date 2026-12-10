@@ -241,3 +241,4 @@ Current public English release:
 - [Episode 231. Same Past](02_hazran/231_same_past.md)
 - [Episode 232. Less False Map](02_hazran/232_less_false_map.md)
 - [Episode 233. Unclosed Line](02_hazran/233_unclosed_line.md)
+- [Episode 234. Nothing Happened](02_hazran/234_nothing_happened.md)

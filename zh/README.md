@@ -241,3 +241,4 @@
 - [第二百三十一章 看见同一段过去的人们](02_hazran/231_same_past.md)
 - [第二百三十二章 不那么虚假的地图](02_hazran/232_less_false_map.md)
 - [第二百三十三章 没有关上的线](02_hazran/233_unclosed_line.md)
+- [第二百三十四章 什么也没发生过的皇帝](02_hazran/234_nothing_happened.md)
