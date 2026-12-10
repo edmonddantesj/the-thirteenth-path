@@ -241,3 +241,4 @@ Chapitres publics actuels :
 - [Chapitre 231 — Le même passé](02_hazran/231_same_past.md)
 - [Chapitre 232 — Une carte moins fausse](02_hazran/232_less_false_map.md)
 - [Chapitre 233 — La ligne non refermée](02_hazran/233_unclosed_line.md)
+- [Chapitre 234 — Rien ne s'est passé](02_hazran/234_nothing_happened.md)

@@ -241,3 +241,4 @@
 - [EP231. SAME PAST](02_hazran/231_same_past.md)
 - [EP232. LESS FALSE MAP](02_hazran/232_less_false_map.md)
 - [EP233. UNCLOSED LINE](02_hazran/233_unclosed_line.md)
+- [EP234. NOTHING HAPPENED](02_hazran/234_nothing_happened.md)

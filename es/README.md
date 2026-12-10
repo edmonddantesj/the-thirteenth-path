@@ -237,3 +237,4 @@ Capítulos públicos actuales:
 - [Capítulo 231 — Los que vieron el mismo pasado](02_hazran/231_same_past.md)
 - [Capítulo 232 — Un mapa menos falso](02_hazran/232_less_false_map.md)
 - [Capítulo 233 — La línea sin cerrar](02_hazran/233_unclosed_line.md)
+- [Capítulo 234 — El emperador, como si nada](02_hazran/234_nothing_happened.md)

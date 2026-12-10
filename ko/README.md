@@ -242,3 +242,4 @@
 - [231화. 같은 과거를 본 사람들](02_hazran/231_same_past.md)
 - [232화. 덜 거짓된 지도](02_hazran/232_less_false_map.md)
 - [233화. 닫히지 않은 선](02_hazran/233_unclosed_line.md)
+- [234화. 아무 일도 없었던 황제](02_hazran/234_nothing_happened.md)
