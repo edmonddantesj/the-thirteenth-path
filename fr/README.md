@@ -242,3 +242,4 @@ Chapitres publics actuels :
 - [Chapitre 232 — Une carte moins fausse](02_hazran/232_less_false_map.md)
 - [Chapitre 233 — La ligne non refermée](02_hazran/233_unclosed_line.md)
 - [Chapitre 234 — Rien ne s'est passé](02_hazran/234_nothing_happened.md)
+- [Chapitre 235 — Le fragment subsistant](02_hazran/235_remaining_fragment.md)

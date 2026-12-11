@@ -242,3 +242,4 @@
 - [第二百三十二章 不那么虚假的地图](02_hazran/232_less_false_map.md)
 - [第二百三十三章 没有关上的线](02_hazran/233_unclosed_line.md)
 - [第二百三十四章 什么也没发生过的皇帝](02_hazran/234_nothing_happened.md)
+- [第二百三十五章 遗留碎片的气味](02_hazran/235_remaining_fragment.md)
