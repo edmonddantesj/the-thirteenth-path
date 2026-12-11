@@ -243,3 +243,4 @@
 - [232화. 덜 거짓된 지도](02_hazran/232_less_false_map.md)
 - [233화. 닫히지 않은 선](02_hazran/233_unclosed_line.md)
 - [234화. 아무 일도 없었던 황제](02_hazran/234_nothing_happened.md)
+- [235화. 남겨진 조각의 냄새](02_hazran/235_remaining_fragment.md)

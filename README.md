@@ -331,6 +331,7 @@ Each language directory is organized by arc:
 - [232. 덜 거짓된 지도](ko/02_hazran/232_less_false_map.md)
 - [233. 닫히지 않은 선](ko/02_hazran/233_unclosed_line.md)
 - [234. 아무 일도 없었던 황제](ko/02_hazran/234_nothing_happened.md)
+- [235. 남겨진 조각의 냄새](ko/02_hazran/235_remaining_fragment.md)
 
 ### English
 
@@ -572,6 +573,7 @@ Each language directory is organized by arc:
 - [232. Less False Map](en/02_hazran/232_less_false_map.md)
 - [233. Unclosed Line](en/02_hazran/233_unclosed_line.md)
 - [234. Nothing Happened](en/02_hazran/234_nothing_happened.md)
+- [235. Remaining Fragment](en/02_hazran/235_remaining_fragment.md)
 
 ### Japanese
 
@@ -813,6 +815,7 @@ Each language directory is organized by arc:
 - [EP232. LESS FALSE MAP](ja/02_hazran/232_less_false_map.md)
 - [EP233. UNCLOSED LINE](ja/02_hazran/233_unclosed_line.md)
 - [EP234. NOTHING HAPPENED](ja/02_hazran/234_nothing_happened.md)
+- [EP235. REMAINING FRAGMENT](ja/02_hazran/235_remaining_fragment.md)
 
 ### Chinese
 
@@ -1054,6 +1057,7 @@ Each language directory is organized by arc:
 - [第二百三十二章 不那么虚假的地图](zh/02_hazran/232_less_false_map.md)
 - [第二百三十三章 没有关上的线](zh/02_hazran/233_unclosed_line.md)
 - [第二百三十四章 什么也没发生过的皇帝](zh/02_hazran/234_nothing_happened.md)
+- [第二百三十五章 遗留碎片的气味](zh/02_hazran/235_remaining_fragment.md)
 
 ### French
 
@@ -1295,6 +1299,7 @@ Each language directory is organized by arc:
 - [Chapitre 232 — Une carte moins fausse](fr/02_hazran/232_less_false_map.md)
 - [Chapitre 233 — La ligne non refermée](fr/02_hazran/233_unclosed_line.md)
 - [Chapitre 234 — Rien ne s'est passé](fr/02_hazran/234_nothing_happened.md)
+- [Chapitre 235 — Le fragment subsistant](fr/02_hazran/235_remaining_fragment.md)
 
 ### Spanish
 
@@ -1536,7 +1541,8 @@ Each language directory is organized by arc:
 - [Capítulo 232 — Un mapa menos falso](es/02_hazran/232_less_false_map.md)
 - [Capítulo 233 — La línea sin cerrar](es/02_hazran/233_unclosed_line.md)
 - [Capítulo 234 — El emperador, como si nada](es/02_hazran/234_nothing_happened.md)
+- [Capítulo 235 — El olor del fragmento que quedó](es/02_hazran/235_remaining_fragment.md)
 
 ## Status
 
-Public archive currently published through Episode 234 in Korean, Episode 234 in English, Episode 234 in Japanese, Episode 234 in French, Episode 234 in Chinese (Simplified), and Episode 234 in Spanish.
+Public archive currently published through Episode 235 in Korean, Episode 235 in English, Episode 235 in Japanese, Episode 235 in French, Episode 235 in Chinese (Simplified), and Episode 235 in Spanish.
