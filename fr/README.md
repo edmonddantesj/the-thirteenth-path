@@ -243,3 +243,4 @@ Chapitres publics actuels :
 - [Chapitre 233 — La ligne non refermée](02_hazran/233_unclosed_line.md)
 - [Chapitre 234 — Rien ne s'est passé](02_hazran/234_nothing_happened.md)
 - [Chapitre 235 — Le fragment subsistant](02_hazran/235_remaining_fragment.md)
+- [Chapitre 236 — Le même côté](02_hazran/236_same_side.md)

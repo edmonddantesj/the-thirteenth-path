@@ -243,3 +243,4 @@ Current public English release:
 - [Episode 233. Unclosed Line](02_hazran/233_unclosed_line.md)
 - [Episode 234. Nothing Happened](02_hazran/234_nothing_happened.md)
 - [Episode 235. Remaining Fragment](02_hazran/235_remaining_fragment.md)
+- [Episode 236. Same Side](02_hazran/236_same_side.md)

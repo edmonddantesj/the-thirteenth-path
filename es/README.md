@@ -239,3 +239,4 @@ Capítulos públicos actuales:
 - [Capítulo 233 — La línea sin cerrar](02_hazran/233_unclosed_line.md)
 - [Capítulo 234 — El emperador, como si nada](02_hazran/234_nothing_happened.md)
 - [Capítulo 235 — El olor del fragmento que quedó](02_hazran/235_remaining_fragment.md)
+- [Capítulo 236 — Los que reconocieron el mismo lado](02_hazran/236_same_side.md)
