@@ -243,3 +243,4 @@
 - [EP233. UNCLOSED LINE](02_hazran/233_unclosed_line.md)
 - [EP234. NOTHING HAPPENED](02_hazran/234_nothing_happened.md)
 - [EP235. REMAINING FRAGMENT](02_hazran/235_remaining_fragment.md)
+- [EP236. SAME SIDE](02_hazran/236_same_side.md)
