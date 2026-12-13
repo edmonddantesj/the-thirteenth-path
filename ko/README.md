@@ -245,3 +245,4 @@
 - [234화. 아무 일도 없었던 황제](02_hazran/234_nothing_happened.md)
 - [235화. 남겨진 조각의 냄새](02_hazran/235_remaining_fragment.md)
 - [236화. 같은 쪽을 알아본 사람들](02_hazran/236_same_side.md)
+- [237화. 살아 있는 길의 감각](02_hazran/237_living_path.md)

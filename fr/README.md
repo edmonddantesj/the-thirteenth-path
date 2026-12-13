@@ -244,3 +244,4 @@ Chapitres publics actuels :
 - [Chapitre 234 — Rien ne s'est passé](02_hazran/234_nothing_happened.md)
 - [Chapitre 235 — Le fragment subsistant](02_hazran/235_remaining_fragment.md)
 - [Chapitre 236 — Le même côté](02_hazran/236_same_side.md)
+- [Chapitre 237 — Le chemin vivant](02_hazran/237_living_path.md)

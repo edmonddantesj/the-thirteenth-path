@@ -333,6 +333,7 @@ Each language directory is organized by arc:
 - [234. 아무 일도 없었던 황제](ko/02_hazran/234_nothing_happened.md)
 - [235. 남겨진 조각의 냄새](ko/02_hazran/235_remaining_fragment.md)
 - [236. 같은 쪽을 알아본 사람들](ko/02_hazran/236_same_side.md)
+- [237. 살아 있는 길의 감각](ko/02_hazran/237_living_path.md)
 
 ### English
 
@@ -576,6 +577,7 @@ Each language directory is organized by arc:
 - [234. Nothing Happened](en/02_hazran/234_nothing_happened.md)
 - [235. Remaining Fragment](en/02_hazran/235_remaining_fragment.md)
 - [236. Same Side](en/02_hazran/236_same_side.md)
+- [237. Living Path](en/02_hazran/237_living_path.md)
 
 ### Japanese
 
@@ -819,6 +821,7 @@ Each language directory is organized by arc:
 - [EP234. NOTHING HAPPENED](ja/02_hazran/234_nothing_happened.md)
 - [EP235. REMAINING FRAGMENT](ja/02_hazran/235_remaining_fragment.md)
 - [EP236. SAME SIDE](ja/02_hazran/236_same_side.md)
+- [EP237. LIVING PATH](ja/02_hazran/237_living_path.md)
 
 ### Chinese
 
@@ -1062,6 +1065,7 @@ Each language directory is organized by arc:
 - [第二百三十四章 什么也没发生过的皇帝](zh/02_hazran/234_nothing_happened.md)
 - [第二百三十五章 遗留碎片的气味](zh/02_hazran/235_remaining_fragment.md)
 - [第二百三十六章 认出同一边的人们](zh/02_hazran/236_same_side.md)
+- [第二百三十七章 活着的路的感觉](zh/02_hazran/237_living_path.md)
 
 ### French
 
@@ -1305,6 +1309,7 @@ Each language directory is organized by arc:
 - [Chapitre 234 — Rien ne s'est passé](fr/02_hazran/234_nothing_happened.md)
 - [Chapitre 235 — Le fragment subsistant](fr/02_hazran/235_remaining_fragment.md)
 - [Chapitre 236 — Le même côté](fr/02_hazran/236_same_side.md)
+- [Chapitre 237 — Le chemin vivant](fr/02_hazran/237_living_path.md)
 
 ### Spanish
 
@@ -1548,7 +1553,8 @@ Each language directory is organized by arc:
 - [Capítulo 234 — El emperador, como si nada](es/02_hazran/234_nothing_happened.md)
 - [Capítulo 235 — El olor del fragmento que quedó](es/02_hazran/235_remaining_fragment.md)
 - [Capítulo 236 — Los que reconocieron el mismo lado](es/02_hazran/236_same_side.md)
+- [Capítulo 237 — La sensación de un camino vivo](es/02_hazran/237_living_path.md)
 
 ## Status
 
-Public archive currently published through Episode 236 in Korean, Episode 236 in English, Episode 236 in Japanese, Episode 236 in French, Episode 236 in Chinese (Simplified), and Episode 236 in Spanish.
+Public archive currently published through Episode 237 in Korean, Episode 237 in English, Episode 237 in Japanese, Episode 237 in French, Episode 237 in Chinese (Simplified), and Episode 237 in Spanish.
