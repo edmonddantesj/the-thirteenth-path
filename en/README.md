@@ -244,3 +244,4 @@ Current public English release:
 - [Episode 234. Nothing Happened](02_hazran/234_nothing_happened.md)
 - [Episode 235. Remaining Fragment](02_hazran/235_remaining_fragment.md)
 - [Episode 236. Same Side](02_hazran/236_same_side.md)
+- [Episode 237. Living Path](02_hazran/237_living_path.md)

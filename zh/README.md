@@ -244,3 +244,4 @@
 - [第二百三十四章 什么也没发生过的皇帝](02_hazran/234_nothing_happened.md)
 - [第二百三十五章 遗留碎片的气味](02_hazran/235_remaining_fragment.md)
 - [第二百三十六章 认出同一边的人们](02_hazran/236_same_side.md)
+- [第二百三十七章 活着的路的感觉](02_hazran/237_living_path.md)
