@@ -245,3 +245,4 @@ Chapitres publics actuels :
 - [Chapitre 235 — Le fragment subsistant](02_hazran/235_remaining_fragment.md)
 - [Chapitre 236 — Le même côté](02_hazran/236_same_side.md)
 - [Chapitre 237 — Le chemin vivant](02_hazran/237_living_path.md)
+- [Chapitre 238 — La première phrase](02_hazran/238_first_sentence.md)

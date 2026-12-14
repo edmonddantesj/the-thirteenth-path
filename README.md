@@ -334,6 +334,7 @@ Each language directory is organized by arc:
 - [235. 남겨진 조각의 냄새](ko/02_hazran/235_remaining_fragment.md)
 - [236. 같은 쪽을 알아본 사람들](ko/02_hazran/236_same_side.md)
 - [237. 살아 있는 길의 감각](ko/02_hazran/237_living_path.md)
+- [238. 폐하 손에 올라온 문장](ko/02_hazran/238_first_sentence.md)
 
 ### English
 
@@ -578,6 +579,7 @@ Each language directory is organized by arc:
 - [235. Remaining Fragment](en/02_hazran/235_remaining_fragment.md)
 - [236. Same Side](en/02_hazran/236_same_side.md)
 - [237. Living Path](en/02_hazran/237_living_path.md)
+- [238. First Sentence](en/02_hazran/238_first_sentence.md)
 
 ### Japanese
 
@@ -822,6 +824,7 @@ Each language directory is organized by arc:
 - [EP235. REMAINING FRAGMENT](ja/02_hazran/235_remaining_fragment.md)
 - [EP236. SAME SIDE](ja/02_hazran/236_same_side.md)
 - [EP237. LIVING PATH](ja/02_hazran/237_living_path.md)
+- [EP238. FIRST SENTENCE](ja/02_hazran/238_first_sentence.md)
 
 ### Chinese
 
@@ -1066,6 +1069,7 @@ Each language directory is organized by arc:
 - [第二百三十五章 遗留碎片的气味](zh/02_hazran/235_remaining_fragment.md)
 - [第二百三十六章 认出同一边的人们](zh/02_hazran/236_same_side.md)
 - [第二百三十七章 活着的路的感觉](zh/02_hazran/237_living_path.md)
+- [第二百三十八章 呈到陛下手上的句子](zh/02_hazran/238_first_sentence.md)
 
 ### French
 
@@ -1310,6 +1314,7 @@ Each language directory is organized by arc:
 - [Chapitre 235 — Le fragment subsistant](fr/02_hazran/235_remaining_fragment.md)
 - [Chapitre 236 — Le même côté](fr/02_hazran/236_same_side.md)
 - [Chapitre 237 — Le chemin vivant](fr/02_hazran/237_living_path.md)
+- [Chapitre 238 — La première phrase](fr/02_hazran/238_first_sentence.md)
 
 ### Spanish
 
@@ -1554,7 +1559,8 @@ Each language directory is organized by arc:
 - [Capítulo 235 — El olor del fragmento que quedó](es/02_hazran/235_remaining_fragment.md)
 - [Capítulo 236 — Los que reconocieron el mismo lado](es/02_hazran/236_same_side.md)
 - [Capítulo 237 — La sensación de un camino vivo](es/02_hazran/237_living_path.md)
+- [Capítulo 238 — La frase que llegó a manos de Su Majestad](es/02_hazran/238_first_sentence.md)
 
 ## Status
 
-Public archive currently published through Episode 237 in Korean, Episode 237 in English, Episode 237 in Japanese, Episode 237 in French, Episode 237 in Chinese (Simplified), and Episode 237 in Spanish.
+Public archive currently published through Episode 238 in Korean, Episode 238 in English, Episode 238 in Japanese, Episode 238 in French, Episode 238 in Chinese (Simplified), and Episode 238 in Spanish.
