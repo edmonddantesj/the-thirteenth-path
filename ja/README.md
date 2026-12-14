@@ -245,3 +245,4 @@
 - [EP235. REMAINING FRAGMENT](02_hazran/235_remaining_fragment.md)
 - [EP236. SAME SIDE](02_hazran/236_same_side.md)
 - [EP237. LIVING PATH](02_hazran/237_living_path.md)
+- [EP238. FIRST SENTENCE](02_hazran/238_first_sentence.md)
