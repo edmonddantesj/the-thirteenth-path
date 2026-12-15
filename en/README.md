@@ -246,3 +246,4 @@ Current public English release:
 - [Episode 236. Same Side](02_hazran/236_same_side.md)
 - [Episode 237. Living Path](02_hazran/237_living_path.md)
 - [Episode 238. First Sentence](02_hazran/238_first_sentence.md)
+- [Episode 239. Cannot Rename](02_hazran/239_cannot_rename.md)
