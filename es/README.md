@@ -242,3 +242,4 @@ Capítulos públicos actuales:
 - [Capítulo 236 — Los que reconocieron el mismo lado](02_hazran/236_same_side.md)
 - [Capítulo 237 — La sensación de un camino vivo](02_hazran/237_living_path.md)
 - [Capítulo 238 — La frase que llegó a manos de Su Majestad](02_hazran/238_first_sentence.md)
+- [Capítulo 239 — El hombre que no pudo cambiar el nombre](02_hazran/239_cannot_rename.md)
