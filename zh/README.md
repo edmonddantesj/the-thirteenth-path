@@ -247,3 +247,4 @@
 - [第二百三十七章 活着的路的感觉](02_hazran/237_living_path.md)
 - [第二百三十八章 呈到陛下手上的句子](02_hazran/238_first_sentence.md)
 - [第二百三十九章 没能改掉名字的人](02_hazran/239_cannot_rename.md)
+- [第二百四十章 并非死路](02_hazran/240_not_dead_path.md)

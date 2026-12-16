@@ -336,6 +336,7 @@ Each language directory is organized by arc:
 - [237. 살아 있는 길의 감각](ko/02_hazran/237_living_path.md)
 - [238. 폐하 손에 올라온 문장](ko/02_hazran/238_first_sentence.md)
 - [239. 이름을 바꾸지 못한 사람](ko/02_hazran/239_cannot_rename.md)
+- [240. 죽은 길이 아닌](ko/02_hazran/240_not_dead_path.md)
 
 ### English
 
@@ -582,6 +583,7 @@ Each language directory is organized by arc:
 - [237. Living Path](en/02_hazran/237_living_path.md)
 - [238. First Sentence](en/02_hazran/238_first_sentence.md)
 - [239. Cannot Rename](en/02_hazran/239_cannot_rename.md)
+- [240. Not Dead Path](en/02_hazran/240_not_dead_path.md)
 
 ### Japanese
 
@@ -828,6 +830,7 @@ Each language directory is organized by arc:
 - [EP237. LIVING PATH](ja/02_hazran/237_living_path.md)
 - [EP238. FIRST SENTENCE](ja/02_hazran/238_first_sentence.md)
 - [EP239. CANNOT RENAME](ja/02_hazran/239_cannot_rename.md)
+- [EP240. NOT DEAD PATH](ja/02_hazran/240_not_dead_path.md)
 
 ### Chinese
 
@@ -1074,6 +1077,7 @@ Each language directory is organized by arc:
 - [第二百三十七章 活着的路的感觉](zh/02_hazran/237_living_path.md)
 - [第二百三十八章 呈到陛下手上的句子](zh/02_hazran/238_first_sentence.md)
 - [第二百三十九章 没能改掉名字的人](zh/02_hazran/239_cannot_rename.md)
+- [第二百四十章 并非死路](zh/02_hazran/240_not_dead_path.md)
 
 ### French
 
@@ -1320,6 +1324,7 @@ Each language directory is organized by arc:
 - [Chapitre 237 — Le chemin vivant](fr/02_hazran/237_living_path.md)
 - [Chapitre 238 — La première phrase](fr/02_hazran/238_first_sentence.md)
 - [Chapitre 239 — Ce qui ne peut être renommé](fr/02_hazran/239_cannot_rename.md)
+- [Chapitre 240 — Le chemin qui n'est pas mort](fr/02_hazran/240_not_dead_path.md)
 
 ### Spanish
 
@@ -1566,7 +1571,8 @@ Each language directory is organized by arc:
 - [Capítulo 237 — La sensación de un camino vivo](es/02_hazran/237_living_path.md)
 - [Capítulo 238 — La frase que llegó a manos de Su Majestad](es/02_hazran/238_first_sentence.md)
 - [Capítulo 239 — El hombre que no pudo cambiar el nombre](es/02_hazran/239_cannot_rename.md)
+- [Capítulo 240 — Un camino que no está muerto](es/02_hazran/240_not_dead_path.md)
 
 ## Status
 
-Public archive currently published through Episode 239 in Korean, Episode 239 in English, Episode 239 in Japanese, Episode 239 in French, Episode 239 in Chinese (Simplified), and Episode 239 in Spanish.
+Public archive currently published through Episode 240 in Korean, Episode 240 in English, Episode 240 in Japanese, Episode 240 in French, Episode 240 in Chinese (Simplified), and Episode 240 in Spanish.
