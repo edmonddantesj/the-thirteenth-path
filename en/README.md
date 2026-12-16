@@ -247,3 +247,4 @@ Current public English release:
 - [Episode 237. Living Path](02_hazran/237_living_path.md)
 - [Episode 238. First Sentence](02_hazran/238_first_sentence.md)
 - [Episode 239. Cannot Rename](02_hazran/239_cannot_rename.md)
+- [Episode 240. Not Dead Path](02_hazran/240_not_dead_path.md)

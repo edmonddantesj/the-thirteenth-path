@@ -243,3 +243,4 @@ Capítulos públicos actuales:
 - [Capítulo 237 — La sensación de un camino vivo](02_hazran/237_living_path.md)
 - [Capítulo 238 — La frase que llegó a manos de Su Majestad](02_hazran/238_first_sentence.md)
 - [Capítulo 239 — El hombre que no pudo cambiar el nombre](02_hazran/239_cannot_rename.md)
+- [Capítulo 240 — Un camino que no está muerto](02_hazran/240_not_dead_path.md)

@@ -247,3 +247,4 @@ Chapitres publics actuels :
 - [Chapitre 237 — Le chemin vivant](02_hazran/237_living_path.md)
 - [Chapitre 238 — La première phrase](02_hazran/238_first_sentence.md)
 - [Chapitre 239 — Ce qui ne peut être renommé](02_hazran/239_cannot_rename.md)
+- [Chapitre 240 — Le chemin qui n'est pas mort](02_hazran/240_not_dead_path.md)

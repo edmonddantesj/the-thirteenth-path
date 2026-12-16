@@ -247,3 +247,4 @@
 - [EP237. LIVING PATH](02_hazran/237_living_path.md)
 - [EP238. FIRST SENTENCE](02_hazran/238_first_sentence.md)
 - [EP239. CANNOT RENAME](02_hazran/239_cannot_rename.md)
+- [EP240. NOT DEAD PATH](02_hazran/240_not_dead_path.md)

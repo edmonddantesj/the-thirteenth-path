@@ -248,3 +248,4 @@
 - [237화. 살아 있는 길의 감각](02_hazran/237_living_path.md)
 - [238화. 폐하 손에 올라온 문장](02_hazran/238_first_sentence.md)
 - [239화. 이름을 바꾸지 못한 사람](02_hazran/239_cannot_rename.md)
+- [240화. 죽은 길이 아닌](02_hazran/240_not_dead_path.md)
