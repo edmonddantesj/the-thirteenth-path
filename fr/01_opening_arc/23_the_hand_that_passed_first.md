@@ -86,7 +86,7 @@ Ater ne répondit pas.
 
 « La structure, il suffira de revenir la lire. Cette personne-là, même si on revient, ne sera plus ici. »
 
-À ces mots, Sion eut un très léger sourire en coin. La réaction intérieure était instable, mais encore vivante. Une personne, en revanche, pour peu qu'elle s'éloigne encore un peu, se dissolvait tout simplement dans l'espace, de ce côté-ci de l'amas stellaire extérieur.
+À ces mots, Sion eut un très léger sourire en coin.
 
 Il releva enfin la tête.
 

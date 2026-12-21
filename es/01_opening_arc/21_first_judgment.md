@@ -272,7 +272,7 @@ Sern añadió en voz queda.
 
 Seorin soltó el aire.
 
-—Entonces ahora toca bajar de verdad.
+—Entonces ahora toca bajar.
 
 Solo entonces Sion apartó los ojos de la estructura y asintió.
 

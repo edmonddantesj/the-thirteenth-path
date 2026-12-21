@@ -157,8 +157,6 @@
 
 不出声定下，没听见的人就到最后都不会知道。
 
-在那里面的某个地方，有阿珂。
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>

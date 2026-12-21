@@ -382,10 +382,6 @@ Instead, very quietly, something close to relief—close to certainty—remained
 
 "That is the answer I was waiting to hear."
 
-With that single line, Sion felt it clearly.
-
-Now, truly, the inside and the outside of the Empire were beginning to stand on the same question for the first time.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

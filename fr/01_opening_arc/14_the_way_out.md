@@ -1,5 +1,11 @@
 # Chapitre 14 — La sortie
 
+Elia replia le sachet de biscuits et le rangea dans le tiroir.
+
+« Alors, recomposez-vous un visage et sortez. »
+Elle le dit sans lever la voix.
+« À partir de maintenant, ceux qui vivent longtemps, ce sont ceux qui font semblant de se cacher en allant le plus loin. »
+
 Même au moment de quitter le dépôt d'Elia, l'air de la pièce ne s'était pas tout à fait détendu.
 
 Sur le seuil, Seorin reprit les mots d'Elia.
@@ -37,7 +43,7 @@ Elle ne faisait pas étalage de sa connaissance des lieux et ne se retournait pa
 Sern, à côté d'elle, lisait en silence le tracé de Yona.
 Quel passage elle évitait délibérément là où plusieurs ruelles se croisaient, sur quelle ombre elle posait un regard de plus, devant quelle porte, même fermée, elle ne passait pas sans s'arrêter. Ce genre de personnes ne figurait sur aucun plan officiel, mais en réalité, elles étaient souvent plus précises qu'une carte.
 
-Seorin s'en aperçut et dit à voix basse :
+Seorin s'en aperçut et dit :
 
 « Vous êtes en train de vous lire la route l'un l'autre, tous les deux. »
 
@@ -79,10 +85,7 @@ Ater détourna le regard.
 
 « Là, vous avez raison. »
 
-L'échange s'arrêta là, mais ils se lisaient un peu plus vite qu'un instant plus tôt.
-Ils n'étaient pas tout à fait à l'aise. Mais au moins, on commençait peu à peu à voir dans quelle langue l'autre pensait.
-
-Après deux détours au bout de la ruelle, l'odeur humide de l'intérieur du port s'atténua peu à peu, et un air extérieur plus froid commença à s'y mêler. Les entrepôts et les bâtiments de stockage se raréfièrent, remplacés par des amas d'épaves et des débris de passerelles d'accès. Arrivé là, on n'était plus dans l'intérieur de la ville, mais sur la frange que la ville retenait à grand-peine tout en l'abandonnant. Si l'intérieur était l'endroit où l'on cachait les noms et les objets, cette frange était l'endroit où l'on jetait dehors ce qu'on avait caché, sans pouvoir tout à fait couper le lien.
+Après deux détours au bout de la ruelle, l'odeur humide de l'intérieur du port s'atténua peu à peu, et un air extérieur plus froid commença à s'y mêler. Les entrepôts et les bâtiments de stockage se raréfièrent, remplacés par des amas d'épaves et des débris de passerelles d'accès. Ici seulement, les feux de surveillance au-dessus de leurs têtes brûlaient encore. Arrivé là, on n'était plus dans l'intérieur de la ville, mais sur la frange que la ville retenait à grand-peine tout en l'abandonnant. Si l'intérieur était l'endroit où l'on cachait les noms et les objets, cette frange était l'endroit où l'on jetait dehors ce qu'on avait caché, sans pouvoir tout à fait couper le lien.
 
 Yona ralentit.
 
@@ -174,7 +177,7 @@ Yona, le dos contre la paroi métallique, regarda le plafond. Une lampe était g
 
 Sern leva la tête en entendant cela. S'il avait entendu cette réponse à la Chambre de Reconnaissance, il l'aurait classée parmi les affaires en suspens. Ici, apparemment, on ne parlait pas d'affaire en suspens, mais de latitude.
 
-Sion intervint à voix basse :
+Sion intervint :
 
 « Autrement dit, ça fait une vingtaine de fois qu'elle dit qu'elle a pas encore décidé, celle-là. »
 
@@ -186,7 +189,6 @@ Sion intervint à voix basse :
 
 Ater ferma très brièvement les yeux, puis les rouvrit.
 Le visage de son père, Kairon, passa devant lui.
-Il descendait maintenant, de ses propres pieds, toujours plus profond le long d'une voie qui avait été fermée.
 
 Sern vit ce bref intervalle où les yeux de Son Excellence se fermaient puis se rouvraient.
 

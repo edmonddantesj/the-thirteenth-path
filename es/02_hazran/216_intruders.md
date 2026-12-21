@@ -342,11 +342,6 @@ despertó en silencio bajo la superficie.
 
 La puerta aún no se abrió.
 
-Aun así, Sion lo supo.
-
-A partir de ahí
-empezaba un tramo en el que no podían equivocarse ni una sola vez.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

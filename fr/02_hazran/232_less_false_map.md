@@ -224,10 +224,6 @@ L'Empereur baissa brièvement les yeux, puis les releva.
 
 La personne qui venait de dire qu'elle verrait les choses elle-même. Et pourtant la première chose qu'elle devait faire maintenant n'était peut-être pas de bouger directement, mais de retourner à sa place et de s'y asseoir avec le visage de quelqu'un à qui rien ne s'était passé.
 
-Au moment où Sion pensa cela, il sut : le temps dans cette pièce avait atteint sa fin.
-
-Des personnes qui avaient vu le même passé. Qui, désormais, ne pouvaient plus rester longtemps dans la même pièce.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

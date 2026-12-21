@@ -248,8 +248,6 @@ They could stake it first on the ship lifting off, or first on it not breaking, 
 
 All three were right. They could not do all three.
 
-It was not a matter of repair. It was choosing what to keep alive first.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

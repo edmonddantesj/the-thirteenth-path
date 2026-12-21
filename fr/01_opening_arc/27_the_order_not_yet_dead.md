@@ -315,8 +315,6 @@ Kael répondit sans baisser les yeux :
 
 « Ça sert pas qu'à ouvrir des chemins. »
 
-Il y avait dans ces mots le sentiment que ce métal, pour l'attaque, la défense ou quelque part entre les deux, faisait depuis longtemps partie de son corps.
-
 Han Jiwoo dit :
 
 « La réaction baisse encore. »

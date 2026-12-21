@@ -86,7 +86,7 @@ Ater no respondió.
 
 —La estructura la podemos leer si volvemos. Esa persona, aunque volvamos, ya no estará aquí.
 
-Sion lo oyó y levantó apenas la comisura de los labios. La reacción del interior era inestable, pero aún estaba viva. En cambio, una persona, si se alejaba una vez más, en esta zona del cúmulo exterior simplemente se disolvía en el espacio.
+Sion lo oyó y alzó apenas la comisura de los labios.
 
 Por fin levantó la cabeza.
 

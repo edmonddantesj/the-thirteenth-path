@@ -123,7 +123,6 @@ Yona spoke from behind.
 Han Jiwoo rewound the band on her wrist once and nodded.
 
 "I know. That's why I waited."
-Mixed into that was the sense that she had already run the numbers once. If she did not take them on here, she might save one route, but she could lose, whole, the larger line that the fragment they carried pointed to.
 
 She turned and pointed into the waiting bay.
 Inside were two old cargo carts, panels half torn out, and, hidden there, a mid-range transport a little bigger than the shuttle. Its hull looked even more worn, but for exactly that reason the signs of a great deal of handwork were plain. Temporary reinforcement plates, external wiring bypasses, traces of replaced manual locks. Not a dying ship forced to keep running, but a ship held together by calculation so that it would not die.
@@ -136,7 +135,7 @@ Sion laughed the moment he saw it.
 Han Jiwoo said.
 "If anyone else had touched it, I wouldn't have let you on."
 
-Seorin looked at the ship and said low,
+Seorin looked at the ship and said,
 
 "Better than it looks."
 
@@ -159,7 +158,7 @@ She pointed her chin at the transport inside the waiting bay.
 She added,
 "Out there, the leg only holds together if you read dead markers and still-living equipment as one line. That's my job."
 
-Ater asked, low.
+Ater asked.
 
 "Is that possible?"
 
@@ -204,14 +203,9 @@ Sern asked.
 Han Jiwoo said.
 "But once you're on, there's pretty much no getting off halfway."
 
-Sion did not even laugh at that.
-By now they all knew too well that sentences like that were not jokes.
-
 Seorin moved first.
 
 "Good. Then let's get on."
-
-Seorin was always like this. Whenever the mood dragged or a gap opened for judgment to split, she cut off exactly the length that was needed and pushed it forward.
 
 Just before boarding, Sion brushed past Han Jiwoo and said quietly,
 

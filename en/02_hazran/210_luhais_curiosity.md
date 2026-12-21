@@ -312,8 +312,6 @@ Who did something wrong did not matter. Who vanished would not be remembered lon
 
 The ship moved further inside.
 
-And Sion understood then. The place they were heading toward was not simply the enemy's center—it was a place where, when one person disappears, the order finds its place first.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

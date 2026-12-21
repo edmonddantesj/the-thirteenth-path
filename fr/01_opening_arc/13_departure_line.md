@@ -38,7 +38,7 @@ Seorin hocha aussitôt la tête.
 
 « Dans les prévisions. »
 
-Sern demanda à voix basse :
+Sern demanda :
 
 « Existe-t-il une route directe ? »
 
@@ -93,7 +93,7 @@ Ce n'est pas parce qu'on peut ouvrir qu'on a le droit d'ouvrir.
 Celui qui garde doit se tenir du côté qu'on déteste.
 
 Ces phrases demeuraient encore dans son corps.
-Mais en même temps, le fragment de nom resté là où l'Archiviste était mort et l'ordre tranché étaient déjà entrés dans ses yeux. Et depuis qu'il les avait vus, il savait au moins qu'il ne pourrait plus revenir de la même façon qu'avant.
+Mais en même temps, le fragment de nom resté là où l'Archiviste était mort et l'ordre tranché étaient déjà entrés dans ses yeux.
 
 Il dit enfin, à voix basse :
 
@@ -164,7 +164,67 @@ Elia le dit posément.
 Ater ne répondit pas tout de suite.
 Mais il ne nia pas non plus. Cela suffisait.
 
-Seorin leva la main.
+À côté, Seorin murmura :
+
+« Même la répartition des rôles est bouclée. »
+
+« C'est pas une répartition des rôles. »
+Ce fut Sion qui répondit.
+« On divise juste pour que ça foire un peu moins. »
+
+« C'est ça, une répartition des rôles. »
+
+Au milieu de cet échange, Yona reparcourut le terminal de navigation.
+
+« Moi, je vous sors seulement jusqu'à la jonction extérieure.
+La liaison d'après, c'est toi qui la branches. »
+
+Elia hocha la tête.
+
+« Elle est branchée.
+Le nom, je ne le donne pas encore ; je le donnerai au point de jonction. »
+
+À ces mots, Sion fronça aussitôt les sourcils.
+
+« Pourquoi ? »
+
+« Au cas où tu te ferais prendre : il serait vendu tout de suite. »
+
+« T'es dure. »
+
+« C'est la vérité. »
+
+Seorin eut un petit rire.
+
+« La phrase la plus fiable de la journée. »
+
+Ater fixa les contours pâles de la périphérie sur le terminal de navigation, puis expira très doucement.
+Ce n'était plus seulement franchir une porte qu'on pouvait refermer depuis l'intérieur de l'Empire. Il s'apprêtait à remonter, de ses propres pieds, le genre de voie que la maison Valkar et la Chambre de Reconnaissance avaient repoussé au-delà de la frontière.
+
+Et curieusement, cette idée ne lui faisait pas seulement peur.
+
+Sion renfonça le fragment tout au fond de sa poche intérieure et boutonna son manteau.
+Même en pleine fuite, ses mains étaient étrangement calmes.
+Ce trait de caractère, trembler moins dès qu'il y avait quelque chose à faire, l'aidait vraiment dans ces moments-là.
+
+Seorin le regarda une fois, puis dit doucement :
+
+« Bon.
+Alors cette fois, on part pour de vrai. »
+
+Sion répondit :
+
+« Ouais. »
+
+« Des regrets ? »
+
+Sion sourit.
+
+« C'est pas une question à poser avant de partir. »
+
+Ater, en entendant ces mots, ne put sourire.
+
+Seorin vint se placer devant le bureau d'Elia.
 
 « Et moi ? »
 
@@ -213,75 +273,6 @@ En voyant cela, Seorin plissa les yeux.
 Sern recompta l'intervalle. Deux, pause, un. Pareil que ce que Sion avait frappé devant cette porte, tout à l'heure.
 
 Ayant entendu le même son deux fois, il pouvait désormais ouvrir cette porte, lui aussi. Personne ne le dit, et Elia, avec le visage de quelqu'un qui ne l'ignorait pas, le regarda une fois.
-
-À côté, Seorin murmura à voix basse :
-
-« Même la répartition des rôles est bouclée. »
-
-« C'est pas une répartition des rôles. »
-Ce fut Sion qui répondit.
-« On divise juste pour que ça foire un peu moins. »
-
-« C'est ça, une répartition des rôles. »
-
-Au milieu de cet échange, Yona reparcourut le terminal de navigation.
-
-« Moi, je vous sors seulement jusqu'à la jonction extérieure.
-La liaison d'après, c'est toi qui la branches. »
-
-Elia hocha la tête.
-
-« Elle est branchée.
-Le nom, je ne le donne pas encore ; je le donnerai au point de jonction. »
-
-À ces mots, Sion fronça aussitôt les sourcils.
-
-« Pourquoi ? »
-
-« Au cas où tu te ferais prendre : il serait vendu tout de suite. »
-
-« T'es dure. »
-
-« C'est la vérité. »
-
-Seorin eut un petit rire.
-
-« La phrase la plus fiable de la journée. »
-
-Les mots s'échangeaient légèrement, mais l'atmosphère de la pièce avait déjà basculé vers le départ imminent.
-Qui porte quoi, jusqu'où l'on va ensemble, à quel point on change de vaisseau, jusqu'où l'on cache le nom de qui. Ce n'était plus une discussion abstraite. C'était le genre de conversation que seuls ont ceux qui vont réellement bouger.
-
-Ater fixa les contours pâles de la périphérie sur le terminal de navigation, puis expira très doucement.
-Ce n'était plus seulement franchir une porte qu'on pouvait refermer depuis l'intérieur de l'Empire. Il s'apprêtait à remonter, de ses propres pieds, le genre de voie que la maison Valkar et la Chambre de Reconnaissance avaient repoussé au-delà de la frontière.
-
-Et curieusement, cette idée ne lui faisait pas seulement peur.
-
-Sion renfonça le fragment tout au fond de sa poche intérieure et boutonna son manteau.
-Même en pleine fuite, ses mains étaient étrangement calmes.
-Ce trait de caractère, trembler moins dès qu'il y avait quelque chose à faire, l'aidait vraiment dans ces moments-là.
-
-Seorin le regarda une fois, puis dit doucement :
-
-« Bon.
-Alors cette fois, on part pour de vrai. »
-
-Sion répondit :
-
-« Ouais. »
-
-« Des regrets ? »
-
-Sion sourit.
-
-« C'est pas une question à poser avant de partir. »
-
-Ater, en entendant ces mots, ne put sourire. Ce départ n'était pas une simple fuite. S'ils ne sortaient pas avant la fin de la nuit, le simple fait d'avoir lu la coordonnée deviendrait une preuve vivante : un prétexte de blocus pour l'Empire, une prime dans les bas-fonds du port. Ce n'était pas seulement que les chemins du retour se réduisaient ; c'était plutôt que toutes les voies restantes se salissaient.
-
-Elia replia le sachet de biscuits et le rangea dans le tiroir.
-
-« Alors, recomposez-vous un visage et sortez. »
-Elle le dit sans lever la voix.
-« À partir de maintenant, ceux qui vivent longtemps, ce sont ceux qui font semblant de se cacher en allant le plus loin. »
 
 ---
 

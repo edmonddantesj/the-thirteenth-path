@@ -34,7 +34,7 @@ Seorin enchaîna aussitôt.
 
 « Un nom revient d'entre les morts, et Monsieur nous dit : les états d'âme plus tard, les archives d'abord. »
 
-Sern dit à voix basse :
+Sern dit :
 
 « Les états d'âme ne prouvent rien. »
 
@@ -149,7 +149,7 @@ Le signal qu'une archive longtemps cachée venait d'être consultée de nouveau.
 Ater tendit aussitôt la main vers le terminal, mais trop tard.
 La marque rouge clignota encore une fois, puis s'éteignit pour de bon.
 
-Sion jura à voix basse.
+Sion jura.
 
 « Maintenant, on n'est plus les seuls à l'avoir vu. »
 
@@ -201,7 +201,7 @@ Sion la regarda.
 Seorin parlait vite, et sa tête était déjà passée à la case suivante.
 « Les courtiers du port, les passeurs intermédiaires, les vaisseaux de surveillance civils, tous vont s'y coller pour l'argent. Ça veut dire que ceux qui viendront nous barrer la route, ce sera pas une seule ligne. »
 
-Ater dit à voix basse :
+Ater dit :
 
 « L'Empire fermera d'abord les points de passage. »
 

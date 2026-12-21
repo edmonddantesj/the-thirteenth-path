@@ -66,8 +66,6 @@ Ater habló en voz baja.
 Sion también respondió en voz baja.
 —Pero ya que entramos hasta aquí, tampoco podemos no pisarlo.
 
-Eso valía igual para los tres que estaban sobre el terreno y para las dos que se habían quedado en el casco. Si tocaban mal aquello, la reacción de discriminación que quedaba se moría, y con ella perdían también la mano que tenía el fragmento más grande. Al revés, si llegaban demasiado tarde, el otro desaparecería por la siguiente línea de escape.
-
 La voz de Han Jiwoo pasó rozando, muy baja, por dentro de la línea de comunicación.
 
 —Está subiendo la reacción por donde están ustedes.
@@ -223,8 +221,6 @@ Han Jiwoo volvió a hablar, casi en un susurro.
 —Esto no aguanta mucho. La reacción de la estructura está creciendo.
 
 Sion, con la vista al frente, recuperó el aliento muy despacio.
-
-Si lo atrapaban ahí, quizá pudieran hacerse en el acto, como mínimo, con el fragmento más grande. Pero si forzaban, la estructura entera podía sacudirse. Al revés, si iban demasiado despacio, el otro se colaría por una línea de escape más profunda.
 
 En la siguiente bifurcación, Sion no fue hacia las huellas.
 

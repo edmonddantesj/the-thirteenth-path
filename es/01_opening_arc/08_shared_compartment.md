@@ -12,7 +12,7 @@ Seorin tenía la cara de haber leído lo mismo.
 
 —No nos pierden de vista.
 
-Sern respondió a eso en voz baja.
+Sern respondió a eso.
 
 —Ahora mismo, perderlos de vista sería más peligroso.
 
@@ -52,7 +52,7 @@ Sion también reaccionó enseguida.
 Los ojos de los dos se volvieron casi a la vez hacia el extremo oscuro de una pasarela de acoplamiento.
 Un pequeño carguero viejo, con las luces a medio apagar, se arrimaba a la sombra bajo la pasarela de mantenimiento. No era un embarque oficial ni un atraque oficial. A ojos de cualquiera, un atajo de los de siempre.
 
-Seorin murmuró por lo bajo.
+Seorin murmuró.
 
 —Todavía no se ha ido.
 
@@ -154,7 +154,7 @@ Yona se rió un momento al oírlo.
 
 —Qué fino habla.
 
-Sion murmuró en voz baja.
+Sion murmuró.
 
 —Lo dices por mí.
 
@@ -178,9 +178,9 @@ Ater asintió.
 —Mi juicio es el mismo.
 
 Sion apoyó la espalda en la pared y recorrió una vez la cabina con la mirada.
-La combinación tenía gracia. Un subalterno de la Oficina de Rutas Exteriores de la Alianza, la deslenguada que vivía agarrada a ese subalterno, un hombre de la Cámara de Reconocimiento del Imperio y, a su lado, el ayudante que contaba los números. No podían fiarse de verdad de ninguno, y sin embargo hacía un momento, sin los otros, no habrían salido de allí.
+La combinación tenía gracia. Un subalterno de la Oficina de Rutas Exteriores de la Alianza, la deslenguada que vivía agarrada a ese subalterno, un hombre de la Cámara de Reconocimiento del Imperio y, a su lado, el ayudante que contaba los números.
 
-Quien primero puso en palabras aquel hecho incómodo fue, inesperadamente, Ater.
+Quien habló primero fue, inesperadamente, Ater.
 
 —Hace un momento… sin ustedes no habríamos salido.
 
@@ -241,7 +241,7 @@ Seorin rió por lo bajo.
 
 —Yo también.
 
-Ater preguntó en voz baja.
+Ater preguntó.
 
 —¿Quién es?
 

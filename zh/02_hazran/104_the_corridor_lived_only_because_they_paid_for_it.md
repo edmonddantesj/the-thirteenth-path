@@ -375,10 +375,6 @@
 
 剩下的十一个，用和刚才一样的速度挖着。知道了之后，手也没有慢下来。
 
-希昂最怕的就是这个。
-
-知道和不知道之间，只差了一只手。
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>

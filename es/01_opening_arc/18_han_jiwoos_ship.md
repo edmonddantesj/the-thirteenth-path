@@ -39,7 +39,7 @@ Sern recorrió una vez con la mirada la estructura de la cabina y preguntó.
 Han Jiwoo, ante esas palabras, miró de verdad a Sern por primera vez.
 
 —No sé hasta dónde llega eso de «con normalidad».
-Eso dijo ella.
+Seorin comentó:
 —Explotar, no explota. Por ahora.
 
 Sion se rio por lo bajo.
@@ -142,7 +142,7 @@ La nave de tránsito empezó a temblar despacio.
 
 En algún punto del casco metálico se oyó un roce grave y largo, y enseguida las sujeciones exteriores se soltaron del todo y el casco se inclinó una vez, ligeramente. Casi no había ventanas, pero la sola sensación de desprenderse de la estructura exterior bastaba para sentir de verdad la partida.
 
-Sion se agarró al asidero de la pared y habló en voz baja.
+Sion se agarró al asidero de la pared y habló.
 
 —¿Hasta dónde vamos directos esta vez?
 
@@ -163,9 +163,6 @@ Hizo aparecer dos coordenadas sobre el cuadro de instrumentos.
 —Estas se ven menos que las que están vivas. Por eso duran.
 
 Al oírlo, Ater sintió con más nitidez que el «camino borrado» del que había hablado Elia y la ruta que él pisaba ahora eran lenguaje de la misma familia.
-Lo que se creía muerto y no lo estaba.
-Lo que se borró de los registros y en la realidad seguía ahí.
-Este mundo le seguía imponiendo ese lenguaje.
 
 Sion echó una ojeada a la cara de Ater y se rio.
 
@@ -188,7 +185,7 @@ Han Jiwoo soltó un bufido desde dentro de la cabina de mando.
 Seorin, escuchando esas frases cortas, abrió el arcón de carga del fondo de la cabina.
 Dentro había dos paquetes de energía de repuesto, una tela aislante, un kit de parches de emergencia y dos cajas de herramientas que, sin ser cargadores de munición, desprendían casi la misma tensión. No era una nave armada, pero era un barco preparado para vivir como una nave armada.
 
-Ella habló en voz baja.
+Luego añadió:
 —Lo de salvar gente y lo de tumbar gente están en el mismo compartimento.
 
 Han Jiwoo le replicó.
@@ -212,7 +209,6 @@ Sern respondió sin mirar a Sion.
 
 Al oír eso, Sion levantó un momento la comisura de los labios.
 Seorin también se rio bajito.
-Ater no dijo nada, pero, curiosamente, le pareció entender lo que quería decir aquella conversación. Sern estaba traduciendo a su manera las reglas de esa red de supervivencia desconocida.
 
 El casco volvió a sacudirse un poco.
 Esta vez era el pequeño rebote de engranarse con la ruta exterior, fuera del punto de acceso. Quería decir que el barco salía de verdad hacia fuera.
@@ -231,7 +227,7 @@ Hasta dónde contar aquí lo del fragmento, cuánto decir delante de Ater y de S
 Han Jiwoo no tenía cara de esperar a que terminaran esas cuentas.
 
 —No hablo del olor a gente.
-Lo dijo en voz baja.
+Eso dijo ella.
 —Te pregunto qué tocaste esta vez para traer pegado también el olor del Imperio.
 
 Sion lo oyó y no se rio.
@@ -273,7 +269,6 @@ Ella habló muy despacio.
 Nadie respondió enseguida.
 
 Por fuera del casco pasó un largo roce.
-El barco ya se alejaba del punto de acceso, y el camino de vuelta volvía a oscurecerse.
 
 Han Jiwoo no preguntó más.
 En su lugar, empujó la palanca de mando un poco más a fondo y habló en voz baja.
@@ -281,11 +276,6 @@ En su lugar, empujó la palanca de mando un poco más a fondo y habló en voz ba
 —Entendido.
 Entonces, de aquí en adelante, habrá que ir más en silencio.
 Si el nombre es un nombre muerto, también cambia el motivo por el que los persiguen. Los que vengan a atraparlos no vendrán por una sola persona, sino también a cerrar los caminos que ese nombre puede abrir.
-
-Sion soltó un poco de aire al oírlo.
-
-El barco salía cada vez más hacia fuera.
-Un camino que no era ruta oficial, un desvío que se encadenaba pisando balizas muertas, accesos que, en lugar de nombre, solo quedaban como huellas.
 
 ---
 

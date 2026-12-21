@@ -262,10 +262,6 @@ Sion looked outside the slit.
 
 Beyond the half-buried hulks, sand and heat and dead metallic glare went on without end. A place not owned. A place where who was still here holding on, not yet dead, mattered more than who had thrown it away.
 
-Elia had left only a name and a word.
-Han Jiwoo said she needed Etherite.
-And somewhere in this desert was Aka.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -315,8 +315,6 @@ Kael respondió sin bajar la mirada.
 
 —No lo uso solo para abrir caminos.
 
-En esas palabras había la sensación de que aquel metal, ya fuera para atacar, para defenderse o para algo entre las dos cosas, llevaba mucho tiempo rodando con él como una parte más de su cuerpo.
-
 Han Jiwoo habló.
 
 —La reacción baja más.

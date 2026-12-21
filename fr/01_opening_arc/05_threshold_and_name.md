@@ -157,7 +157,7 @@ Seorin fit une tête qui disait *c'est reparti*, mais ne l'arrêta pas. Quand il
 Ater, les yeux toujours baissés vers eux, se tut le temps d'une mesure.
 Le jugement de terrain en lui-même était fondé. Le problème, c'était que l'homme qui le formulait était bien trop rapide, même pour quelqu'un de terrain. Un agent de l'Office des Routes Extérieures de l'Alliance pouvait lire des traces, certes. Mais à ce niveau-là, il jugeait presque à l'odeur.
 
-Sern demanda à voix basse :
+Sern demanda :
 
 « Excellence. »
 
@@ -196,7 +196,7 @@ Sion eut un petit rire.
 
 « Les gens bien rangés, ça parle toujours joliment. »
 
-Ater les regarda un instant tour à tour, puis dit très bas :
+Ater les regarda un instant tour à tour, puis dit :
 
 « Pour l'instant, l'intérieur passe avant les mots. »
 
@@ -217,7 +217,7 @@ Seorin marmonna :
 « Ça se partage déjà le gâteau. »
 
 Sion fit mine de ne pas entendre et se retourna vers la porte.
-Sern, cette fois, recula d'un pas et se plaça de façon à lire les alentours et les présences au-delà de la porte. Étrangement, les quatre étaient réunis pour la première fois, et chacun se tenait déjà là où il devait se tenir.
+Sern, cette fois, recula d'un pas et se plaça de façon à lire les alentours et les présences au-delà de la porte.
 
 Sion renfonça la tige d'accès profondément dans le verrou.
 Cette fois, de l'autre côté, Ater sortit son terminal de poignet et réveilla provisoirement le circuit agonisant. Quand la vieille structure d'approbation et l'outil d'ouverture de terrain s'emboîtèrent de force, une vibration nerveuse se propagea dans le verrou.

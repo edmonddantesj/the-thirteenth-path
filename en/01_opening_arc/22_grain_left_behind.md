@@ -209,7 +209,7 @@ Ater's gaze turned toward the darkness deeper inside the structure.
 
 "Then they may not have gone far yet."
 
-Sion looked at the small shard Sern had handed him, then at the empty slot again. He clearly had the sense of having gotten a fragment. But at the same time it had become just as clear that someone had gotten what really mattered first and run.
+Sion looked at the small shard Sern had handed him, then at the empty slot again.
 
 He said, very low.
 

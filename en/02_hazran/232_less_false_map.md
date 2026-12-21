@@ -224,10 +224,6 @@ The Emperor lowered his eyes briefly, then raised them.
 
 The person who had just said he would see things himself. Yet the first thing he had to do now might not be moving directly, but returning to his seat and sitting with the face of someone to whom nothing had happened.
 
-The moment Sion thought that, he knew: the time in this room had reached its end.
-
-People who had seen the same past. But who could no longer stay long in the same room.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

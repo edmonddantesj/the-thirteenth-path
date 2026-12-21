@@ -157,7 +157,7 @@ Seorin made her here-we-go-again face but didn't stop him. When Sion talked in t
 Ater kept looking down and was silent for a beat.
 The field judgment itself was sound. The problem was that the person making it was far too quick on the field's side. An Alliance Outer Route Administration field officer could read traces. But at this level, he was nearly judging by scent.
 
-Sern asked, low.
+Sern asked.
 
 "My lord."
 
@@ -196,7 +196,7 @@ Sion gave a short laugh.
 
 "Ordered people always talk pretty."
 
-Ater looked between the two of them for a moment, then said, very low,
+Ater looked between the two of them for a moment, then said,
 
 "Right now, what is inside comes before words."
 
@@ -217,7 +217,7 @@ Seorin muttered under her breath.
 "Splitting the take already."
 
 Sion pretended not to hear and turned back to the door.
-This time Sern too stepped back a pace and took up the post of reading the surroundings and whatever stirred beyond the door. Strangely, the four had only just come together, yet each already stood where they belonged.
+This time Sern too stepped back a pace and took up the post of reading the surroundings and whatever stirred beyond the door.
 
 Sion slid the access pin deep into the lock again.
 This time, from the other side, Ater took out his wrist terminal and woke the dying circuit for the moment. As an old approval structure and a field opening tool were forced to bite down together, a nervous trembling spread through the lock.

@@ -179,12 +179,6 @@ Lo dijo en voz baja.
 
 Cuando cayó esa frase, Sion intuyó que esta partida no acabaría en una simple verificación interna. Zahir pensaba usar como escenario todo Hazran, incluido el mercado de la capa exterior. Quién podía sostener lo verdadero, a quién arrastraba lo falso, quién podía cargar a la vez con el nombre, el objeto, el fragmento y el miedo.
 
-Y al final de esa partida,
-la eterita,
-Aka,
-la verdadera naturaleza de la imitación que habían perseguido,
-todo volvería a sacudirse con fuerza una vez más.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

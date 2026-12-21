@@ -474,20 +474,6 @@ dejó escapar el aire muy despacio.
 
 —Ahora también se moverá el exterior.
 
-Cuando lo que ha estado oculto demasiado tiempo
-entra por fin en el campo de visión del mundo,
-nadie puede moverse ya como antes: era la voz de alguien que lo sabía.
-
-En algún lugar lejano, más allá de la zona gris,
-el planeta Serakion aún no estaría restaurado del todo.
-
-Aun así, ya era suficiente.
-
-Porque con ese solo nombre
-el Imperio y la Alianza,
-los dos, ahora,
-no podían sino verse empujados a la siguiente fase.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

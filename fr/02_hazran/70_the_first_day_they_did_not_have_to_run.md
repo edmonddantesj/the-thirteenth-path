@@ -219,11 +219,9 @@ Un deuxième cadre de réception. De l'éthérite du même grain. Du métal pour
 
 Ce n'était pas ce qu'il comptait avant de venir ici. Alors, il comptait ce qui restait. Maintenant, il comptait ce dont ils avaient besoin.
 
-Compter ce qui diminue et compter ce qu'il faut remplir, ce n'était pas le même calcul.
-
 Tous les trois ressortirent.
 
-L'air du dehors était plus rude que celui de l'intérieur, mais il n'avait plus rien de l'impasse d'avant. Ce qu'il y avait à faire était devenu clair.
+L'air du dehors était plus rude que celui de l'intérieur, mais il n'avait plus rien de l'impasse d'avant.
 
 ---
 

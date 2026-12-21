@@ -157,7 +157,7 @@ Seorin puso cara de «ya empezamos otra vez», pero no lo frenó. Cuando hablaba
 Ater guardó silencio un tiempo, mirando hacia abajo.
 El juicio sobre el terreno era válido en sí. El problema era que el hombre que lo formulaba iba demasiado rápido del lado del terreno. Un operativo de la Oficina de Rutas Exteriores de la Alianza podía leer rastros. Pero a este nivel, juzgaba casi por el olor.
 
-Sern preguntó en voz baja.
+Sern preguntó.
 
 —Excelencia.
 
@@ -196,7 +196,7 @@ Sion soltó una risita.
 
 —La gente ordenada siempre habla bonito.
 
-Ater miró un momento a los dos y luego dijo, muy bajo:
+Ater miró un momento a los dos y luego dijo:
 
 —Ahora lo de dentro va antes que las palabras.
 
@@ -217,7 +217,7 @@ Seorin murmuró por lo bajo.
 —Ya se están repartiendo el botín.
 
 Sion fingió no oírlo y volvió a girarse hacia la puerta.
-Esta vez Sern también retrocedió un paso y se colocó para leer el entorno y las presencias del otro lado de la puerta. Por raro que fuera, los cuatro se reunían por primera vez y ya cada uno estaba donde le tocaba estar.
+Esta vez Sern también retrocedió un paso y se colocó para leer el entorno y las presencias del otro lado de la puerta.
 
 Sion volvió a empujar el pasador de acceso hasta lo más hondo del cierre.
 Esta vez, desde el otro lado, Ater sacó un terminal de muñeca y despertó provisionalmente el circuito moribundo. Al engranarse a la fuerza la vieja estructura de aprobación y la herramienta de apertura de campo, un temblor nervioso se extendió por dentro del cierre.

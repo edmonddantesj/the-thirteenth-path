@@ -123,7 +123,6 @@ Yona habló desde atrás.
 Han Jiwoo volvió a enrollarse una vez la banda de la muñeca y asintió.
 
 —Lo sé. Por eso esperé.
-En esas palabras se mezclaba también que ya había hecho la cuenta una vez. Si no los subía aquí, quizá pudiera conservar un camino, pero podía perder de una vez la línea más grande a la que apuntaba el fragmento que ellos traían.
 
 Se dio la vuelta y señaló el fondo de la sala de espera.
 Dentro había dos viejos carros de carga, unos paneles medio arrancados y, escondida, una nave de transporte de medio alcance, algo más grande que la lanzadera de enlace. Por fuera parecía aún más gastada, pero justamente por eso también se veían claras las huellas de mucho trabajo de manos. Planchas de refuerzo provisionales, cableado exterior desviado, cierres manuales sustituidos. No era un barco moribundo al que se obligaba a seguir en uso, sino un barco sujeto con cálculo para que no muriera.
@@ -136,7 +135,7 @@ Sion lo vio y se rio enseguida.
 Lo dijo Han Jiwoo.
 —Si lo hubiera tocado otro, no te habría subido.
 
-Seorin, mirando hacia el barco, habló en voz baja.
+Seorin, mirando hacia el barco, habló.
 
 —Está mejor de lo que parece.
 
@@ -159,7 +158,7 @@ Señaló con la barbilla la nave del fondo de la sala de espera.
 Ella añadió:
 —Ese tramo de fuera solo se enlaza leyendo juntas las balizas muertas y el equipo que todavía está vivo. Eso es lo que hago yo.
 
-Ater preguntó en voz baja.
+Ater preguntó.
 
 —¿Eso es posible?
 
@@ -204,14 +203,9 @@ Sern preguntó.
 Eso dijo Han Jiwoo.
 —Eso sí, una vez a bordo, casi no hay opción de bajarse a mitad de camino.
 
-Sion lo oyó y ni siquiera se rio.
-A esas alturas, todos sabían demasiado bien que esa clase de frases no era una broma.
-
 Seorin fue la primera en dar un paso.
 
 —Bien. Entonces subamos.
-
-Seorin siempre era así. Cuando el ambiente se alargaba o se abría una grieta por la que las decisiones podían dividirse, cortaba justo la longitud necesaria y empujaba hacia delante.
 
 Justo antes de embarcar, Sion pasó rozando a Han Jiwoo y le habló en voz baja.
 

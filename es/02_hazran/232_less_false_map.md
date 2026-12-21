@@ -335,13 +335,6 @@ Y, sin embargo, lo primero que tenía que hacer ahora
 quizá no fuera moverse en persona,
 sino volver a su sitio y sentarse con cara de que no había pasado nada.
 
-En cuanto lo pensó, Sion
-supo que el tiempo de aquella sala llegaba hasta ahí.
-
-Personas que habían visto el mismo pasado.
-Y que ya
-no podían quedarse mucho tiempo en la misma sala.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

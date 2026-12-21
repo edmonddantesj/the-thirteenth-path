@@ -1,5 +1,11 @@
 # Capítulo 14 — La salida
 
+Elia volvió a doblar la bolsa de galletas y la guardó en el cajón.
+
+—Pues todos arreglen esa cara y salgan.
+Eso dijo ella.
+—A partir de ahora viven más los que, fingiendo esconderse, llegan más lejos.
+
 Incluso cuando salieron del depósito de Elia, el aire de la habitación no se había aflojado del todo.
 
 En el umbral, Seorin recogió las palabras de Elia.
@@ -37,7 +43,7 @@ No presumía de conocer el camino ni se volvía a mirar atrás a cada momento. E
 Sern, a su lado, leía en silencio el recorrido de Yona.
 Qué punto evitaba a propósito en los cruces de varias calles, hacia qué sombra dejaba la mirada un instante más, ante qué puertas no pasaba de largo aunque estuvieran cerradas. Gente así no queda en ningún plano oficial, pero en la práctica muchas veces es más exacta que un mapa.
 
-Seorin se dio cuenta y habló en voz baja.
+Seorin se dio cuenta y habló.
 
 —Los dos se están leyendo el camino el uno al otro, ¿verdad?
 
@@ -79,10 +85,7 @@ Ater desvió la mirada hacia un lado.
 
 —En eso tiene razón.
 
-El breve intercambio terminó, pero, comparado con un rato antes, la velocidad con que se leían se había acelerado un poco.
-No estaban del todo cómodos. Pero, al menos, empezaba a verse poco a poco en qué lengua pensaba el otro.
-
-Tras doblar dos veces al final del callejón, el olor húmedo del interior del puerto empezó a desvanecerse y, en su lugar, empezó a mezclarse un aire exterior más frío. Escaseaban los almacenes y los pabellones de depósito, y abundaban en cambio los montones de naves muertas y los restos de puentes de enganche. A esas alturas ya no era el interior de la ciudad, sino el borde al que la ciudad, mientras lo iba abandonando, apenas lograba sujetar. Si el interior era donde se escondían nombres y cosas, este borde era el lugar donde lo escondido se tiraba hacia fuera sin que se llegara nunca a cortarlo del todo.
+Tras doblar dos veces al final del callejón, el olor húmedo del interior del puerto empezó a desvanecerse y, en su lugar, empezó a mezclarse un aire exterior más frío. Escaseaban los almacenes y los pabellones de depósito, y abundaban en cambio los montones de naves muertas y los restos de puentes de enganche. Solo por aquí seguían encendidas las luces de vigilancia sobre sus cabezas. A esas alturas ya no era el interior de la ciudad, sino el borde al que la ciudad, mientras lo iba abandonando, apenas lograba sujetar. Si el interior era donde se escondían nombres y cosas, este borde era el lugar donde lo escondido se tiraba hacia fuera sin que se llegara nunca a cortarlo del todo.
 
 Yona aflojó el paso.
 
@@ -174,7 +177,7 @@ Yona, con la espalda apoyada en la pared de acero, miró al techo. Había una lu
 
 Sern levantó la cabeza al oírlo. Si hubiera oído esa respuesta en la Cámara de Reconocimiento, la habría clasificado como pendiente. Aquí, por lo visto, no lo llamaban pendiente, sino margen.
 
-Sion intervino en voz baja.
+Sion intervino.
 
 —O sea, que esa mujer lleva como veinte veces diciendo que todavía no lo ha decidido.
 
@@ -186,7 +189,6 @@ Sion intervino en voz baja.
 
 Ater cerró los ojos un instante muy breve y los abrió.
 Le cruzó el rostro de su padre, Kairon.
-Ahora estaba bajando con sus propios pies, cada vez más hondo, por un camino que había estado cerrado.
 
 Sern vio ese breve intervalo en que los ojos de Su Excelencia se cerraban y se abrían.
 

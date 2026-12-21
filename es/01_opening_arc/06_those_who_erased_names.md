@@ -34,7 +34,7 @@ Seorin lo recogió enseguida.
 
 —Vuelve un nombre de entre los muertos y el señor dice que las impresiones, para después, que primero el registro.
 
-Sern dijo en voz baja:
+Sern dijo:
 
 —Con impresiones no se demuestra nada.
 
@@ -149,7 +149,7 @@ Era la señal de que un registro oculto durante mucho tiempo había vuelto a con
 Ater tendió la mano hacia el terminal de inmediato, pero era tarde.
 La marca roja destelló una vez más y murió.
 
-Sion maldijo en voz baja.
+Sion maldijo.
 
 —Ahora ya no somos los únicos que lo han visto.
 
@@ -201,7 +201,7 @@ Sion la miró.
 Seorin hablaba rápido, y su cabeza ya había pasado a la casilla siguiente.
 —Intermediarios del puerto, correos de enlace, naves civiles de vigilancia: todos se van a sumar por dinero. Quiere decir que los que vengan a pararnos no son una sola línea.
 
-Ater dijo en voz baja:
+Ater dijo:
 
 —El Imperio cerrará primero los accesos.
 

@@ -89,8 +89,6 @@ Han Jiwoo respondió como si nada.
 
 Un breve silencio.
 
-Podían volver atrás. Pero entonces la razón de haber llegado hasta allí quedaría cortada con ellos.
-
 Sion apretó una vez sobre el bolsillo interior.
 
 El fragmento en el que quedaba el nombre de Jun Aster. Y el rastro del camino borrado que los había traído hasta allí. Si de verdad las dos cosas formaban parte del mismo caso, la estructura que tenían delante quizá fuera algo así como la primera frase que las unía.
@@ -126,7 +124,7 @@ Han Jiwoo apartó una mano de los mandos y habló.
 
 Seorin se rio.
 
-—Ahora sí parece trabajo de verdad.
+—Ahora sí parece trabajo.
 
 Sion se inclinó más hacia la ranura.
 

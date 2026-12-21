@@ -248,8 +248,6 @@ Se podía apostar primero a que el barco volara, o a que no se rompiera, o a que
 
 Las tres cosas eran ciertas. No se podían hacer las tres.
 
-No era cuestión de reparar. Era cuestión de elegir qué salvar primero.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

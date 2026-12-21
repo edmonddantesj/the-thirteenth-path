@@ -107,8 +107,6 @@ Seorin se metió con frialdad.
 
 —Entonces sabes qué es lo que queremos.
 
-Sion, viendo aquel intercambio corto, tuvo la certeza. Aquel hombre era una mano que había aguantado mucho tiempo fuera del mapa oficial del mundo, en el borde de los caminos borrados.
-
 Sion preguntó despacio.
 
 —Entonces, una más. ¿Por qué estás solo?

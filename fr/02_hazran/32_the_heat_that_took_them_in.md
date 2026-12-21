@@ -262,10 +262,6 @@ Sion regarda par la fente.
 
 Au-delà des épaves à demi ensevelies, le sable, la chaleur et l'éclat de métal mort s'étendaient sans fin. Un lieu qui n'appartenait à personne. Un lieu où comptait moins qui l'avait abandonné que qui y tenait encore sans mourir.
 
-Elia n'avait laissé qu'un nom et un mot.
-Han Jiwoo avait dit qu'il fallait de l'éthérite.
-Et quelque part dans ce désert, il y avait Aka.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -264,7 +264,7 @@ Los dos que salieron se pusieron en camino, y los nueve que quedaban volvieron a
 
 Sion caminó dándoles la espalda a esos nueve.
 
-Los veinte que ahora estaban en esta fila subirían al siguiente barco. Detrás había nueve, y detrás de ellos, ciento y tantos. Y todo eso dependía de una sola persona que en ese momento trabajaba con las manos debajo del barco.
+Los veinte que ahora estaban en esta fila subirían al siguiente barco. Detrás había nueve, y detrás de ellos, ciento y tantos.
 
 Diez viajes.
 

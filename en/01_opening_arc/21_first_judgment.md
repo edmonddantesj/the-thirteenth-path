@@ -272,7 +272,7 @@ Sern added quietly.
 
 Seorin let out a breath.
 
-"Then it's time to actually get off the ship."
+"Then it's time to get off the ship."
 
 Sion finally took his eyes off the structure and nodded.
 

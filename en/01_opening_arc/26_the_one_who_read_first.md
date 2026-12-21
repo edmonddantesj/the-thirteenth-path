@@ -107,8 +107,6 @@ Seorin cut in, cold.
 
 "So you do know what we want."
 
-Watching that short exchange, Sion was sure. This was a hand that had held out a long time beyond the world's official map, on the edge of an erased path.
-
 Sion asked slowly.
 
 "Then one more. Why alone?"

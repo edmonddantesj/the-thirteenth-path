@@ -40,7 +40,7 @@ Tous s'immobilisèrent en même temps.
 Une infime vibration métallique résonna au-dessus du conduit.
 Les pas de quelqu'un qui courait dans le passage juste au-dessus. Pas un seul. Trois, quatre, de poids différents. Et un signal électronique, très bref, qui se coupait net. Semblable au son d'un appareil impérial de coupure des communications fonctionnant à courte distance.
 
-Ater dit à voix basse :
+Ater dit :
 
 « Ils ont commencé à fermer le haut. »
 
@@ -256,7 +256,7 @@ Un vent rude et froid s'engouffra à l'intérieur, et au loin, les feux de surve
 Au même moment, sur les quais d'en bas, s'élevait une agitation d'une tout autre sorte.
 Deux cargos civils changeaient précipitamment de couloir, et du côté de la ruelle des bars, quelques personnes se mirent à courir dans la même direction, comme des bêtes qui ont flairé l'argent. On ignorait qui l'avait lâchée, mais en bas, la prime et la rumeur couraient déjà.
 
-Sion vit cela et jura à voix basse.
+Sion vit cela et jura.
 
 « Ils sont vraiment tous là. »
 
@@ -292,8 +292,6 @@ Enfin, les quatre forcèrent l'extrémité du couloir d'inspection et débouchè
 
 Le vent froid leur cingla le visage.
 Dans leur dos, quelqu'un descendait toujours en suivant leur chemin, et devant eux, le port n'était déjà plus qu'un chaos où s'emmêlaient les chemins qui se fermaient et ceux qui s'infiltraient.
-
-Mais au moins, pour cet instant précis, c'étaient eux qui avaient saisi les premiers l'air du dehors.
 
 ---
 

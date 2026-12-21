@@ -209,7 +209,7 @@ La mirada de Ater se dirigió a la oscuridad más profunda de la estructura.
 
 —En ese caso, quizá todavía no haya podido llegar lejos.
 
-Sion miró la pequeña esquirla que Sern le había pasado y volvió a mirar la ranura vacía. La sensación de haber conseguido un fragmento estaba ahí, sin duda. Pero, a la vez, también se había vuelto claro que lo verdaderamente importante alguien lo había tomado antes que ellos y había huido con ello.
+Sion miró la pequeña esquirla que Sern le había pasado y volvió a mirar la ranura vacía.
 
 Y habló muy bajo.
 

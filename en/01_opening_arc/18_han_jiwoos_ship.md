@@ -142,7 +142,7 @@ The transport began to tremble slowly.
 
 Somewhere in the metal hull a low grinding sound drew out long, and then the external clamps released completely and the hull tipped once, lightly. There were hardly any windows, but the sense of pulling away from the outside structure alone made the departure real enough.
 
-Sion took hold of a grip on the wall and said low,
+Sion took hold of a grip on the wall and said,
 
 "How far do we go straight this time?"
 
@@ -163,9 +163,6 @@ She brought up two coordinates over the instrument panel.
 "Things like that get noticed less than the live ones. So they last longer."
 
 The moment he heard that, Ater felt more clearly that the "erased path" Elia had spoken of and the route he was now traveling belonged to the same family of language.
-Something thought dead that was not dead.
-Something erased from the record that still remained.
-This world kept forcing that language on him.
 
 Sion glanced at Ater's face and grinned.
 
@@ -188,7 +185,7 @@ Han Jiwoo snorted from inside the cockpit.
 Listening to those short remarks, Seorin opened the storage locker at the back of the cabin.
 Inside were two spare power packs, insulating cloth, an emergency patch kit, and two tool cases that were not ammunition but gave off nearly the same kind of tension. It was not an armed ship, but it was ready to live like one.
 
-She said low,
+She said,
 "Gear for saving people and gear for knocking them flat, in the same locker."
 
 Han Jiwoo answered back.
@@ -212,7 +209,6 @@ Sern answered without looking at Sion.
 
 At that, Sion briefly lifted the corner of his mouth.
 Seorin laughed quietly too.
-Ater said nothing, but oddly he felt he knew what that exchange meant. Sern was translating the rules of this unfamiliar survival network into his own terms.
 
 The hull shook lightly once more.
 This time it was the slight rebound of meshing with the outer route beyond the access point. It meant the ship was truly slipping outward.
@@ -231,7 +227,7 @@ How much of the fragment to lay out here, how much to say in front of Ater and S
 Han Jiwoo did not have the face of someone who would wait for those calculations.
 
 "Not the people smell,"
-she said low.
+she said.
 "I'm asking what you touched this time that you've got the Empire's smell on you too."
 
 Sion did not smile at that.
@@ -273,7 +269,6 @@ She said, very slowly,
 No one answered right away.
 
 Outside the hull, a long grinding sound brushed past.
-The ship had already left the access point, and the way back was going dark again.
 
 Han Jiwoo did not ask anything more.
 Instead she pushed the control stick a little deeper and said low,
@@ -281,11 +276,6 @@ Instead she pushed the control stick a little deeper and said low,
 "Got it.
 Then from here on we go quieter."
 "If it's a dead name, the reason you're being chased changes too. Whoever comes after you won't be coming for one person. They'll be coming to shut every road that name could open, too."
-
-Sion let out a small breath at that.
-
-The ship went farther and farther out.
-Off the official routes, a detour that ran on from dead marker to dead marker, connections that remained only as remnants instead of names.
 
 ---
 

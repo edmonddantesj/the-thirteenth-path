@@ -218,10 +218,6 @@ The old man, at those words, lowered his head very faintly for the first time.
 
 "Let us do that."
 
-In that moment, Sion knew.
-
-They had truly begun entering the inside from which it would be hard to return.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

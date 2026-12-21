@@ -62,7 +62,7 @@ El abrigo negro, con polvo y limaduras de metal pegados, ya estaba menos impecab
 —Ese debe de ser así de nacimiento.
 
 —No.
-Seorin soltó una risa baja.
+Seorin se rió.
 —El que es así de nacimiento lo deja notar por lo menos una vez antes de subir a una nave como esta.
 
 Sion no contestó.
@@ -137,7 +137,7 @@ Yona se encogió de hombros.
 —Hay cosas que da pena tirar del todo, pero que, si las guardas, antes da pena perder la vida.
 Pasa con la gente, y pasa con los registros.
 
-Seorin añadió en voz baja.
+Seorin añadió.
 
 —Donde está Elia es justo eso.
 
@@ -172,6 +172,7 @@ Seorin miró enseguida a Sion y se rió.
 
 Después de una risa breve, la cabina volvió a quedarse en silencio.
 
+De la hilera de luces de vigilancia que colgaba sobre la ventanilla ya no quedaba ni una.
 Al otro lado de la ventanilla fue apareciendo despacio otra cara de la ciudad portuaria neutral.
 No los muelles iluminados ni las ruidosas plantas de transbordo, sino la vieja zona de almacenaje, más adentro. Almacenes gastados pegados unos a otros, capa sobre capa; callejones con letreros nuevos clavados encima de otros ya desechados. Aunque hubiera luz tras las ventanas, casi nada se filtraba afuera; era de esos barrios donde todas las puertas están cerradas y aun así todo el mundo sabe quién hay dentro.
 
@@ -194,7 +195,7 @@ Sern preguntó muy en voz baja.
 
 Ater tardó un momento en responder.
 
-Al final, habló muy bajo.
+Al final, habló.
 
 —Ya he llegado hasta aquí.
 

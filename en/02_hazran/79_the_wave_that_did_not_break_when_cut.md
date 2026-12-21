@@ -244,8 +244,6 @@ Sion looked past the heat layer again.
 
 Behind that black thing whose end had not shown earlier, more was layered again.
 
-The first line was only the first line.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

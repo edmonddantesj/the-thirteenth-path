@@ -253,9 +253,7 @@ Pour toute réponse, Han Jiwoo réveilla brutalement les moteurs.
 
 Le vaisseau s'inclina violemment une fois.
 
-Un instant plus tôt, ils parlaient encore de l'endroit où aller. Maintenant, ils n'avaient même plus le temps d'y réfléchir. Une planète désertique, un nom inconnu, et deux mots qu'Elia avait laissés en secret. Le vaisseau de poursuite ne leur laissait pas le temps de s'y attarder davantage.
-
-Il ne restait qu'à ne pas perdre la direction pendant la fuite.
+Une planète désertique, un nom inconnu, et deux mots qu'Elia avait laissés en secret. Le vaisseau de poursuite ne leur laissait pas le temps de s'y attarder davantage.
 
 Le vaisseau commença lentement à infléchir sa route.
 

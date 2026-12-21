@@ -375,10 +375,6 @@ Sion miró hacia la fila para buscar a ese uno y lo dejó. Ni él mismo sabía q
 
 Los once que quedaban cavaban a la misma velocidad que antes. Ni después de saberlo se les habían vuelto más lentas las manos.
 
-Eso fue lo que más miedo le dio a Sion.
-
-Entre saber y no saber, había solo una mano de diferencia.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

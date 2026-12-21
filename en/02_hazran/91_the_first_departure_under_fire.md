@@ -264,7 +264,7 @@ The two who came out walked off, and the nine who were left closed up the space 
 
 Sion walked with his back to those nine.
 
-The twenty standing in this line now would take the next ship. Behind them were nine, and behind those, a hundred and some. And all of it hung on one person working with her hands under the ship right now.
+The twenty standing in this line now would take the next ship. Behind them were nine, and behind those, a hundred and some.
 
 Ten runs.
 

@@ -209,7 +209,7 @@ Le regard d'Ater se porta vers l'obscurité, plus loin à l'intérieur de la str
 
 « Dans ce cas, il n'est peut-être pas encore allé bien loin. »
 
-Sion regarda le petit éclat que Sern lui avait tendu, puis de nouveau la rainure vide. Le sentiment d'avoir obtenu un fragment était bien là. Mais en même temps, il devenait tout aussi clair que l'essentiel, quelqu'un l'avait pris avant eux et s'était enfui avec.
+Sion regarda le petit éclat que Sern lui avait tendu, puis de nouveau la rainure vide.
 
 Il dit, très bas :
 

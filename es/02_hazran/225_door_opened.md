@@ -559,13 +559,6 @@ dejó en sus ojos una certeza cercana al alivio.
 
 —Esperaba precisamente esa respuesta.
 
-Con esas palabras,
-Sion lo sintió con claridad.
-
-Que solo ahora, de verdad,
-el interior y el exterior del Imperio
-empezaban por primera vez a pisar la misma pregunta.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

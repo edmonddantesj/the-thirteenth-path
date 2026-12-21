@@ -263,11 +263,6 @@ El ruido de la caída fue largo.
 
 Incluso después de que se apagara, nadie habló enseguida.
 
-Todos lo sabían.
-
-Lo que acababan de abrir no era una puerta.
-Era la prueba de que el orden, cortado antes que los nombres, había existido de verdad.
-
 Mucho después, Seorin preguntó por el canal.
 
 —¿Siguen todos vivos?

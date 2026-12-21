@@ -89,8 +89,6 @@ Han Jiwoo avait répondu comme si de rien n'était.
 
 Un bref silence.
 
-Ils pouvaient faire demi-tour. Mais alors, la raison même de leur venue jusqu'ici serait tranchée avec le reste.
-
 Sion appuya une fois sur sa poche intérieure.
 
 Le fragment où subsistait le nom de Jun Aster. Et les vestiges de la route effacée qui les avaient menés jusqu'ici. Si les deux faisaient vraiment partie du même événement, la structure qu'ils avaient sous les yeux était peut-être comme la première phrase qui les reliait.
@@ -126,7 +124,7 @@ Han Jiwoo lâcha les commandes d'une main et dit :
 
 Seorin sourit.
 
-« Là, ça commence à ressembler à du vrai travail. »
+« Là, ça commence à ressembler à du travail. »
 
 Sion se pencha encore plus près de la fente.
 

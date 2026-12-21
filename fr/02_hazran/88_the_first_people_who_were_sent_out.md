@@ -249,10 +249,6 @@ Il ajouta :
 
 Sion avait envie de le corriger. Trente et une personnes venaient de traverser trente pas sans toit. Ce n'était pas rien.
 
-Pourtant, Nassim avait raison.
-
-Tant que le vaisseau n'aurait pas décollé, tous ceux qui étaient ici étaient encore dans Hazran.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

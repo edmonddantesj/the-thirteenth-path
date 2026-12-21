@@ -85,7 +85,7 @@ Elia regarda encore un moment Ater, puis porta les yeux sur Sern.
 
 « Et celui-là, c'est le plus embêtant, collé au nécessaire. »
 
-Sern répondit très bas :
+Sern répondit :
 
 « C'est exact. »
 
@@ -176,7 +176,7 @@ La réponse d'Elia fut sèche.
 Alors seulement elle prit le fragment.
 Son geste n'était ni précautionneux ni brutal. La distance propre à quelqu'un qui manipulait ce genre de choses depuis longtemps. Sans le tenir pour trop précieux, sans le traiter n'importe comment.
 
-Elia retourna le fragment, l'exposa à la lumière, gratta légèrement de l'ongle la section tranchée, puis murmura très bas :
+Elia retourna le fragment, l'exposa à la lumière, gratta légèrement de l'ongle la section tranchée, puis murmura :
 
 « Ça… »
 
@@ -268,12 +268,6 @@ Elia le regarda longuement.
 « Alors pourquoi tu poses déjà cette question ? »
 
 Ater ne répondit pas. Pour répondre, il aurait d'abord fallu dire quels dossiers il avait clos à la Chambre de Reconnaissance, et combien de fois.
-
-Elia posa le fragment sur le bureau. Une main bien plus prudente que lorsqu'elle avait posé le sachet de biscuits, tout à l'heure.
-
-« Alors, la question suivante, qui d'entre vous la pose ? »
-
-Personne.
 
 ---
 

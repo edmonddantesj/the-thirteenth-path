@@ -382,10 +382,6 @@ Au lieu de cela, très doucement, quelque chose de proche du soulagement — pro
 
 « C'est la réponse que j'attendais. »
 
-Avec cette seule phrase, Sion le sentit clairement.
-
-Maintenant, véritablement, l'intérieur et l'extérieur de l'Empire commençaient à se tenir sur la même question pour la première fois.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

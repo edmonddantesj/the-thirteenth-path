@@ -83,7 +83,6 @@ Han Jiwoo said.
 "But there's a point where things go strange before the moment you should be able to see it."
 
 Sion nodded.
-It was less an explanation than a shared sense. Between people who knew, that much was enough.
 
 Hearing that, Ater grew oddly uncomfortable.
 He still could not fully follow that language. But it was not that he understood none of it, either. And that in-between state was exactly what scraped at him. He had already followed too far to draw a line and call it not his world.

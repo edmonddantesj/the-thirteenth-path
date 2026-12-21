@@ -262,8 +262,6 @@ Sion miró el costado de Sern. También estaba húmedo.
 
 —Yo uso la mano derecha.
 
-Los dos sabían que eso no era una respuesta. Sern lo dijo sabiéndolo, y Sion lo siguió sabiéndolo.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -201,8 +201,6 @@ Les gens se placèrent d'eux-mêmes. Personne ne les avait appelés, et ils se p
 
 De tout ce que Sion avait vu aujourd'hui, ce demi-pas fut le plus effrayant.
 
-Ces gens comptaient déjà tous.
-
 Le chiffre que Nassim avait dit de ne répéter à personne, les gens d'ici le comptaient déjà avec leurs propres pieds.
 
 Le vent entra encore une fois, et le sable posé sur la ligne centrale effondrée s'épaissit un peu.

@@ -244,8 +244,6 @@ Sion volvió a mirar más allá de la capa térmica.
 
 Detrás de aquella cosa negra cuyo final antes no se veía, había otra capa superpuesta.
 
-La primera fila era solo la primera fila.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

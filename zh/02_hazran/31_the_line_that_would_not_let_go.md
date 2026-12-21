@@ -276,8 +276,6 @@
 
 船体又一次，向着更深的残骸阴影之下纵身扑去。
 
-而在那下面，还看不见的沙漠之热正在等着他们。
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>

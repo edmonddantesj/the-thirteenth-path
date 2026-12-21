@@ -28,10 +28,6 @@ Cette fois, personne ne discuta.
 
 Ce bref retour était plus dangereux que la traque. À l'aller, ils étaient encore plutôt du côté de ceux qui ouvrent la structure ; au retour, il fallait reposer le pied sur un chemin déjà ébranlé une fois. Sern repéra le premier l'ordre des appuis, et Sion, plutôt que la lumière résiduelle qui commençait déjà à mourir, suivit les lignes d'usure du métal et les traces de déplacements de poids récents. Ater ne lisait plus le motif ; il ne regardait plus que les angles d'effondrement. Kael, derrière les trois autres, choisissait la position d'où il pourrait tenir aussitôt si quelqu'un manquait une prise ou si la structure se tordait encore une fois.
 
-Ce court trajet suffisait à montrer que les rôles avaient déjà changé.
-
-Un instant plus tôt, ils se tenaient encore à une distance où chacun pouvait lâcher l'autre ; à présent, il était presque décidé qui devrait soutenir qui si l'un d'eux tombait. Trop tôt pour parler de confiance, trop vite emboîté pour ne parler que de fonction. Mais au moins, à l'intérieur de ce lieu, impossible de le nier.
-
 Quand Sion se glissa le premier dans le vaisseau, un très faible souffle de chaleur mécanique l'effleura avec l'air du dedans. On était loin d'un vrai soulagement, mais savoir que le sol, sous ses pieds, n'allait pas s'ouvrir sur le vide suffisait pour l'instant. Sern et Ater entrèrent l'un après l'autre, et Kael balaya encore une fois l'extérieur du regard avant de se glisser à l'intérieur de la coque.
 
 Han Jiwoo souffla tout bas, comme si elle n'attendait que ça :
@@ -198,8 +194,6 @@ Seorin trancha ce bref silence.
 « Ralliement ou coopération, on décidera plus tard. »
 Elle parlait bas.
 « Ce qui compte maintenant, c'est de ne pas mourir avant. »
-
-De quel côté était Kael, jusqu'où il irait avec eux, quel était son vrai nom, où se trouvaient les fragments qu'il avait récupérés avant. Toutes ces questions comptaient. Mais dans l'immédiat, le plus important était de ne pas laisser mourir les deux lignes et le morceau de ligne d'approbation qu'ils venaient d'obtenir, et de les mener jusqu'à l'interprétation.
 
 Ater dit à voix basse :
 

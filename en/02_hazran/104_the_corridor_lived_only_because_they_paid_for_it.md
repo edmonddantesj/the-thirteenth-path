@@ -375,10 +375,6 @@ Sion looked toward the line to find that one, then stopped. He didn't know himse
 
 The remaining eleven dug at the same speed as before. Knowing hadn't slowed their hands.
 
-That frightened Sion most of all.
-
-Between knowing and not knowing, there was only one hand's difference.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

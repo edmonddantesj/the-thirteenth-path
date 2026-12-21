@@ -146,6 +146,12 @@ That alone was enough to read that this case was not like the others.
 
 ---
 
+Nobody jumped.
+
+The shadow on the railing stayed where it was until Sion reached the end of the ramp, then drew back half a step. A sole harder than Administration-issue footwear came down once on the steel plate.
+
+Sion passed beside it without raising his head. Half a beat behind him, Seorin kept her eyes up the whole way.
+
 The collection ship was even narrower inside than he had expected.
 
 The moment the door shut, you could feel it had never been built to carry people. A low ceiling, reinforcement plates roughly patched on, air thick with old fuel smell and metal dust. On one side of the cargo hold, metal canisters stamped for disposal were lashed down, and in the far corner a few shadows, no telling who had claimed the spot first, crouched without a word.

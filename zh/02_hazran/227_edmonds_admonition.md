@@ -335,10 +335,6 @@
 是隐瞒着谁在替谁承担着什么，
 单靠这份隐瞒本身在苟延残喘。”
 
-那一瞬间，
-房间里的任何人
-都再也无法把这句话放回原处了。
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>

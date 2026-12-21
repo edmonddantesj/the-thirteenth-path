@@ -146,6 +146,12 @@ Cela suffisait à faire comprendre que cette affaire n'était pas comme les autr
 
 ---
 
+Personne ne sauta.
+
+L'ombre sur la rambarde resta immobile jusqu'à ce que Sion atteigne le bout de la rampe, puis recula d'un demi-pas. Une semelle plus dure que les chaussures réglementaires de l'Office se posa une fois sur la tôle.
+
+Sion passa à côté sans lever la tête. Un demi-temps derrière lui, Seorin garda les yeux levés jusqu'au bout.
+
 L'intérieur de la benne était plus étroit encore qu'on ne l'aurait cru.
 
 Que la structure n'eût jamais été conçue pour transporter des gens, on le sentait dès que la porte se fermait. Plafond bas, plaques de renfort grossièrement rapportées, un air où se mêlaient une vieille odeur de carburant et la poussière métallique. D'un côté de la soute, des conteneurs métalliques marqués du tampon de rebut étaient arrimés ; dans le coin opposé, quelques ombres, dont on ne savait pas laquelle s'était installée la première, se recroquevillaient sans un mot.

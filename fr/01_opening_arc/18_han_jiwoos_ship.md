@@ -142,7 +142,7 @@ Le vaisseau de transit se mit lentement à trembler.
 
 Quelque part dans la coque métallique, un long frottement sourd se fit entendre ; aussitôt après, les fixations extérieures se libérèrent entièrement et la coque pencha légèrement, une fois. Il n'y avait presque pas de hublots, mais la seule sensation de se détacher de la structure extérieure suffisait à rendre le départ bien réel.
 
-Sion saisit une poignée contre la paroi et dit à voix basse :
+Sion saisit une poignée contre la paroi et dit :
 
 « Cette fois, on va jusqu'où d'une traite ? »
 
@@ -163,9 +163,6 @@ Elle afficha deux coordonnées sur le tableau de bord.
 « Ces trucs-là se voient même moins que les vivants. C'est pour ça qu'ils servent longtemps. »
 
 En l'entendant, Ater sentit plus nettement encore que la “route effacée” dont avait parlé Elia et la route qu'il foulait à présent relevaient de la même famille de langage.
-Ce qu'on croyait mort et qui ne l'est pas.
-Ce qu'on a effacé des registres et qui reste pourtant.
-Ce monde ne cessait de lui imposer ce langage-là.
 
 Sion jeta un coup d'œil au visage d'Ater et sourit.
 
@@ -188,7 +185,7 @@ Han Jiwoo ricana au fond du poste de pilotage.
 Tout en écoutant ces quelques répliques, Seorin ouvrit le coffre de rangement au fond de la cabine.
 Dedans, deux blocs d'alimentation de secours, une bâche isolante, une trousse de pansements d'urgence, et deux caisses à outils qui, sans être des chargeurs, dégageaient à peu près la même tension. Ce n'était pas un vaisseau armé, mais un vaisseau prêt à vivre comme tel.
 
-Elle dit à voix basse :
+Elle dit :
 « De quoi sauver des gens et de quoi les assommer, dans le même compartiment. »
 
 Han Jiwoo répliqua :
@@ -212,7 +209,6 @@ Sern répondit sans regarder Sion :
 
 À ces mots, Sion releva un instant le coin des lèvres.
 Seorin eut aussi un petit rire.
-Ater ne dit rien, mais il crut, étrangement, comprendre le sens de cet échange. Sern était en train de traduire à sa manière les règles de ce réseau de survie inconnu.
 
 La coque frémit encore une fois, légèrement.
 Cette fois, c'était un infime rebond, au moment où le vaisseau s'engageait sur la route extérieure, au-delà du point de jonction. Le vaisseau sortait vraiment vers le dehors.
@@ -231,7 +227,7 @@ Jusqu'où dévoiler ici l'histoire du fragment, que dire devant Ater et Sern, o�
 Han Jiwoo n'avait pas le visage de quelqu'un qui attendrait la fin de ces calculs.
 
 « Pas l'odeur des gens. »
-Elle baissa la voix :
+Elle ajouta :
 « Je te demande ce que t'as touché cette fois pour avoir aussi l'odeur de l'Empire sur toi. »
 
 Sion ne sourit pas en l'entendant.
@@ -273,7 +269,6 @@ Elle dit très lentement :
 Personne ne répondit tout de suite.
 
 Dehors, un long frottement glissa contre la coque.
-Le vaisseau quittait déjà le point de jonction, et le chemin du retour, derrière, s'assombrissait de nouveau.
 
 Han Jiwoo ne posa plus de questions.
 Elle poussa plutôt le manche un peu plus loin et dit à voix basse :
@@ -281,11 +276,6 @@ Elle poussa plutôt le manche un peu plus loin et dit à voix basse :
 « Compris.
 Alors à partir de maintenant, faudra aller encore plus discrètement. »
 « Si le nom est un nom mort, la raison pour laquelle on est traqués change aussi. Ceux qui viendront nous chercher voudront pas seulement attraper une personne : ils viendront aussi bloquer les routes que ce nom peut ouvrir. »
-
-Sion souffla doucement à ces mots.
-
-Le vaisseau s'éloigna de plus en plus vers le dehors.
-Une route hors des voies officielles, un détour qui se prolongeait de balise morte en balise morte, des connexions qui ne survivaient plus que sous forme de vestiges, à la place des noms.
 
 ---
 

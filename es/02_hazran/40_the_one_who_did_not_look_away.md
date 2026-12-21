@@ -212,8 +212,6 @@ Y habló muy bajo, pero con claridad.
 
 Esta vez fue la respiración de Sion la que se detuvo primero.
 
-Eran palabras que se clavaban en el centro mismo de lo que habían perseguido hasta aquí.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

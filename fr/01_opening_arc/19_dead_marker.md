@@ -83,7 +83,6 @@ Han Jiwoo poursuivit :
 « Mais il y a un point où ça devient bizarre avant même le moment où ça devrait se voir. »
 
 Sion hocha la tête.
-Ce n'était pas une explication, plutôt un partage de sensation. Entre gens qui savent, cela suffisait.
 
 En l'écoutant, Ater se sentit étrangement un peu mal à l'aise.
 Il ne comprenait pas encore tout à fait ce langage. Mais il n'y était pas non plus complètement étranger. Et c'était justement cet entre-deux qui l'écorchait le plus. Il était déjà allé trop loin pour tracer une ligne et dire que ce n'était pas son monde.

@@ -190,8 +190,6 @@ Edmond spoke to the end.
 
 "The Empire is surviving right now by hiding who is bearing what in whose place—and surviving on that concealment itself."
 
-In that moment, no one in the room could return those words to where they had been before.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

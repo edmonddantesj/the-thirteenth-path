@@ -62,7 +62,7 @@ The black coat had already picked up dust and metal powder and was less neat tha
 "Guess he's just like that."
 
 "No."
-Seorin laughed low.
+Seorin laughed.
 "Somebody who's just like that makes a show of it at least once more before getting on a ship like this."
 
 Sion didn't answer.
@@ -137,7 +137,7 @@ Yona shrugged.
 "You know. Things that'd be a waste to throw out completely, but keep holding them and it's your own life you start hating to waste first.
 People are like that. So are records."
 
-Seorin added, low.
+Seorin added.
 
 "Where Elia is, that's exactly it."
 
@@ -172,6 +172,7 @@ Seorin looked straight at Sion and grinned.
 
 After a short laugh passed, the cabin went quiet again.
 
+Of the perimeter lights strung above the window, not one was still burning now.
 Beyond the outer window, another face of the neutral port city slowly came into view.
 Not the bright docks and noisy transfer levels, but the old storage district farther in. Worn warehouses pressed one against the next, alleys where new signs had been nailed up over old cast-off ones. Even where there was light inside the windows, almost none leaked out, and every door was shut, though everyone knew who was behind each one. That kind of district.
 
@@ -194,7 +195,7 @@ Sern asked, very quietly.
 
 Ater did not answer for a moment.
 
-At last he said, very low,
+At last he said,
 
 "We have already come this far."
 

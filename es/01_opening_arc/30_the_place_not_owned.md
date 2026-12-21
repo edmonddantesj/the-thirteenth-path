@@ -253,9 +253,7 @@ En lugar de responder, Han Jiwoo despertó el motor con brusquedad.
 
 El casco se inclinó con fuerza una vez.
 
-Hasta hacía un momento hablaban de adónde tenían que ir. Pero ahora ya no quedaba ni un hueco para pensarlo. Un planeta desértico, un nombre desconocido y dos palabras que Elia había dejado a escondidas. La nave de persecución no les daba tiempo para aferrarse más a ellas.
-
-Lo único que quedaba era no perder el rumbo mientras huían.
+Un planeta desértico, un nombre desconocido y dos palabras que Elia había dejado a escondidas. La nave de persecución no les daba tiempo para aferrarse más a ellas.
 
 El casco empezó a torcer despacio su trayectoria.
 

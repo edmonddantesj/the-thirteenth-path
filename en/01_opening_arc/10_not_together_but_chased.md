@@ -85,7 +85,7 @@ Elia looked at Ater a little longer, then moved her eyes to Sern this time.
 
 "And that one's the even bigger trouble attached to the one you need."
 
-Sern answered, very low.
+Sern answered.
 
 "That is accurate."
 
@@ -176,7 +176,7 @@ Elia answered, dry.
 Only then did she take the fragment.
 Her hands were neither careful nor rough. It was the distance peculiar to someone who had handled things like this for a long time. Not holding it as too precious, not handling it carelessly either.
 
-Elia turned the fragment over once, held it to the light, scratched lightly at the cut face with a fingernail, then murmured, very low.
+Elia turned the fragment over once, held it to the light, scratched lightly at the cut face with a fingernail, then murmured.
 
 "This is…"
 
@@ -268,12 +268,6 @@ Elia looked at him a long while.
 "Then why are you already asking that."
 
 Ater did not answer. To answer, he would first have had to say what papers he had closed at the Bureau, and how many times.
-
-Elia put the fragment down on the desk. Her hand was far more careful than when she had put down the snack bag earlier.
-
-"So which of you is asking the next question?"
-
-No one did.
 
 ---
 

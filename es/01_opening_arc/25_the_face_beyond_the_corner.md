@@ -217,8 +217,6 @@ Sern habló casi al mismo tiempo.
 
 —Es ahora.
 
-Si no tomaban una decisión ya, podían perder las tres cosas a la vez: el fragmento, la conversación y el camino.
-
 En ese momento, la línea de recuperación que Sion llevaba a la cintura dio un tirón.
 
 Uno.

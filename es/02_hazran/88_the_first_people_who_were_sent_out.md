@@ -249,10 +249,6 @@ Lo dijo él.
 
 Sion quiso corregirlo. Treinta y una personas acababan de cruzar treinta pasos sin techo. Eso no era cualquier cosa.
 
-Pero Nasim tenía razón.
-
-Hasta que el barco despegara, todos los que estaban aquí seguían dentro de Hazran.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -86,7 +86,7 @@ Ater did not answer.
 
 "We can come back and read the structure. That person won't be here when we come back."
 
-Hearing that, Sion lifted the corner of his mouth, very slightly. The inner response was unstable, but still alive. A person, though, once they got one step farther away, would simply melt into space out here in the outer cluster.
+Hearing that, Sion lifted the corner of his mouth, very slightly.
 
 At last he raised his head.
 

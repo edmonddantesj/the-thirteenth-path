@@ -249,10 +249,6 @@ he said.
 
 Sion wanted to correct him. Thirty-one people had just crossed thirty roofless steps. That was not nothing.
 
-Still, Nasim was right.
-
-Until the ship lifted, everyone here was still inside Hazran.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

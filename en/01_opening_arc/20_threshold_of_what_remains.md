@@ -89,8 +89,6 @@ Han Jiwoo answered as if it were nothing.
 
 A short silence.
 
-They could turn back. But then the reason they had come this far would be cut away with it.
-
 Sion pressed once on the outside of his inner pocket.
 
 The fragment where Jun Aster's name remained. And the remnant traces of the erased path that had led them here. If the two really were parts of the same incident, the structure in front of them now might be something like the first sentence joining them.
@@ -126,7 +124,7 @@ Han Jiwoo took one hand off the controls and said.
 
 Seorin laughed.
 
-"Now it actually feels like work."
+"Now it feels like work."
 
 Sion bent closer to the slit.
 

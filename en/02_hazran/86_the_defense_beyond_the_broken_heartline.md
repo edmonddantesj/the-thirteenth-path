@@ -201,8 +201,6 @@ The people stood on their own. No one called them and they stood; no one called 
 
 Of everything Sion had seen today, that half step frightened him most.
 
-These people were already counting.
-
 The number Nasim had said not to tell anyone—the people here were already counting it with their own feet.
 
 The wind came in once more, and the sand settled on the collapsed central line grew a little thicker.

@@ -107,8 +107,6 @@ Seorin intervint, froide.
 
 « Alors tu sais ce qu'on veut. »
 
-En observant ce bref échange, Sion acquit une certitude. Cet homme était une main qui avait tenu longtemps, hors de la carte officielle du monde, au bord des chemins effacés.
-
 Sion demanda lentement :
 
 « Alors encore une chose. Pourquoi seul ? »

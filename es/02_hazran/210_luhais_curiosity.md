@@ -398,10 +398,6 @@ Lo único que importaba era que la fila volvía a estar en orden.
 
 La nave se adentró más.
 
-Y solo entonces Sion lo entendió.
-Que el lugar hacia el que iban no era simplemente el corazón del enemigo,
-sino un lugar donde, aunque faltara una persona, lo primero que volvía a su sitio era el orden.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

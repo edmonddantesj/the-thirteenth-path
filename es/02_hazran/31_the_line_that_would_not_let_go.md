@@ -276,8 +276,6 @@ Se rió por lo bajo.
 
 El casco volvió a lanzarse, una vez más, bajo la sombra más profunda de los restos.
 
-Y allá abajo, el calor de un desierto que aún no se veía los estaba esperando.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

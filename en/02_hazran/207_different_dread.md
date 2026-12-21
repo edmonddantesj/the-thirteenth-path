@@ -314,14 +314,6 @@ Kanus Han, expression unchanged even at that, exhaled very quietly.
 
 "The outside will start moving now too."
 
-It sounded like the voice of someone who knew: when something hidden for too long finally enters the world's sight, no one can move the same way as before.
-
-Far beyond the gray zone, Serakion the planet was probably not yet fully recovered.
-
-But it was already enough.
-
-That single name alone was enough to push both the Empire and the Alliance into the next phase—with no way back.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

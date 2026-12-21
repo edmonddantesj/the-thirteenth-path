@@ -219,11 +219,9 @@ One more receiving frame. Etherite of the same grain. Metal to replace the skin.
 
 It was different from what he used to count before he came here. Back then he counted how much was left. Now he counted what was needed.
 
-Counting what was shrinking and counting what was to be filled were not the same arithmetic.
-
 The three of them came back outside.
 
-The air outside was rougher than inside, but it did not feel as hopeless as before. What they had to do had become clear.
+The air outside was rougher than inside, but it did not feel as hopeless as before.
 
 ---
 

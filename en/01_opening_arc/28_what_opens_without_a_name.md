@@ -263,11 +263,6 @@ The sound of the fall went on a long time.
 
 Even after it stopped, no one spoke right away.
 
-They all knew.
-
-What they had just opened wasn't a single door.
-It was proof that an order cut away before the name had really existed.
-
 A long while later, Seorin asked over the channel.
 
 "Everyone alive?"

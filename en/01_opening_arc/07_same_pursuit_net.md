@@ -40,7 +40,7 @@ Everyone stopped moving at once.
 A fine metallic vibration sounded from above the duct.
 Footsteps, someone running along the passage directly overhead. Not one. Three, four, of different weights. And a very short, clipped electronic tone. It sounded like Empire-style communications-cutting equipment running at close range.
 
-Ater said, low.
+Ater said.
 
 "They have started closing off the top."
 
@@ -256,7 +256,7 @@ A rough, cold wind rushed in, and in the distance the perimeter lights were goin
 At the same time, down on the wharves below, a completely different kind of commotion broke out.
 Two civilian cargo ships hurriedly switched their lanes, and from the bar alley a few people began to run the same way, like animals that had caught the smell of money. Whoever had spread it, a bounty and a rumor were already loose down below.
 
-Seeing that, Sion swore under his breath.
+Seeing that, Sion swore.
 
 "They really all came."
 
@@ -292,8 +292,6 @@ At last the four shoved open the end of the inspection passage and slipped out b
 
 A cold wind struck their faces.
 Behind them, someone was still coming down the route, and ahead the port had already turned to chaos, the roads being closed and the roads being seeped through tangled together.
-
-But at least, for this moment, they were the ones who had reached the outside air first.
 
 ---
 
