@@ -25,7 +25,7 @@ It was meant for Seorin.
 Sion gave a short laugh but didn't push it.
 A ship you know and a ship you don't make for different sleep. When the sounds are ones you know, the body lets go; when they aren't, the brain won't switch off.
 
-From the back, Sern spoke, low.
+From the back, Sern spoke.
 
 "Is there a way to check whether we have left the route?"
 
@@ -50,7 +50,7 @@ Sion looked back and laughed.
 Sern didn't argue, but a grain of plain disagreement stayed on his face.
 Ater watched Sern quietly from beside him. Just now, and when they had settled the boarding order, and always, this man was the first to calculate the next move. But right now the route itself, the baseline for that calculation, was shaking. For Sern, that would be a fairly uncomfortable situation.
 
-Ater spoke, low.
+Ater spoke.
 
 "Sern."
 
@@ -63,7 +63,6 @@ Sern raised his eyes, then lowered them again.
 "I am aware."
 
 Their exchange ended there.
-But Sion didn't miss it. Whether Ater had been calming Sern down, or had simply spoken because he was uneasy himself, wasn't clear. Probably both. And whichever it was, there was a different kind of line between those two than the one between Sion and Seorin.
 
 Seorin read the mood and turned the talk, very naturally.
 
@@ -90,8 +89,6 @@ Seorin spoke without much expression.
 
 Ater nodded and took it.
 One went to Sern too. Sern took it and quietly tore open the seal.
-
-Who handed things out and who took them was, oddly, making the relationships on this ship a little clearer. Seorin had chosen to be the one handing out, and Ater hadn't refused. Even if it wasn't trust, it at least amounted to admitting that, for now, they were people who ate together.
 
 Tearing open his packet, Sion said.
 
@@ -140,7 +137,6 @@ He paused for just a moment, then added.
 "Some of it cannot be explained by documents alone. If I do not confirm that on site, then in the end it becomes a lie even in my own language."
 
 Sion listened and took another bite of the packet.
-He thought as he chewed. This man hadn't come out of grievance. Not out of anger, either. More precisely, he had run into the kind of problem where, judged from inside his own system, seeing it and letting it pass would make the system itself a lie.
 
 It was a completely different way in from Sion catching the scent of an erased name, but the end point was strangely the same.
 
@@ -152,7 +148,7 @@ Ater ate another bite of his packet without much reaction.
 But he didn't deny it either.
 
 Sern only listened to the conversation.
-As far as Sern could remember, this was the first time his lordship had opened his mouth of his own accord to give his reason. Until now he had given orders and asked questions, but he had never explained why he was here. It also meant that something had been peeled back one more layer inside this narrow ship.
+As far as Sern could remember, this was the first time his lordship had opened his mouth of his own accord to give his reason.
 
 Opening a water packet, Seorin said.
 
@@ -163,7 +159,7 @@ Sion looked at her.
 "What."
 
 "What we do first when we arrive."
-Seorin's voice wasn't light. If their directions split from here, the working cooperation they had only just pieced together on this ship could come apart again right away.
+Seorin's voice wasn't light.
 
 Yona answered from the pilot's seat.
 
@@ -190,12 +186,10 @@ Sion laughed quietly.
 
 "I know that too."
 
-The air in the ship had thinned a little since before. It still wasn't comfortable, but at least they were past tensing up at each other's breathing by reflex.
-
 Ater glanced once at the windowless outer wall.
 Not being able to see outside was actually better. Not knowing where they were seemed, strangely, to lighten the weight of the choice. When you can see how far it is back, you waver; when you can't, there's nothing to do but go forward.
 
-Sern spoke, very low.
+Sern spoke.
 
 "How long until the access point?"
 
@@ -216,8 +210,6 @@ In the dark, his father Kairon's voice no longer came to him.
 Instead, what he himself had just said stayed in his head.
 
 If I go back after verifying it, that turns what I verified into something that never happened.
-
-He had said it to Sion, but he had also said it to himself.
 
 Only Sern still had his eyes open.
 It wasn't that he never slept, but he knew that in a situation like this, being the last one awake was always his share.
@@ -307,9 +299,6 @@ Ater closed his eyes again.
 Being able to open something does not mean you should open it.
 
 His father had always been sitting where he could open things when he said it. All this time, Ater had heard only the first half of that sentence. Today, for the first time, he heard the second.
-
-The ship kept running through the dark.
-The destination was still far off, but the place they could go back to was already farther.
 
 ---
 

@@ -375,10 +375,6 @@ Sion regarda vers la file pour le chercher, puis renonça. Il ne savait pas lui-
 
 Les onze restants creusaient à la même vitesse qu'avant. Même après avoir su, leurs mains ne ralentissaient pas.
 
-C'était ce qui effrayait le plus Sion.
-
-Entre savoir et ne pas savoir, il n'y avait qu'une main de différence.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

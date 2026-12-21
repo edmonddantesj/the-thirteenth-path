@@ -272,7 +272,7 @@ Sern ajouta calmement :
 
 Seorin expira.
 
-« Alors il va vraiment falloir descendre. »
+« Alors il va falloir descendre. »
 
 Sion détacha enfin les yeux de la structure et hocha la tête.
 

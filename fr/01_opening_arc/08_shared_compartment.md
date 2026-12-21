@@ -12,7 +12,7 @@ Il faisait mine de reprendre son souffle, mais en réalité il voulait revoir ju
 
 « Ils ne nous lâchent pas d'une semelle. »
 
-Sern répondit à mi-voix.
+Sern répliqua :
 
 « Vous perdre de vue maintenant serait plus dangereux. »
 
@@ -52,7 +52,7 @@ Sion réagit aussitôt.
 Leurs regards se tournèrent presque en même temps vers l'extrémité obscure d'une passerelle d'accostage.
 Un vieux petit cargo, feux à demi éteints, venait se coller à l'ombre sous la passerelle de maintenance. Ni embarquement officiel, ni amarrage officiel. N'importe qui y aurait reconnu une vieille combine.
 
-Seorin murmura tout bas :
+Seorin murmura :
 
 « Il n'est pas encore parti. »
 
@@ -178,9 +178,9 @@ Ater acquiesça.
 « C'est aussi mon jugement. »
 
 Sion s'adossa à la paroi et fit le tour de la cabine du regard.
-L'assemblage avait quelque chose de risible. Un subalterne de l'Office des Routes Extérieures de l'Alliance, la langue de vipère qui vivait accrochée à ce subalterne, un homme de la Chambre de Reconnaissance impériale, et à côté de lui le second qui comptait les chiffres. Pas un à qui se fier vraiment — et pourtant, tout à l'heure, sans les autres, aucun d'eux n'aurait pu s'en sortir.
+L'assemblage avait quelque chose de risible. Un subalterne de l'Office des Routes Extérieures de l'Alliance, la langue de vipère qui vivait accrochée à ce subalterne, un homme de la Chambre de Reconnaissance impériale, et à côté de lui le second qui comptait les chiffres.
 
-Ce fait gênant, ce fut contre toute attente Ater qui le formula le premier.
+Le premier à parler fut, contre toute attente, Ater.
 
 « Tout à l'heure… sans vous, nous ne nous en serions pas sortis. »
 
@@ -241,7 +241,7 @@ Seorin eut un petit rire.
 
 « Moi aussi. »
 
-Ater demanda à voix basse :
+Ater demanda :
 
 « Qui est-ce ? »
 

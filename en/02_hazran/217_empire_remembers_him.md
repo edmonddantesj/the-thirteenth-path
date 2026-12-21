@@ -280,10 +280,6 @@ From here, even the gaps to catch breath were shrinking.
 
 Sion clenched and unclenched his hand once.
 
-Elia was right ahead.
-
-And somewhere deeper inside, someone whose face they still did not know was quietly waiting for them.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -1,5 +1,11 @@
 # Chapitre 11 — L'ordre restant
 
+Elia posa le fragment sur le bureau. Une main bien plus prudente que lorsqu'elle avait posé le sachet de biscuits, tout à l'heure.
+
+« Alors, la question suivante, qui d'entre vous la pose ? »
+
+Personne.
+
 Sion baissa les yeux sur le fragment et expira, très bas.
 
 « C'était pas qu'un problème de nom, finalement. »
@@ -158,7 +164,6 @@ Il dit calmement :
 « Je vais lire plus loin. »
 
 Sern ne dit rien, mais il avait le visage de quelqu'un qui garderait en mémoire tout le temps qu'il avait fallu pour que cette réponse vienne.
-À quel moment Son Excellence avait franchi de lui-même la ligne du retour, il ne l'oublierait pas.
 
 Alors seulement Elia hocha la tête.
 
@@ -263,22 +268,6 @@ Jusqu'à trois, c'était une valeur familière. Une épaisseur qu'il voyait souv
 Ater ne répondit pas.
 
 Sern ne demanda rien de plus. Il connaissait déjà la réponse, et il savait aussi, désormais, qu'elle tombait bien après le moment où la section avait été coupée.
-
-Dehors, le bruit du port ne mourait toujours pas.
-
-Elia éteignit la lumière de la tablette.
-
-« Ça suffit pour aujourd'hui. »
-
-« Pourquoi ? » demanda Sion.
-
-« Si je continue, j'ai peur qu'une réponse sorte. »
-
-« Et c'est un problème ? »
-
-Elia rangea le fragment dans une boîte de conservation et en referma le couvercle.
-
-« Chaque fois qu'une réponse sort, il y a un endroit de plus où vous devez aller. Aujourd'hui, il en est sorti une ; pour aujourd'hui, ça suffit. Deux destinations fixées, vous ne pourrez pas les faire en une journée. »
 
 ---
 

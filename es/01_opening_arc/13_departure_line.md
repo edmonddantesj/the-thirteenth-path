@@ -38,7 +38,7 @@ Seorin asintió enseguida.
 
 —Dentro de lo previsto.
 
-Sern preguntó en voz baja.
+Sern preguntó.
 
 —¿Hay una ruta directa?
 
@@ -93,7 +93,7 @@ Que puedas abrirlo no es razón para abrirlo.
 El que guarda debe estar del lado al que se odia.
 
 Esas frases seguían dentro de su cuerpo.
-Pero, al mismo tiempo, el fragmento de nombre que había quedado en el sitio del Archivista muerto y el orden cortado ya habían entrado en sus ojos. Y sabía que, después de haberlo visto, al menos no podía volver de la misma manera que antes.
+Pero, al mismo tiempo, el fragmento de nombre que había quedado en el sitio del Archivista muerto y el orden cortado ya habían entrado en sus ojos.
 
 Por fin habló en voz baja.
 
@@ -164,7 +164,67 @@ Elia lo dijo con calma.
 Ater no respondió enseguida.
 Pero tampoco lo negó. Con eso bastaba.
 
-Seorin levantó la mano.
+Seorin murmuró a su lado.
+
+—Hasta el reparto de papeles está hecho.
+
+—No es un reparto de papeles.
+Eso dijo Sion.
+—Solo es repartir hacia el lado en que nos hundimos un poco menos.
+
+—Eso es un reparto de papeles.
+
+Yona, entre aquella conversación, volvió a repasar el pad de rutas.
+
+—Yo solo los saco hasta la conexión exterior.
+La línea de después la enganchas tú.
+
+Elia asintió.
+
+—Ya está enganchada.
+El nombre no lo doy todavía; se lo daré en el punto de acceso.
+
+Sion, al oír eso, frunció el ceño enseguida.
+
+—¿Por qué?
+
+—Por si te atrapan y lo vendes en el acto.
+
+—Qué cruel.
+
+—Es la verdad.
+
+Seorin se rio por lo bajo.
+
+—Es lo más fiable que se ha dicho hoy.
+
+Ater contemplaba las tenues líneas exteriores sobre el pad de rutas y soltó el aire muy despacio.
+Esto ya no era haber cruzado una puerta que se pudiera cerrar desde dentro del Imperio. Iba a remontar con sus propios pies un camino del tipo que la casa Valkar y la Cámara de Reconocimiento habían empujado fuera de la frontera.
+
+Y, por extraño que fuera, ese hecho no solo le daba miedo.
+
+Sion volvió a meter el fragmento bien al fondo del bolsillo interior y se abrochó el abrigo.
+Aun en plena huida, sus manos estaban curiosamente tranquilas.
+Esa manera de ser que, cuando había algo que hacer, temblaba menos, en momentos así sin duda ayudaba.
+
+Seorin lo miró así una vez y luego habló en voz baja.
+
+—Bien.
+Entonces ahora sí que nos vamos de verdad.
+
+Sion respondió.
+
+—Sí.
+
+—¿Arrepentido?
+
+Sion se rio.
+
+—No es pregunta para antes de salir.
+
+Ater oyó aquello y no fue capaz de sonreír.
+
+Seorin se plantó delante del escritorio de Elia.
 
 —¿Y yo?
 
@@ -213,75 +273,6 @@ Seorin lo vio y entornó los ojos.
 Sern volvió a contar el intervalo. Dos, pausa, uno. Igual que lo que Sion había golpeado antes delante de esa puerta.
 
 Como había oído el mismo sonido dos veces, ahora también él podía abrir esa puerta. Nadie lo dijo, y Elia lo miró una vez con cara de no ignorarlo.
-
-Seorin murmuró en voz baja, a su lado.
-
-—Hasta el reparto de papeles está hecho.
-
-—No es un reparto de papeles.
-Eso dijo Sion.
-—Solo es repartir hacia el lado en que nos hundimos un poco menos.
-
-—Eso es un reparto de papeles.
-
-Yona, entre aquella conversación, volvió a repasar el pad de rutas.
-
-—Yo solo los saco hasta la conexión exterior.
-La línea de después la enganchas tú.
-
-Elia asintió.
-
-—Ya está enganchada.
-El nombre no lo doy todavía; se lo daré en el punto de acceso.
-
-Sion, al oír eso, frunció el ceño enseguida.
-
-—¿Por qué?
-
-—Por si te atrapan y lo vendes en el acto.
-
-—Qué cruel.
-
-—Es la verdad.
-
-Seorin se rio por lo bajo.
-
-—Es lo más fiable que se ha dicho hoy.
-
-Así, las palabras iban y venían con ligereza, pero el ambiente de la habitación ya se inclinaba hacia el momento justo antes de partir.
-Quién lleva qué, hasta dónde van juntos, en qué punto cambian de nave, hasta dónde esconden el nombre de quién. Eso ya no era una discusión abstracta. Era el tipo de conversación que solo tienen los que de verdad van a moverse.
-
-Ater contemplaba las tenues líneas exteriores sobre el pad de rutas y soltó el aire muy despacio.
-Esto ya no era haber cruzado una puerta que se pudiera cerrar desde dentro del Imperio. Iba a remontar con sus propios pies un camino del tipo que la casa Valkar y la Cámara de Reconocimiento habían empujado fuera de la frontera.
-
-Y, por extraño que fuera, ese hecho no solo le daba miedo.
-
-Sion volvió a meter el fragmento bien al fondo del bolsillo interior y se abrochó el abrigo.
-Aun en plena huida, sus manos estaban curiosamente tranquilas.
-Esa manera de ser que, cuando había algo que hacer, temblaba menos, en momentos así sin duda ayudaba.
-
-Seorin lo miró así una vez y luego habló en voz baja.
-
-—Bien.
-Entonces ahora sí que nos vamos de verdad.
-
-Sion respondió.
-
-—Sí.
-
-—¿Arrepentido?
-
-Sion se rio.
-
-—No es pregunta para antes de salir.
-
-Ater oyó aquello y no fue capaz de sonreír. Esta partida no era una simple fuga. Si no conseguían salir esa noche, el solo hecho de haber leído la coordenada se convertiría en una prueba viva: para el Imperio, un pretexto para el bloqueo; en los bajos fondos del puerto, una recompensa. No era solo que se redujeran los caminos de vuelta; era más bien que todo el camino que quedaba se ensuciaba.
-
-Elia volvió a doblar la bolsa de galletas y la guardó en el cajón.
-
-—Pues todos arreglen esa cara y salgan.
-Eso dijo ella.
-—A partir de ahora viven más los que, fingiendo esconderse, llegan más lejos.
 
 ---
 

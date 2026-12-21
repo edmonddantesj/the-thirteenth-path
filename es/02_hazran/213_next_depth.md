@@ -374,17 +374,6 @@ El eco.
 Y alguien cuyo nombre aún no había salido del todo a la luz,
 esperando en algún lugar de este interior.
 
-Esa noche,
-el silencio que quedaba en el almacén
-ya no era un silencio sin salida.
-
-Era peligroso,
-callado,
-difícil de deshacer.
-
-Pero, sin duda,
-era un silencio que se iba inclinando hacia algún lugar.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

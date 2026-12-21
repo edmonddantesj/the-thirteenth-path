@@ -244,8 +244,6 @@
 
 刚才看不到尽头的那片黑色东西后面，又叠着一层。
 
-第一排只是第一排。
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>仅允许阅读与链接分享。未经明确书面许可，禁止复制、再分发、改编、商业使用，以及用于 AI/ML 训练、数据集构建或模型训练。详见 <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>。</sub>

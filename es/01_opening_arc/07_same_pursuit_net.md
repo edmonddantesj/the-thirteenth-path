@@ -40,7 +40,7 @@ Todos se detuvieron a la vez.
 Desde la parte de arriba del conducto llegó una vibración metálica finísima.
 Eran los pasos de alguien que corría por el pasillo justo encima. No era uno. Tres, cuatro, de pesos distintos. Y un pitido electrónico que se cortaba muy breve. Se parecía al sonido de un equipo imperial de corte de comunicaciones funcionando a corta distancia.
 
-Ater dijo en voz baja:
+Ater dijo:
 
 —Han empezado a cerrar arriba.
 
@@ -256,7 +256,7 @@ Un viento áspero y frío entró en tromba, y a lo lejos las luces de vigilancia
 Al mismo tiempo, en los muelles de abajo se levantó un alboroto de una clase completamente distinta.
 Dos cargueros civiles cambiaban de vía a toda prisa, y por el callejón de las tabernas unas cuantas personas echaron a correr en la misma dirección, como bestias que han olido el dinero. No se sabía quién lo había soltado, pero abajo ya circulaban sueltos la recompensa y el rumor.
 
-Sion lo vio y maldijo en voz baja.
+Sion lo vio y maldijo.
 
 —De verdad han venido todos.
 
@@ -292,8 +292,6 @@ Por fin los cuatro empujaron el extremo del pasaje de inspección y salieron por
 
 El viento frío les golpeó la cara.
 A su espalda, alguien seguía bajando por el camino, y delante, en el puerto, los caminos que se cerraban y los que se filtraban ya se enredaban en un caos.
-
-Pero al menos en ese instante, fueron ellos los primeros en alcanzar el aire de fuera.
 
 ---
 

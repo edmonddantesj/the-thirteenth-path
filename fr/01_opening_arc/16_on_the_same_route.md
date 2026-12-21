@@ -25,7 +25,7 @@ C'était pour Seorin.
 Sion pouffa, mais n'insista pas.
 Un vaisseau connu et un vaisseau inconnu, ce n'était pas le même sommeil. Quand les bruits sont familiers, le corps se relâche ; quand ils ne le sont pas, le cerveau refuse de s'éteindre.
 
-Depuis le fond, Sern dit à voix basse :
+Depuis le fond, Sern dit :
 
 « Existe-t-il un moyen de vérifier si nous avons quitté notre route ? »
 
@@ -50,7 +50,7 @@ Sion se retourna en souriant.
 Sern ne le contredit pas, mais son visage gardait la marque nette d'un désaccord.
 Ater l'observait en silence, à côté de lui. Cet homme, tout à l'heure encore, et déjà au moment de fixer l'ordre d'embarquement, avait toujours calculé le coup suivant avant tout le monde. Or la route même sur laquelle reposaient ses calculs était à présent mouvante. Pour Sern, la situation devait être passablement inconfortable.
 
-Ater dit à voix basse :
+Ater dit :
 
 « Sern. »
 
@@ -63,7 +63,6 @@ Sern leva les yeux, puis les baissa de nouveau.
 « Je le sais. »
 
 Leur échange s'arrêta là.
-Mais Sion n'en avait rien manqué. Ater avait-il voulu calmer Sern, ou avait-il parlé parce qu'il était inquiet lui-même ? Difficile à dire. Sans doute les deux. Et quoi qu'il en soit, il y avait entre ces deux-là un lien d'une autre nature que celui qui unissait Sion et Seorin.
 
 Seorin sentit le climat et changea de cap avec le plus grand naturel.
 
@@ -90,8 +89,6 @@ Seorin dit, sans expression particulière :
 
 Ater hocha la tête et le prit.
 Sern en reçut un aussi. Il le prit et en rompit l'opercule en silence.
-
-Qui distribuait, qui recevait : bizarrement, cela rendait un peu plus lisibles les rapports à bord. Seorin avait choisi d'être celle qui distribue, et Ater ne l'avait pas refusé. Ce n'était peut-être pas de la confiance, mais c'était au moins admettre que, pour l'instant, ils mangeaient ensemble.
 
 Sion dit en ouvrant son sachet :
 
@@ -140,7 +137,6 @@ Il marqua un très bref arrêt, puis ajouta :
 « Il reste une part que les documents seuls n'expliquent pas. Si je ne la vérifie pas sur place, cela finira par devenir un mensonge, même dans ma propre langue. »
 
 Sion l'écouta, puis mordit de nouveau dans son sachet.
-Il réfléchit en mâchant. Cet homme n'était pas venu par rancœur. Ni par colère. Plus exactement, il était tombé sur un problème d'un genre particulier : vu de l'intérieur de son propre système, passer outre après l'avoir vu faisait du système tout entier un mensonge.
 
 Par où il y était entré, cela n'avait rien à voir avec Sion, qui avait capté une odeur sur un nom effacé ; mais le point d'arrivée était étrangement le même.
 
@@ -152,7 +148,7 @@ Ater ne réagit pas et prit une autre bouchée.
 Mais il ne le nia pas non plus.
 
 Sern avait écouté sans rien dire.
-Que Son Excellence ouvre la bouche de lui-même pour donner ses raisons, c'était, d'aussi loin que Sern se souvienne, la première fois. Jusque-là, il avait donné des ordres, posé des questions, mais jamais expliqué pourquoi il était là. Cela voulait dire aussi que, dans ce vaisseau étroit, une couche de plus venait de tomber.
+Que Son Excellence ouvre la bouche de lui-même pour donner ses raisons, c'était, d'aussi loin que Sern se souvienne, la première fois.
 
 Seorin dit en ouvrant un sachet d'eau :
 
@@ -163,7 +159,7 @@ Sion la regarda.
 « Laquelle ? »
 
 « Ce qu'on fait en premier, en arrivant. »
-La voix de Seorin n'avait rien de léger. Si leurs directions divergeaient à partir d'ici, la coopération fonctionnelle qu'ils avaient péniblement ajustée dans ce vaisseau pouvait se rompre aussitôt.
+La voix de Seorin n'avait rien de léger.
 
 Yona répondit depuis le poste de pilotage :
 
@@ -190,12 +186,10 @@ Sion eut un petit rire.
 
 « Je sais. »
 
-L'air, à bord, s'était un peu dilué. Ce n'était toujours pas confortable, mais ils avaient au moins passé le stade où la respiration des autres les crispait par réflexe.
-
 Ater regarda une fois la paroi extérieure sans hublot.
 Ne pas voir dehors valait plutôt mieux. Ne pas savoir où ils en étaient semblait, étrangement, alléger le poids du choix. Quand on voit la distance qui reste pour faire demi-tour, on vacille ; quand on ne la voit pas, il n'y a plus qu'à avancer.
 
-Sern dit très bas :
+Sern dit :
 
 « Combien de temps reste-t-il jusqu'au point de jonction ? »
 
@@ -216,8 +210,6 @@ Dans le noir, la voix de son père, Kairon, ne remontait plus.
 À sa place, c'étaient ses propres mots, à l'instant, qui lui restaient en tête.
 
 Si je rentre après avoir vérifié, cela revient à faire comme si ce que j'ai vérifié n'avait jamais existé.
-
-Ces mots, il les avait adressés à Sion, mais en même temps à lui-même.
 
 Seul Sern gardait les yeux ouverts.
 Ce n'était pas qu'il ne dormait jamais, mais il savait que, dans ce genre de situation, rester éveillé jusqu'au bout lui revenait toujours.
@@ -307,9 +299,6 @@ Ater referma les yeux.
 Ce n'est pas parce qu'on peut ouvrir qu'on a le droit d'ouvrir.
 
 Son père, quand il prononçait cette phrase, était toujours assis à la place d'où l'on peut ouvrir. Jusqu'ici, Ater n'en avait entendu que la première moitié. Aujourd'hui, pour la première fois, il entendit la seconde.
-
-La navette continua de filer dans le noir.
-La destination était encore loin, mais l'endroit où revenir s'était déjà éloigné davantage.
 
 ---
 

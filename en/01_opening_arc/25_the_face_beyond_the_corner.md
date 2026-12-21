@@ -217,8 +217,6 @@ Sern spoke almost at the same moment.
 
 "It is now."
 
-If they didn't decide now, they could lose all three together: the fragment, the conversation, and the path.
-
 Then the retrieval line at Sion's waist was tugged once.
 
 Once.

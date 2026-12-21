@@ -264,7 +264,7 @@ Les deux s'éloignèrent, et les neuf qui restaient resserrèrent de nouveau leu
 
 Sion marcha en tournant le dos à ces neuf.
 
-Les vingt qui se tenaient maintenant dans cette file prendraient le prochain vaisseau. Derrière eux, il y en avait neuf, et derrière encore, cent et quelques. Et tout cela reposait sur une seule personne qui travaillait de ses mains, en ce moment, sous le vaisseau.
+Les vingt qui se tenaient maintenant dans cette file prendraient le prochain vaisseau. Derrière eux, il y en avait neuf, et derrière encore, cent et quelques.
 
 Dix fois.
 

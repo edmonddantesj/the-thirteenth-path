@@ -1,5 +1,21 @@
 # Capítulo 12 — La coordenada del primer fragmento
 
+Afuera, una capa del ruido del puerto se desprendió. Todo un nivel de arriba se quedó en silencio.
+
+Elia apagó la luz de la placa de lectura.
+
+—Por hoy, hasta aquí.
+
+—¿Por qué? —preguntó Sion.
+
+—Por si al mirar más sale la respuesta.
+
+—¿Y eso qué tiene de malo?
+
+Elia guardó el fragmento en una caja de conservación y le puso la tapa.
+
+—Cada vez que sale una respuesta, se les fija un sitio más adonde ir. Si hoy salió una, por hoy basta con esa. No pueden fijar dos y llegar a las dos en un día.
+
 Elia aún no había apartado la mano de la tapa cuando Seorin habló.
 
 —Ya sé que en un día no da para ir a todo, pero nosotros no tenemos mañana.
@@ -25,7 +41,7 @@ Seorin, a su lado, lo vio y dijo en voz baja.
 Ni siquiera ese breve toma y daca tenía fuerza esta vez.
 La mirada de Sion seguía pegada a la placa de lectura.
 
-Elia murmuró en voz baja.
+Elia murmuró.
 
 —No es un fragmento. Son dos.
 
@@ -63,7 +79,7 @@ Elia añadió con mucha calma, como si esa reacción también la conociera.
 —Si solo hubiera quedado el fragmento del veredicto, no habría salido hasta aquí.
 Quien escondió esto no cortó solo la frase: cortó también el camino.
 
-Sern preguntó en voz baja.
+Sern preguntó.
 
 —¿Quiere decir que ese camino pasó a manos del Archivista?
 
@@ -178,7 +194,7 @@ Ahora tiene otro nombre, y en los registros oficiales debe de figurar casi como 
 Elia añadió algo más.
 —Antes era un punto de transbordo auxiliar donde repartían en distintas naves la carga y la gente que habían empujado hacia fuera, pero después de la guerra se convirtió en un lugar que sabía demasiado y se quedó haciéndose el muerto.
 
-Seorin murmuró en voz baja.
+Seorin murmuró.
 
 —Ahora hasta tenemos destino.
 
@@ -213,7 +229,7 @@ Sion soltó una risita al oírla.
 
 Ater observaba a Elia en silencio.
 
-Él habló muy bajo.
+Entonces habló.
 
 —Si vamos a ese punto de transbordo, ¿saldrá el siguiente fragmento?
 

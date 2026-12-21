@@ -280,12 +280,6 @@ Ce n'était qu'en venant jusqu'ici que les choses avaient enfin commencé à att
 
 Elia. L'écho. Et quelque part, profondément à l'intérieur, quelqu'un dont le nom n'avait pas encore pleinement fait surface, qui attendait.
 
-Cette nuit-là, le silence qui restait dans l'entrepôt n'était plus un silence désolé.
-
-Il était dangereux. Calme. Difficile à défaire.
-
-Mais c'était clairement un silence qui inclinait vers quelque part.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

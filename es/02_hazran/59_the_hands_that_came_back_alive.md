@@ -205,10 +205,6 @@ Eso dijo Han Jiwoo.
 
 —Pero ahora que oigo ese ruido, estoy un poco mejor.
 
-Sion entendió qué quería decir.
-
-Que se oyera ese ruido significaba que ahí dentro todavía había vida. La gente cantaba precios, golpeaba hierro, se llamaba de un lado a otro. Fuera no había nada de eso.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

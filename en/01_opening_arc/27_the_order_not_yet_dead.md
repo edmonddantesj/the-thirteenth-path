@@ -315,8 +315,6 @@ Kael answered without lowering his eyes.
 
 "Not just for opening paths."
 
-In those words was the sense that the metal, whether for attack or for defense or somewhere between the two, had long since been going along with him like a part of his body.
-
 Han Jiwoo spoke.
 
 "Response is dropping further."

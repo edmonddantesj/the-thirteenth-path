@@ -1,5 +1,21 @@
 # Episode 12. Coordinates of the First Fragment
 
+Outside, one layer of the port's noise dropped away. A whole level overhead had gone quiet.
+
+Elia switched off the reading plate's light.
+
+"That's enough for today."
+
+"Why?" Sion asked.
+
+"Because if we look any more, an answer might come out."
+
+"Why is that a problem?"
+
+Elia put the fragment into a preservation box and closed the lid.
+
+"Every time an answer comes out, one more place you have to go gets decided. One came out today, so today that's enough. You can't get to two in one day."
+
 Before Elia had even taken her hand off the lid, Seorin spoke.
 
 "I know you can't get to two in one day, but there's no tomorrow for us."
@@ -25,7 +41,7 @@ Seorin saw it from beside him and said quietly.
 Even that short back-and-forth had no real strength in it this time.
 Sion's eyes stayed fixed on the reading plate.
 
-Elia murmured, low.
+Elia murmured.
 
 "It's not one fragment. It's two."
 
@@ -63,7 +79,7 @@ Elia added, very evenly, as if she knew about that reaction too.
 "If only the verdict fragment had survived, it wouldn't have gone this far.
 When someone hid this, they didn't just cut the sentence. They cut the path along with it."
 
-Sern asked, low.
+Sern asked.
 
 "Do you mean that path was passed to the archivist?"
 
@@ -178,7 +194,7 @@ The name's been changed, and in the official records it'll be listed as good as 
 Elia added.
 "It used to be an auxiliary transfer point where cargo and people pushed out to the edges got split up and loaded. After the war it became a place that knew too much, so it stayed on pretending to be dead."
 
-Seorin muttered, low.
+Seorin muttered.
 
 "Now we've even got a destination."
 
@@ -213,7 +229,7 @@ Sion huffed a laugh at that.
 
 Ater was quietly watching Elia.
 
-He spoke, very low.
+He spoke.
 
 "If we go to that transfer point, will the next fragment come out?"
 

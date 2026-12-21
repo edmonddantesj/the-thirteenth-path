@@ -1,5 +1,11 @@
 # Episode 14. The Way Out
 
+Elia folded the snack bag again and put it in the drawer.
+
+"Then everybody fix your faces and get out,"
+she said.
+"From here on, the ones who go the farthest while pretending to hide are the ones who live long."
+
 Even as they left Elia's repository, the air of the room had not fully let go.
 
 At the threshold, Seorin picked up Elia's words.
@@ -37,7 +43,7 @@ She didn't make a show of knowing the way, and she didn't keep looking back. In 
 Sern was quietly reading Yona's route from beside her.
 Where several paths crossed, which one she went out of her way to avoid, which shadow she gave a second look, which doors she didn't just walk past even when they were shut. People like that never made it onto official plans, but in practice they were often more accurate than a map.
 
-Seorin noticed and said, low.
+Seorin noticed and said,
 
 "You're both reading each other's routes right now, aren't you."
 
@@ -79,10 +85,7 @@ Ater turned his eyes aside.
 
 "True enough."
 
-The short exchange was over, but they were reading each other a little faster than they had a moment ago.
-It hadn't become comfortable. But at least, bit by bit, they were starting to see what language the other one thought in.
-
-Two turns past the end of the alley, the damp smell of the port's interior thinned little by little, and colder outer air began to mix in. There were fewer warehouses and storage blocks, and more heaps of dead hulls and the wreckage of access bridges. By here it was no longer the inside of the city but its edge, the part the city was shedding and still barely holding onto. If the inside was where names and goods were hidden, this edge was where the hidden things were dumped outward but never quite cut loose.
+Two turns past the end of the alley, the damp smell of the port's interior thinned little by little, and colder outer air began to mix in. There were fewer warehouses and storage blocks, and more heaps of dead hulls and the wreckage of access bridges. Only out here were the perimeter lights overhead still burning. By here it was no longer the inside of the city but its edge, the part the city was shedding and still barely holding onto. If the inside was where names and goods were hidden, this edge was where the hidden things were dumped outward but never quite cut loose.
 
 Yona slowed down.
 
@@ -174,7 +177,7 @@ Yona leaned her back against the steel wall and looked up at the ceiling. One of
 
 Sern raised his head as he listened. If he had heard that answer at the Approval Bureau, he would have filed it as pending. Out here, apparently, it wasn't called pending. It was called leeway.
 
-Sion cut in, low.
+Sion cut in.
 
 "So she's telling us she hasn't decided for about the twentieth time now, that one."
 
@@ -186,7 +189,6 @@ Sion cut in, low.
 
 Ater closed his eyes very briefly and opened them again.
 His father Kairon's face passed through his mind.
-He was now following a path that had been closed, deeper down, on his own feet.
 
 Sern saw that short interval in which his lordship's eyes closed and opened.
 

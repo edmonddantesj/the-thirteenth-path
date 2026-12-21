@@ -66,8 +66,6 @@ Ater dit calmement :
 Sion répondit à voix basse, lui aussi.
 « Mais maintenant qu'on est entrés jusqu'ici, on ne peut pas non plus éviter d'y mettre le pied. »
 
-Ces mots valaient autant pour les trois qui collaient au terrain que pour les deux restés sur la coque. Toucher mal à cet endroit, et la réaction du discriminateur qui subsistait mourrait, et la main qui tenait le plus grand fragment leur échapperait du même coup. À l'inverse, trop tarder, et l'autre disparaîtrait par la prochaine ligne d'évasion.
-
 La voix de Han Jiwoo effleura la ligne de communication, toute petite.
 
 « La réaction monte de votre côté. »
@@ -223,8 +221,6 @@ Han Jiwoo chuchota de nouveau :
 « Je tiendrai pas longtemps. La réaction de la structure grossit. »
 
 Sion, les yeux devant lui, reprit très lentement son souffle.
-
-Le saisir ici, et ils mettraient peut-être aussitôt la main, au moins, sur le plus grand fragment. Mais forcer risquait d'ébranler toute la structure. À l'inverse, aller trop lentement, et l'autre filerait par une ligne d'évasion plus profonde.
 
 Au prochain embranchement, Sion n'alla pas du côté des traces.
 

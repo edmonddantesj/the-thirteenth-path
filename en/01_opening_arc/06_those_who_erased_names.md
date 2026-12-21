@@ -34,7 +34,7 @@ Seorin took it up at once.
 
 "A name just came back from the dead, and the gentleman says feelings can wait, the record comes first."
 
-Sern said, low.
+Sern said.
 
 "Feelings prove nothing."
 
@@ -149,7 +149,7 @@ A signal that a long-hidden record had been accessed again.
 Ater reached for the terminal at once, but he was too late.
 The red marker flashed once more, then died where it was.
 
-Sion swore under his breath.
+Sion swore.
 
 "So we're not the only ones who saw it now."
 
@@ -201,7 +201,7 @@ Sion looked at her.
 Seorin spoke fast, and her head had already moved on to the next square.
 "Port brokers, go-betweens, private surveillance ships, they'll all take the money and latch on. It means the ones coming to stop us aren't on just one line."
 
-Ater said, low.
+Ater said.
 
 "The Empire will close the gates first."
 

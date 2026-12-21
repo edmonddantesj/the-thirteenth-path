@@ -253,9 +253,7 @@ Instead of answering, Han Jiwoo woke the engine roughly.
 
 The hull tilted hard once.
 
-Moments ago they had been talking about where to go. Now there wasn't even room to worry about that. A desert planet, one unknown name, and the two words Elia had quietly left behind. The pursuit ships gave them no time to hold on to any of it longer.
-
-All that remained was not losing their direction while they ran.
+A desert planet, one unknown name, and the two words Elia had quietly left behind. The pursuit ships gave them no time to hold on to any of it longer.
 
 The hull slowly began to bend off its course.
 

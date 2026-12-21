@@ -219,11 +219,9 @@ Otro molde receptor. Eterita de la misma veta. Metal para cambiar el revestimien
 
 Era distinto de lo que contaba antes de llegar aquí. Entonces contaba cuánto quedaba. Ahora contaba qué hacía falta.
 
-Contar lo que se acaba y contar lo que hay que llenar no eran la misma cuenta.
-
 Los tres salieron de nuevo afuera.
 
-El aire de afuera era más áspero que el de adentro, pero ya no era tan desolador como antes, porque lo que había que hacer se había vuelto claro.
+El aire de afuera era más áspero que el de adentro, pero ya no era tan desolador como antes.
 
 ---
 

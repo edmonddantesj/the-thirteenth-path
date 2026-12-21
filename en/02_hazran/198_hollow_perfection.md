@@ -310,8 +310,6 @@ Sion drew a breath in and did not let it out.
 
 The two old machines took one step forward, and Seorin did not stop them. The two did not look at each other but looked ahead, and this time they did not put their hands to their chest plates.
 
-The android legion's attack began.
-
 The first foot came out of its groove. There was no sound.
 The second.
 The third.

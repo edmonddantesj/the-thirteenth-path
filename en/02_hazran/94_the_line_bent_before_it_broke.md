@@ -262,8 +262,6 @@ Sion looked at Sern's side. It was wet there too.
 
 "I use my right hand."
 
-They both knew that wasn't an answer. Sern knew it when he said it, and Sion knew it as he followed.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

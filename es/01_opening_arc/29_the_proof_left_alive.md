@@ -28,10 +28,6 @@ Esta vez nadie puso reparos.
 
 El corto regreso fue más peligroso que la persecución. Al entrar, todavía estaban más cerca de ser quienes abrían la estructura; ahora, al salir, tenían que volver a pisar un camino que ya se había sacudido una vez. Sern marcó primero el orden de los pasos, y Sion, en lugar de la luz residual que ya empezaba a morir, siguió las líneas de daño del metal y las marcas recientes de desplazamiento de peso. Ater ya no leía el motivo; solo miraba los ángulos del derrumbe. Kael, detrás de los tres, iba eligiendo posiciones desde las que pudiera aguantar enseguida si alguien daba un mal paso o la estructura volvía a torcerse.
 
-Solo en ese breve trayecto ya se veía que los papeles habían cambiado.
-
-Hasta un momento antes estaban a una distancia desde la que podían cortarse unos a otros; ahora estaba casi decidido quién tenía que sostener a quién si alguien caía primero. Era demasiado pronto para llamarlo confianza, y el cambio había encajado demasiado rápido para llamarlo solo función. Pero, al menos dentro de aquel lugar, no se podía negar.
-
 Cuando Sion metió el cuerpo el primero en el casco, junto con el aire del interior le rozó un calor de máquina muy débil. Era una sensación lejos de un alivio completo, pero bastaba con saber que, al menos por el momento, el suelo bajo los pies no iba a hundirse en el vacío. Sern y Ater entraron uno tras otro, y Kael repasó el exterior una vez más hasta el final antes de meterse en el casco.
 
 Han Jiwoo lo soltó en voz baja, como si hubiera estado esperándolo.
@@ -198,8 +194,6 @@ Seorin cortó ese breve silencio.
 —Si te unes o solo colaboras, se decide después.
 Lo dijo en voz baja.
 —Lo importante ahora es no morir antes de eso.
-
-De qué lado estaba Kael, hasta dónde iría con ellos, cuál era su verdadero nombre, dónde estaban los fragmentos que había conseguido antes. Todo eran cuestiones importantes. Pero lo más importante en ese momento era pasar a la siguiente lectura las dos líneas y el trozo de línea de aprobación que acababan de conseguir, sin dejarlos morir.
 
 Ater habló en voz baja.
 

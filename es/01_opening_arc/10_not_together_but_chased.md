@@ -85,7 +85,7 @@ Elia miró a Ater un momento más y luego pasó los ojos a Sern.
 
 —Y ese de ahí es alguien todavía más molesto, pegado al necesario.
 
-Sern respondió muy bajo.
+Sern respondió.
 
 —Es exacto.
 
@@ -176,7 +176,7 @@ Elia lo dijo con sequedad.
 Solo entonces tomó el fragmento.
 Sus manos no fueron ni cuidadosas ni bruscas. Era la distancia propia de quien lleva mucho tiempo tocando cosas así. Sin sostenerlo como algo demasiado valioso, sin tratarlo tampoco a la ligera.
 
-Elia le dio la vuelta una vez, lo puso a la luz, rascó suavemente con la uña la sección cortada y murmuró muy bajo.
+Elia le dio la vuelta una vez, lo puso a la luz, rascó suavemente con la uña la sección cortada y murmuró.
 
 —Esto…
 
@@ -268,12 +268,6 @@ Elia lo miró largo rato.
 —¿Y entonces por qué ya preguntas eso?
 
 Ater no respondió. Para responder tendría que empezar por contar qué documentos había cerrado en la Cámara de Reconocimiento, y cuántas veces.
-
-Elia dejó el fragmento sobre el escritorio. Su mano fue mucho más cuidadosa que cuando había dejado allí la bolsa de galletas, hacía un rato.
-
-—Entonces, ¿cuál de ustedes hace la siguiente pregunta?
-
-Nadie la hizo.
 
 ---
 

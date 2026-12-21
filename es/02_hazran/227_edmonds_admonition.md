@@ -335,10 +335,6 @@ Edmond habló hasta el final.
 —ocultando quién carga con qué en lugar de quién,
 —sobrevive gracias a ese mismo ocultamiento.
 
-En ese instante,
-nadie en la sala
-podía ya devolver aquellas palabras a su sitio.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

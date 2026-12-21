@@ -157,8 +157,6 @@ Sion thought about it as he walked. Here, prices weren't set out loud.
 
 If they weren't set out loud, anyone who hadn't heard would never know.
 
-Somewhere in there was Aka.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

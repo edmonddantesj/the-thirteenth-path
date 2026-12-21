@@ -146,6 +146,12 @@ Eso bastaba para leer que este asunto era distinto de lo habitual.
 
 ---
 
+Nadie saltó.
+
+La sombra de la barandilla se quedó quieta hasta que Sion llegó al final de la rampa, y entonces retrocedió medio paso. Una suela más dura que el calzado reglamentario de la Oficina pisó una vez la plancha de acero.
+
+Sion pasó a su lado sin levantar la cabeza. Medio compás por detrás, Seorin no dejó de mirar hacia arriba hasta el final.
+
 El interior de la nave de recogida era aún más estrecho de lo que había pensado.
 
 Que no era una estructura hecha para llevar gente se notaba en cuanto se cerraba la puerta. Techo bajo, placas de refuerzo añadidas de cualquier manera, un aire mezclado de viejo olor a combustible y polvo metálico. A un lado de la bodega había contenedores metálicos con la marca de desecho, amarrados; en el rincón opuesto, unas cuantas sombras, sin que se supiera quién se había instalado primero, estaban acurrucadas en silencio.

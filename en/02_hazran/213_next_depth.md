@@ -280,12 +280,6 @@ Only by coming this far had things finally begun to reach their hands.
 
 Elia. The resonance. And somewhere deep inside, someone whose name had not yet fully surfaced—waiting.
 
-That night, the silence remaining in the warehouse was no longer a desolate silence.
-
-It was dangerous. Quiet. Hard to undo.
-
-But it was clearly a silence tilting toward somewhere.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

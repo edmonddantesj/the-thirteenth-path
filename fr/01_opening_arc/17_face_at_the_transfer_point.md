@@ -123,7 +123,6 @@ Yona dit derrière eux :
 Han Jiwoo réajusta d'un geste la bande à son poignet et hocha la tête.
 
 « Je sais. C'est pour ça que j'ai attendu. »
-Ces mots disaient aussi qu'elle avait déjà fait ses calculs. Ne pas les embarquer ici lui aurait peut-être permis de préserver une route, mais elle risquait alors de manquer tout entière la ligne plus vaste que désignait le fragment qu'ils apportaient.
 
 Elle se retourna et désigna le fond de la salle d'attente.
 Là étaient cachés deux vieux chariots de fret, des panneaux à moitié arrachés, et un vaisseau de transit de moyenne portée, un peu plus grand que la navette de liaison. Sa coque paraissait encore plus usée, mais justement, on y voyait nettement les traces d'un long travail de mains. Plaques de renfort provisoires, câblage extérieur dérivé, verrous manuels remplacés. Ce n'était pas un vaisseau mourant qu'on forçait à servir encore ; c'était un vaisseau qu'on tenait, à force de calculs, pour qu'il ne meure pas.
@@ -136,7 +135,7 @@ Sion sourit dès qu'il le vit.
 Han Jiwoo ajouta :
 « Si quelqu'un d'autre y avait touché, je t'aurais pas fait monter. »
 
-Seorin, les yeux sur le vaisseau, dit à voix basse :
+Seorin, les yeux sur le vaisseau, dit :
 
 « Il est mieux qu'il n'en a l'air. »
 
@@ -159,7 +158,7 @@ Elle désigna du menton le vaisseau au fond de la salle.
 Elle ajouta :
 « Là-bas, plus à l'extérieur, c'est un tronçon où il faut lire les balises mortes en les raccordant à du matériel encore vivant pour faire la jonction. Et ça, c'est mon métier. »
 
-Ater demanda à voix basse :
+Ater demanda :
 
 « Est-ce seulement possible ? »
 
@@ -204,14 +203,9 @@ Sern demanda :
 La voix de Han Jiwoo ne changea pas :
 « Par contre, une fois à bord, on n'a presque plus la possibilité de descendre en route. »
 
-Sion ne sourit même pas en l'entendant.
-Ils savaient tous trop bien, désormais, que ce genre de phrase n'était pas une plaisanterie.
-
 Seorin fut la première à avancer.
 
 « Bon. Alors on monte. »
-
-Seorin faisait toujours ainsi. Dès que l'atmosphère se relâchait ou qu'une brèche s'ouvrait entre les avis, elle taillait juste la longueur nécessaire et poussait vers l'avant.
 
 Juste avant d'embarquer, Sion frôla Han Jiwoo et dit à voix basse :
 

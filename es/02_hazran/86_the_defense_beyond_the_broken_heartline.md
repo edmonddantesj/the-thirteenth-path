@@ -201,8 +201,6 @@ La gente se puso en fila sola. Nadie la llamó y se puso en fila; nadie la llam�
 
 Ese medio paso fue para Sion lo que más miedo le dio de todo lo que había visto hoy.
 
-Esa gente ya lo estaba contando todo.
-
 El número que Nasim había dicho que no le dijera a nadie, la gente que estaba allí ya lo estaba contando con sus propios pies.
 
 Entró el viento una vez más, y la arena posada sobre la línea central derrumbada se hizo un poco más gruesa.

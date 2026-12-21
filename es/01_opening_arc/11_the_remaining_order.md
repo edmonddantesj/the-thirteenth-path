@@ -1,5 +1,11 @@
 # Capítulo 11 — El orden que queda
 
+Elia dejó el fragmento sobre el escritorio. Su mano fue mucho más cuidadosa que cuando había dejado allí la bolsa de galletas, hacía un rato.
+
+—Entonces, ¿cuál de ustedes hace la siguiente pregunta?
+
+Nadie la hizo.
+
 Sion bajó la vista al fragmento y soltó el aire, muy bajo.
 
 —Ya decía yo que no era cosa de un solo nombre.
@@ -158,7 +164,6 @@ Ater habló en voz baja.
 —Leeré más.
 
 Sern no dijo nada, pero tenía la cara de quien iba a recordar todo el tiempo que había tardado en llegar esa respuesta.
-En qué momento había cruzado Su Excelencia por sí mismo la línea de no retorno, eso no lo olvidaría.
 
 Solo entonces asintió Elia.
 
@@ -263,22 +268,6 @@ Hasta tres era un valor conocido. Era el grosor que veía a menudo en el archivo
 Ater no respondió.
 
 Sern tampoco preguntó más. Ya sabía la respuesta, y sabía también que esa respuesta caía mucho después de cuando se cortó la sección.
-
-Fuera, el ruido del puerto seguía sin morir.
-
-Elia apagó la luz de la placa de lectura.
-
-—Por hoy, hasta aquí.
-
-—¿Por qué? —preguntó Sion.
-
-—Por si al mirar más sale la respuesta.
-
-—¿Y eso qué tiene de malo?
-
-Elia guardó el fragmento en una caja de conservación y le puso la tapa.
-
-—Cada vez que sale una respuesta, se les fija un sitio más adonde ir. Si hoy salió una, por hoy basta con esa. No pueden fijar dos y llegar a las dos en un día.
 
 ---
 

@@ -205,8 +205,6 @@ Sion se miró la mano.
 
 La brasa estaba igual que antes. No había crecido ni se había hecho más pequeña.
 
-En aquella ciudad, era lo único cuyo precio no había cambiado.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

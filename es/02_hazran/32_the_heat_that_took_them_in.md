@@ -262,10 +262,6 @@ Sion miró por la rendija.
 
 Más allá de las naves muertas medio enterradas, la arena, el calor y el brillo muerto del metal se extendían sin fin. Un lugar que no era de nadie. Un lugar donde importaba menos quién lo había abandonado que quién seguía allí, aguantando sin morirse.
 
-Elia solo había dejado un nombre y una palabra.
-Han Jiwoo había dicho que hacía falta eterita.
-Y en algún lugar de este desierto estaba Aka.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -28,10 +28,6 @@ This time no one argued.
 
 The short way back was more dangerous than the pursuit had been. Going in, it had still been more a matter of opening the structure; going out now, they had to step again on a path that had already been shaken once. Sern called the footing first, and Sion, instead of the afterglow that had already begun to die, followed the lines of damaged metal and the marks of recent shifts in weight. Ater no longer read the pattern; he watched only the angles of collapse. Kael, behind the three of them, kept choosing the spot from which he could brace at once if someone missed a step or the structure twisted one more time.
 
-Even that short move showed that their roles had already changed.
-
-Moments ago they had been at a distance where they could cut each other loose; now it was all but settled who had to brace whom if someone went down first. Too early to call it trust, and too quick a fit to call it mere function. But inside this site, at least, there was no denying it.
-
 When Sion got himself into the hull first, a very faint machine heat brushed past him with the air inside. It was far from full relief, but the plain fact that the floor would not drop out into space, not right now, was enough. Sern and Ater came in one after the other, and Kael swept the outside once more, to the very last, before pushing himself into the hull.
 
 Han Jiwoo let it out low, as if she had been waiting.
@@ -198,8 +194,6 @@ Seorin cut across that brief silence.
 "Joining us or just working with us, decide that later,"
 she said, low.
 "What matters right now is not dying before then."
-
-Whose side Kael was on, how far he would go with them, what his real name was, where the fragments he had found before this were. All of it mattered. But what mattered more right now was keeping the two lines and the piece of approval line they had just secured alive, and carrying them through to the next reading.
 
 Ater said, low,
 

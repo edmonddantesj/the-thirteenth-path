@@ -263,11 +263,6 @@ Le bruit de la chute fut long.
 
 Même après qu'il se fut tu, personne ne parla tout de suite.
 
-Tous le savaient.
-
-Ce qu'ils venaient d'ouvrir n'était pas une simple porte.
-C'était la preuve qu'un ordre, tranché avant même les noms, avait réellement existé.
-
 Longtemps après, Seorin demanda dans le canal :
 
 « Tout le monde est vivant ? »

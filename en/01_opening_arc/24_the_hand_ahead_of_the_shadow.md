@@ -66,8 +66,6 @@ Ater spoke quietly.
 Sion answered low as well.
 "But now that we're in this far, we can't not step on it."
 
-That held equally for the three on site and the two left on the ship. Touch this wrong and the remaining judgment response would die, and the hand holding the larger fragment would slip away with it. Too late, on the other hand, and the other would vanish down the next exit line.
-
 Han Jiwoo's voice brushed through the comm-line, very quietly.
 
 "Response is rising on your side."
@@ -223,8 +221,6 @@ Han Jiwoo spoke again, almost in a whisper.
 "Can't hold long. The structure's response is getting bigger."
 
 Looking ahead, Sion steadied his breathing, very slowly.
-
-Catch them here, now, and maybe at least the larger fragment would be in hand at once. But push too hard and the whole structure could shake. Go too slowly, on the other hand, and the other would slip down a deeper exit line.
 
 At the next fork, Sion didn't go toward the trace.
 

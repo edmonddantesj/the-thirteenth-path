@@ -179,12 +179,6 @@ he said, low.
 
 As that sentence fell, Sion sensed that this board would not end as a simple internal check. Zahir meant to use all of Hazran as his stage, the outer-level market included. Who could carry the real thing, who would be drawn in by a fake, who could bear a name and goods and a fragment and fear all at once.
 
-And at the end of that board,
-the Etherite,
-Aka,
-and the true nature of the imitation they had chased,
-would all be shaken hard once more.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

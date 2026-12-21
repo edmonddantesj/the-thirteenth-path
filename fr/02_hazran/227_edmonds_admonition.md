@@ -190,8 +190,6 @@ Edmond parla jusqu'au bout.
 
 « L'Empire survit en ce moment en dissimulant qui supporte quoi à la place de qui — et survit de cette dissimulation même. »
 
-À cet instant, personne dans la salle ne put renvoyer ces mots là d'où ils venaient.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -312,8 +312,6 @@ Ce que quelqu'un avait fait de travers n'importait pas. Celui qui disparaissait 
 
 Le vaisseau avança plus loin vers l'intérieur.
 
-Et Sion comprit alors. Le lieu vers lequel ils se dirigeaient n'était pas simplement le centre de l'ennemi. C'était un lieu où, quand une personne disparaît, l'ordre retrouve d'abord sa place.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

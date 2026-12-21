@@ -205,8 +205,6 @@ Sion looked into his own hand.
 
 The ember was the same as before. It had neither grown nor shrunk.
 
-In this city, it was the one thing whose price had not changed.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

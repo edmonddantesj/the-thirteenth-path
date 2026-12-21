@@ -212,8 +212,6 @@ And then she spoke, very low but clearly.
 
 This time it was Sion's breath that stopped first.
 
-It was a remark that stabbed into the very middle of what they had chased all the way here.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

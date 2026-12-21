@@ -12,7 +12,7 @@ Seorin's face said she had read it too.
 
 "They're not letting us out of their sight."
 
-Sern answered that, low.
+Sern replied.
 
 "Losing sight of you now would be more dangerous."
 
@@ -52,7 +52,7 @@ Sion reacted at once too.
 Their eyes went, almost at the same moment, to the far end of a dark access bridge.
 A small, battered freighter, only half its lights on, was edging into the shadow under the maintenance bridge. Not a proper boarding, not a proper mooring. An old dodge, plain to anyone who looked.
 
-Seorin muttered low.
+Seorin muttered.
 
 "Still hasn't left."
 
@@ -154,7 +154,7 @@ Yona laughed briefly at that.
 
 "Sure talks pretty."
 
-Sion muttered low.
+Sion muttered.
 
 "That's what I said."
 
@@ -178,9 +178,9 @@ Ater nodded.
 "I judge it the same."
 
 Sion leaned his back against the wall and looked around the cabin once.
-The combination was ridiculous. A bottom-rung hand from the Alliance Outer Route Administration, the sharp tongue who lived hanging on to that hand, a man from the Empire Approval Bureau, and the aide beside him who counted numbers. Not one of them could properly be trusted, and yet just now, without each other, they would not have gotten out.
+The combination was ridiculous. A bottom-rung hand from the Alliance Outer Route Administration, the sharp tongue who lived hanging on to that hand, a man from the Empire Approval Bureau, and the aide beside him who counted numbers.
 
-The first to say that uncomfortable fact out loud was, surprisingly, Ater.
+The first to speak was, surprisingly, Ater.
 
 "Just now… we would not have gotten out without you."
 
@@ -241,7 +241,7 @@ Seorin gave a small laugh.
 
 "Me too."
 
-Ater asked, low.
+Ater asked.
 
 "Who is it?"
 

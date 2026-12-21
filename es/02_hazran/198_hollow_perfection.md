@@ -310,8 +310,6 @@ Sion tomó aire y no lo soltó.
 
 Las dos máquinas viejas dieron un paso al frente, y Seorin no las detuvo. No se miraron entre ellas: miraron al frente, y esta vez no se llevaron la mano al peto.
 
-Empezó el ataque de la legión androide.
-
 El primer pie salió de la ranura. Sin sonido.
 El segundo.
 El tercero.

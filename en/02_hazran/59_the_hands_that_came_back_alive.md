@@ -205,10 +205,6 @@ Han Jiwoo said it.
 
 "But hearing that sound right now, I feel a little better."
 
-Sion knew what she meant.
-
-That sound meant it was still alive in there. People calling prices, hammering iron, calling to each other. Outside there was none of that.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

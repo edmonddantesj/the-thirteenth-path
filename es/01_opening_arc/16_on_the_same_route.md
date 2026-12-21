@@ -25,7 +25,7 @@ Iba dirigido a Seorin.
 Sion soltó una risita, pero no insistió.
 Un barco conocido y uno desconocido daban sueños distintos. Si suena algo conocido, el cuerpo se suelta; si suena algo desconocido, el cerebro no se apaga.
 
-Desde el fondo, Sern habló en voz baja.
+Desde el fondo, Sern habló.
 
 —¿Hay alguna manera de comprobar si nos hemos desviado de la ruta?
 
@@ -50,7 +50,7 @@ Sion se volvió a mirar atrás y se rio.
 Sern no le replicó, pero en su cara quedaba un claro desacuerdo.
 Ater observaba en silencio a Sern desde su lado. Ese hombre, hacía un momento y también al decidir el orden de embarque, siempre era el primero en calcular la jugada siguiente. Pero ahora la propia ruta que servía de base a ese cálculo estaba en el aire. Para Sern, debía de ser una situación bastante incómoda.
 
-Ater habló en voz baja.
+Ater tomó la palabra.
 
 —Sern.
 
@@ -63,7 +63,6 @@ Sern alzó la vista y volvió a bajarla.
 —Lo sé.
 
 La conversación entre los dos terminó ahí.
-Pero Sion no dejó escapar aquel breve intercambio. No estaba claro si Ater había calmado a Sern o si simplemente había hablado porque él también estaba inquieto. Seguramente las dos cosas. Y fuera como fuera, entre esos dos había un hilo de otra clase que el que había entre Sion y Seorin.
 
 Seorin leyó el ambiente y cambió de rumbo con toda naturalidad.
 
@@ -90,8 +89,6 @@ Seorin habló sin apenas expresión.
 
 Ater asintió y lo tomó.
 Uno fue también para Sern. Sern lo tomó y rasgó el sello en silencio.
-
-Quién repartía y quién recibía mostraba, curiosamente, un poco más claras las relaciones dentro de aquel barco. Seorin había elegido ser la que repartía, y Ater no lo había rechazado. Aunque no fuera confianza, al menos era admitir que, por ahora, eran gente que comía junta.
 
 Sion habló mientras abría su paquete.
 
@@ -140,7 +137,6 @@ Se detuvo un instante muy breve y añadió.
 —Quedan partes que los documentos por sí solos no explican. Si no las compruebo sobre el terreno, al final se vuelve mentira también en el lenguaje de mi lado.
 
 Sion lo oyó y dio otro mordisco al paquete.
-Pensó mientras masticaba. Ese hombre no había venido por agravio. Tampoco por rabia. Más exactamente, se había topado con la clase de problema que, visto desde dentro de su propio sistema, si lo veía y lo dejaba pasar, convertía en mentira al sistema mismo.
 
 Eso tenía una entrada completamente distinta de la de Sion, que había notado un olor en un nombre borrado, pero el punto final era curiosamente el mismo.
 
@@ -152,7 +148,7 @@ Ater no reaccionó mucho a eso y dio otro mordisco al paquete.
 Pero tampoco lo negó.
 
 Sern se limitaba a escuchar la conversación.
-Que Su Excelencia abriera la boca por iniciativa propia para decir sus razones era, hasta donde Sern recordaba, la primera vez. Hasta entonces había dado órdenes o hecho preguntas, pero nunca había explicado por qué estaba allí. Eso también quería decir que, dentro de aquel barco estrecho, se había desprendido una capa más de algo.
+Que Su Excelencia abriera la boca por iniciativa propia para decir sus razones era, hasta donde Sern recordaba, la primera vez.
 
 Seorin habló mientras abría un paquete de agua.
 
@@ -163,7 +159,7 @@ Sion la miró.
 —¿Qué?
 
 —Qué hacemos primero al llegar.
-La voz de Seorin no era ligera. Si a partir de aquí se torcía la dirección, la coordinación práctica que a duras penas habían ajustado dentro de aquel barco podía volver a romperse enseguida.
+La voz de Seorin no era ligera.
 
 Yona respondió desde el puesto de pilotaje.
 
@@ -190,12 +186,10 @@ Sion se rio por lo bajo.
 
 —Ya lo sé.
 
-El aire dentro del barco se había aligerado un poco respecto a antes. Seguía sin ser cómodo, pero al menos habían dejado atrás el punto de tensarse por reflejo con la respiración del otro.
-
 Ater miró una vez la pared exterior sin ventanas.
 Que no se viera el exterior era, de hecho, mejor. No saber por dónde iban parecía, curiosamente, aliviar el peso de la decisión. Si la distancia a la que aún se podía volver estaba a la vista, uno vacilaba; pero si no se veía, no quedaba más remedio que seguir adelante.
 
-Sern habló muy bajo.
+Sern habló.
 
 —¿Cuánto falta hasta el punto de acceso?
 
@@ -216,8 +210,6 @@ En la oscuridad, la voz de su padre Kairon ya no le venía a la mente.
 En su lugar, le quedaban en la cabeza las palabras que él mismo acababa de decir.
 
 Si vuelvo después de comprobarlo, eso es convertir lo comprobado en algo que nunca existió.
-
-Esas palabras se las había dicho a Sion, pero al mismo tiempo también a sí mismo.
 
 Solo Sern seguía con los ojos abiertos.
 No era que no durmiera, pero sabía que, en situaciones así, quedarse despierto hasta el final siempre le tocaba a él.
@@ -307,9 +299,6 @@ Ater volvió a cerrar los ojos.
 Que puedas abrirlo no es razón para abrirlo.
 
 Su padre, cuando decía esa frase, siempre estaba sentado en el lugar desde donde se podía abrir. Ater, hasta entonces, solo había oído la primera mitad de la frase. Hoy, por primera vez, oyó la segunda.
-
-La nave siguió corriendo por la oscuridad.
-El destino aún estaba lejos, pero el lugar al que volver ya se había alejado más.
 
 ---
 

@@ -38,7 +38,7 @@ Seorin nodded at once.
 
 "About what I figured."
 
-Sern asked, low.
+Sern asked.
 
 "Is there a direct route?"
 
@@ -93,7 +93,7 @@ Being able to open something does not mean you should open it.
 The one who guards must stand on the side that is hated.
 
 Those sentences were still in his body.
-But at the same time, the name fragment and the cut sequence left at the dead archivist's place were already in his eyes. And he knew that after seeing them, he could at least not go back the way he had before.
+But at the same time, the name fragment and the cut sequence left at the dead archivist's place were already in his eyes.
 
 At last he spoke, low.
 
@@ -164,7 +164,67 @@ Elia said it evenly.
 Ater didn't answer right away.
 But he didn't deny it either. That was enough.
 
-Seorin raised a hand.
+Seorin muttered beside them.
+
+"So that's the roles sorted."
+
+"It's not roles,"
+Sion said.
+"We're just splitting it so things go a little less wrong."
+
+"That's what roles are."
+
+Between all that, Yona went over the route pad again.
+
+"I'll get you out as far as the outer access.
+You hook up the ship after that."
+
+Elia nodded.
+
+"Already hooked up.
+I'm not giving you the name yet. I'll give it at the access point."
+
+Hearing that, Sion frowned at once.
+
+"Why."
+
+"In case you get caught and it gets sold off on the spot."
+
+"That's harsh."
+
+"It's true."
+
+Seorin laughed softly.
+
+"Most trustworthy thing anyone's said today."
+
+Ater looked at the faint outer lines on the route pad and let out a breath, very quietly.
+This was no longer a matter of passing through one door that could be shut inside the Empire. He was about to walk, on his own feet, back up the very kind of path that House Valkar and the Approval Bureau had pushed outside the boundary.
+
+And strangely, that wasn't only frightening.
+
+Sion pushed the fragment deep into his inner pocket again and buttoned his coat.
+Even in the middle of running, his hands were strangely steady.
+His nature, which shook less once there was something to do, clearly helped at times like this.
+
+Seorin looked at him once, then said quietly.
+
+"Good.
+So now we're really leaving."
+
+Sion answered.
+
+"Yeah."
+
+"Regrets?"
+
+Sion laughed.
+
+"That's not a question for before you leave."
+
+Even hearing that, Ater could not laugh.
+
+Seorin stepped up to Elia's desk.
 
 "And me."
 
@@ -213,75 +273,6 @@ Seorin watched and narrowed her eyes.
 Sern counted the spacing again. Two, pause, one. The same way Sion had knocked at this door earlier.
 
 He had heard the same sound twice, so now he could open this door too. Nobody said so, and Elia looked at him once, with a face that knew it perfectly well.
-
-Seorin muttered, low, beside them.
-
-"So that's the roles sorted."
-
-"It's not roles,"
-Sion said.
-"We're just splitting it so things go a little less wrong."
-
-"That's what roles are."
-
-Between all that, Yona went over the route pad again.
-
-"I'll get you out as far as the outer access.
-You hook up the ship after that."
-
-Elia nodded.
-
-"Already hooked up.
-I'm not giving you the name yet. I'll give it at the access point."
-
-Hearing that, Sion frowned at once.
-
-"Why."
-
-"In case you get caught and it gets sold off on the spot."
-
-"That's harsh."
-
-"It's true."
-
-Seorin laughed softly.
-
-"Most trustworthy thing anyone's said today."
-
-The words went back and forth lightly, but the mood in the room had already tipped over toward departure.
-Who carried what, how far they went together, where they switched, whose name to hide and how far. That was no longer abstract talk. It was the kind of conversation only people who were really about to move have.
-
-Ater looked at the faint outer lines on the route pad and let out a breath, very quietly.
-This was no longer a matter of passing through one door that could be shut inside the Empire. He was about to walk, on his own feet, back up the very kind of path that House Valkar and the Approval Bureau had pushed outside the boundary.
-
-And strangely, that wasn't only frightening.
-
-Sion pushed the fragment deep into his inner pocket again and buttoned his coat.
-Even in the middle of running, his hands were strangely steady.
-His nature, which shook less once there was something to do, clearly helped at times like this.
-
-Seorin looked at him once, then said quietly.
-
-"Good.
-So now we're really leaving."
-
-Sion answered.
-
-"Yeah."
-
-"Regrets?"
-
-Sion laughed.
-
-"That's not a question for before you leave."
-
-Ater heard it and could not laugh. This departure was not simple flight. If they did not get out within the night, the very fact that they had read the coordinate would become living evidence: a pretext for a blockade on the Empire's side, a bounty on the harbor floor. It was not just that the way back was shrinking. It was closer to every road they had left going foul.
-
-Elia folded the snack bag again and put it in the drawer.
-
-"Then everybody fix your faces and get out,"
-she said.
-"From here on, the ones who go the farthest while pretending to hide are the ones who live long."
 
 ---
 

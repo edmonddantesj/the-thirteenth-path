@@ -310,8 +310,6 @@ Sion inspira, et ne relâcha pas son souffle.
 
 Les deux vieilles machines firent un pas en avant, et Seorin ne les retint pas. Elles ne se regardèrent pas l'une l'autre, elles regardèrent devant ; cette fois, elles ne posèrent pas la main sur leur plastron.
 
-Ainsi commença l'attaque de la légion androïde.
-
 Le premier pied sortit de la rainure. Sans un bruit.
 Le deuxième.
 Le troisième.

@@ -217,8 +217,6 @@ Sern parla presque en même temps.
 
 « C'est maintenant. »
 
-S'ils ne décidaient pas maintenant, le fragment, la conversation et le chemin pouvaient leur échapper tous les trois à la fois.
-
 C'est alors que la ligne de récupération, à la taille de Sion, fut tirée une fois.
 
 Une seule fois.

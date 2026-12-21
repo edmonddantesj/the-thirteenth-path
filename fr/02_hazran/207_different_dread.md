@@ -314,14 +314,6 @@ Kanus Han, dont l'expression ne changea pas même alors, expira très doucement.
 
 « L'extérieur va commencer à bouger lui aussi. »
 
-C'était plus proche de la voix de quelqu'un qui savait ceci : quand une chose cachée trop longtemps entre enfin dans le regard du monde, personne ne peut plus bouger comme avant.
-
-Très loin au-delà de la zone grise, la planète Serakion n'était sans doute pas encore entièrement rétablie.
-
-Mais c'était déjà suffisant.
-
-Ce seul nom suffisait à pousser l'Empire et l'Alliance vers la phase suivante, sans possibilité de retour.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

@@ -1,5 +1,11 @@
 # Episode 11. The Remaining Order
 
+Elia put the fragment down on the desk. Her hand was far more careful than when she had put down the snack bag earlier.
+
+"So which of you is asking the next question?"
+
+No one did.
+
 Sion looked down at the fragment and let out a breath, very low.
 
 "So it really wasn't just one name."
@@ -158,7 +164,6 @@ He spoke quietly.
 "We will read further."
 
 Sern said nothing, but his face was that of a man who would remember every moment it had taken for that answer to come out.
-He would not forget the moment his lordship crossed, of his own will, the line he could have turned back from.
 
 Only then did Elia nod.
 
@@ -263,22 +268,6 @@ Up to three was a familiar value. A thickness he saw often in the Approval Burea
 Ater did not answer.
 
 Sern did not ask again. He already knew the answer, and he knew now that it came long after the face had been cut.
-
-Outside, the noise of the port still hadn't died.
-
-Elia switched off the reading plate's light.
-
-"That's enough for today."
-
-"Why?" Sion asked.
-
-"Because if we look any more, an answer might come out."
-
-"Why is that a problem?"
-
-Elia put the fragment into a preservation box and closed the lid.
-
-"Every time an answer comes out, one more place you have to go gets decided. One came out today, so today that's enough. You can't get to two in one day."
 
 ---
 

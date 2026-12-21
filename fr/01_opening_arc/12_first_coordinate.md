@@ -1,5 +1,21 @@
 # Chapitre 12 — La coordonnée du premier fragment
 
+Dehors, une couche du bruit du port s'était retirée. Tout un niveau, au-dessus, était devenu silencieux.
+
+Elia éteignit la lumière de la tablette.
+
+« Ça suffit pour aujourd'hui. »
+
+« Pourquoi ? » demanda Sion.
+
+« Si je continue, j'ai peur qu'une réponse sorte. »
+
+« Et c'est un problème ? »
+
+Elia rangea le fragment dans une boîte de conservation et en referma le couvercle.
+
+« Chaque fois qu'une réponse sort, il y a un endroit de plus où vous devez aller. Aujourd'hui, il en est sorti une ; pour aujourd'hui, ça suffit. Deux destinations fixées, vous ne pourrez pas les faire en une journée. »
+
 Elia n'avait pas encore retiré la main du couvercle que Seorin parla.
 
 « Je sais qu'on peut pas tout faire en un jour, mais nous, on n'a pas de lendemain. »
@@ -25,7 +41,7 @@ Seorin, à côté de lui, le remarqua et dit tout bas :
 Même ce bref échange manquait de force, cette fois.
 Le regard de Sion restait collé à la tablette de lecture.
 
-Elia murmura à voix basse :
+Elia murmura :
 
 « Il n'y a pas un fragment. Il y en a deux. »
 
@@ -63,7 +79,7 @@ Elia ajouta très calmement, comme si elle connaissait aussi ce genre de réacti
 « S'il ne restait que le fragment du verdict, on n'en verrait pas autant.
 Quand quelqu'un a caché ça, il n'a pas coupé que la phrase, il a coupé la voie avec. »
 
-Sern demanda à voix basse :
+Sern demanda :
 
 « Cela signifie-t-il que cette voie est parvenue jusqu'à l'Archiviste ? »
 
@@ -178,7 +194,7 @@ Il a changé de nom depuis, et dans les registres officiels il doit figurer comm
 Elia poursuivit.
 « Autrefois, c'était un point de transit auxiliaire où l'on répartissait les marchandises et les gens repoussés vers l'extérieur ; après la guerre, il en savait trop, alors il est resté là en faisant le mort. »
 
-Seorin murmura à voix basse :
+Seorin murmura :
 
 « Voilà qu'on a même une destination. »
 
@@ -213,7 +229,7 @@ Sion eut un petit rire à ces mots.
 
 Ater regardait Elia en silence.
 
-Il dit très bas :
+Il dit :
 
 « Si nous nous rendons à ce point de transit, y trouverons-nous le fragment suivant ? »
 

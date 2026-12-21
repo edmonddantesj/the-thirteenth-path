@@ -62,7 +62,7 @@ Le manteau noir, déjà taché de poussière et de limaille, était moins net qu
 « Il doit être comme ça de nature. »
 
 « Non. »
-Seorin eut un rire bas.
+Seorin rit.
 « Quelqu'un qui est comme ça de nature, il le fait sentir au moins une fois avant de monter dans un navire pareil. »
 
 Sion ne répliqua pas.
@@ -137,7 +137,7 @@ Yona haussa les épaules.
 « Il y a des choses qu'on n'a pas le cœur de jeter tout à fait, mais qu'on ne peut pas garder sans craindre d'abord pour sa vie.
 Les gens, c'est pareil. Les archives aussi. »
 
-Seorin ajouta à mi-voix :
+Seorin ajouta :
 
 « L'endroit où est Elia, c'est exactement ça. »
 
@@ -172,6 +172,7 @@ Seorin se tourna aussitôt vers Sion en riant.
 
 Un bref rire passa, puis la cabine retomba dans le silence.
 
+De la rangée de feux de surveillance accrochée au-dessus du hublot, il ne restait plus un seul.
 Derrière le hublot, l'autre visage de la ville portuaire neutre se découvrait lentement.
 Pas les docks illuminés ni les niveaux de transit bruyants, mais l'ancienne zone de stockage, plus à l'intérieur. De vieux entrepôts collés les uns aux autres, des ruelles où l'on avait cloué de nouvelles enseignes par-dessus les anciennes. Derrière les fenêtres, il y avait de la lumière, mais presque rien ne filtrait au-dehors ; toutes les portes étaient fermées, et pourtant chacun savait qui se trouvait à l'intérieur. C'était ce genre de quartier.
 
@@ -194,7 +195,7 @@ Sern demanda, très doucement :
 
 Ater ne répondit pas tout de suite.
 
-Il finit par dire, très bas :
+Il finit par dire :
 
 « Nous sommes déjà venus jusqu'ici. »
 
