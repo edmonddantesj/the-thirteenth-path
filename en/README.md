@@ -256,3 +256,4 @@ Current public English release:
 - [Episode 246. Oath to Save](02_hazran/246_oath_to_save.md)
 - [Episode 247. Scattered Records](02_hazran/247_scattered_records.md)
 - [Episode 248. Order for Return](02_hazran/248_order_for_return.md)
+- [Episode 249. Line Not Just Name](02_hazran/249_line_not_just_name.md)

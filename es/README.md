@@ -252,3 +252,4 @@ Capítulos públicos actuales:
 - [Capítulo 246 — Un juramento para salvar](02_hazran/246_oath_to_save.md)
 - [Capítulo 247 — Los registros dispersos](02_hazran/247_scattered_records.md)
 - [Capítulo 248 — El orden para quien ha de volver](02_hazran/248_order_for_return.md)
+- [Capítulo 249 — Una línea que no queda solo en un nombre](02_hazran/249_line_not_just_name.md)

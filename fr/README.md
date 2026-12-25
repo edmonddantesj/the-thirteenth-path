@@ -256,3 +256,4 @@ Chapitres publics actuels :
 - [Chapitre 246 — Le serment pour sauver](02_hazran/246_oath_to_save.md)
 - [Chapitre 247 — Les archives dispersées](02_hazran/247_scattered_records.md)
 - [Chapitre 248 — L'ordre du retour](02_hazran/248_order_for_return.md)
+- [Chapitre 249 — Une lignée, pas seulement un nom](02_hazran/249_line_not_just_name.md)

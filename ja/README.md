@@ -256,3 +256,4 @@
 - [EP246. OATH TO SAVE](02_hazran/246_oath_to_save.md)
 - [EP247. SCATTERED RECORDS](02_hazran/247_scattered_records.md)
 - [EP248. ORDER FOR RETURN](02_hazran/248_order_for_return.md)
+- [EP249. LINE NOT JUST NAME](02_hazran/249_line_not_just_name.md)

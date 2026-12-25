@@ -345,6 +345,7 @@ Each language directory is organized by arc:
 - [246. 살리기 위한 서약](ko/02_hazran/246_oath_to_save.md)
 - [247. 흩어진 기록들](ko/02_hazran/247_scattered_records.md)
 - [248. 돌아올 자를 위한 순서](ko/02_hazran/248_order_for_return.md)
+- [249. 이름만으론 남길 수 없는 선](ko/02_hazran/249_line_not_just_name.md)
 
 ### English
 
@@ -600,6 +601,7 @@ Each language directory is organized by arc:
 - [246. Oath to Save](en/02_hazran/246_oath_to_save.md)
 - [247. Scattered Records](en/02_hazran/247_scattered_records.md)
 - [248. Order for Return](en/02_hazran/248_order_for_return.md)
+- [249. Line Not Just Name](en/02_hazran/249_line_not_just_name.md)
 
 ### Japanese
 
@@ -855,6 +857,7 @@ Each language directory is organized by arc:
 - [EP246. OATH TO SAVE](ja/02_hazran/246_oath_to_save.md)
 - [EP247. SCATTERED RECORDS](ja/02_hazran/247_scattered_records.md)
 - [EP248. ORDER FOR RETURN](ja/02_hazran/248_order_for_return.md)
+- [EP249. LINE NOT JUST NAME](ja/02_hazran/249_line_not_just_name.md)
 
 ### Chinese
 
@@ -1110,6 +1113,7 @@ Each language directory is organized by arc:
 - [第二百四十六章 为救人而立的誓约](zh/02_hazran/246_oath_to_save.md)
 - [第二百四十七章 散落的记录](zh/02_hazran/247_scattered_records.md)
 - [第二百四十八章 给归来者的顺序](zh/02_hazran/248_order_for_return.md)
+- [第二百四十九章 只凭名字留不下的线](zh/02_hazran/249_line_not_just_name.md)
 
 ### French
 
@@ -1365,6 +1369,7 @@ Each language directory is organized by arc:
 - [Chapitre 246 — Le serment pour sauver](fr/02_hazran/246_oath_to_save.md)
 - [Chapitre 247 — Les archives dispersées](fr/02_hazran/247_scattered_records.md)
 - [Chapitre 248 — L'ordre du retour](fr/02_hazran/248_order_for_return.md)
+- [Chapitre 249 — Une lignée, pas seulement un nom](fr/02_hazran/249_line_not_just_name.md)
 
 ### Spanish
 
@@ -1620,7 +1625,8 @@ Each language directory is organized by arc:
 - [Capítulo 246 — Un juramento para salvar](es/02_hazran/246_oath_to_save.md)
 - [Capítulo 247 — Los registros dispersos](es/02_hazran/247_scattered_records.md)
 - [Capítulo 248 — El orden para quien ha de volver](es/02_hazran/248_order_for_return.md)
+- [Capítulo 249 — Una línea que no queda solo en un nombre](es/02_hazran/249_line_not_just_name.md)
 
 ## Status
 
-Public archive currently published through Episode 248 in Korean, Episode 248 in English, Episode 248 in Japanese, Episode 248 in French, Episode 248 in Chinese (Simplified), and Episode 248 in Spanish.
+Public archive currently published through Episode 249 in Korean, Episode 249 in English, Episode 249 in Japanese, Episode 249 in French, Episode 249 in Chinese (Simplified), and Episode 249 in Spanish.
