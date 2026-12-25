@@ -355,6 +355,7 @@ Each language directory is organized by arc:
 - [247. 흩어진 기록들](ko/04_empire/247_scattered_records.md)
 - [248. 돌아올 자를 위한 순서](ko/04_empire/248_order_for_return.md)
 - [249. 이름만으론 남길 수 없는 선](ko/04_empire/249_line_not_just_name.md)
+- [250. 남기로 한 목소리](ko/04_empire/250_voice_that_stayed.md)
 
 ### English
 
@@ -615,6 +616,7 @@ Each language directory is organized by arc:
 - [247. Scattered Records](en/04_empire/247_scattered_records.md)
 - [248. Order for Return](en/04_empire/248_order_for_return.md)
 - [249. Line Not Just Name](en/04_empire/249_line_not_just_name.md)
+- [250. Voice That Stayed](en/04_empire/250_voice_that_stayed.md)
 
 ### Japanese
 
@@ -875,6 +877,7 @@ Each language directory is organized by arc:
 - [EP247. SCATTERED RECORDS](ja/04_empire/247_scattered_records.md)
 - [EP248. ORDER FOR RETURN](ja/04_empire/248_order_for_return.md)
 - [EP249. LINE NOT JUST NAME](ja/04_empire/249_line_not_just_name.md)
+- [EP250. VOICE THAT STAYED](ja/04_empire/250_voice_that_stayed.md)
 
 ### Chinese
 
@@ -1135,6 +1138,7 @@ Each language directory is organized by arc:
 - [第二百四十七章 散落的记录](zh/04_empire/247_scattered_records.md)
 - [第二百四十八章 给归来者的顺序](zh/04_empire/248_order_for_return.md)
 - [第二百四十九章 只凭名字留不下的线](zh/04_empire/249_line_not_just_name.md)
+- [第二百五十章 决定留下的声音](zh/04_empire/250_voice_that_stayed.md)
 
 ### French
 
@@ -1395,6 +1399,7 @@ Each language directory is organized by arc:
 - [Chapitre 247 — Les archives dispersées](fr/04_empire/247_scattered_records.md)
 - [Chapitre 248 — L'ordre du retour](fr/04_empire/248_order_for_return.md)
 - [Chapitre 249 — Une lignée, pas seulement un nom](fr/04_empire/249_line_not_just_name.md)
+- [Chapitre 250 — La voix qui est restée](fr/04_empire/250_voice_that_stayed.md)
 
 ### Spanish
 
@@ -1655,7 +1660,8 @@ Each language directory is organized by arc:
 - [Capítulo 247 — Los registros dispersos](es/04_empire/247_scattered_records.md)
 - [Capítulo 248 — El orden para quien ha de volver](es/04_empire/248_order_for_return.md)
 - [Capítulo 249 — Una línea que no queda solo en un nombre](es/04_empire/249_line_not_just_name.md)
+- [Capítulo 250 — La voz que decidió quedarse](es/04_empire/250_voice_that_stayed.md)
 
 ## Status
 
-Public archive currently published through Episode 249 in Korean, Episode 249 in English, Episode 249 in Japanese, Episode 249 in French, Episode 249 in Chinese (Simplified), and Episode 249 in Spanish.
+Public archive currently published through Episode 250 in Korean, Episode 250 in English, Episode 250 in Japanese, Episode 250 in French, Episode 250 in Chinese (Simplified), and Episode 250 in Spanish.

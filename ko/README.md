@@ -262,3 +262,4 @@
 - [247화. 흩어진 기록들](04_empire/247_scattered_records.md)
 - [248화. 돌아올 자를 위한 순서](04_empire/248_order_for_return.md)
 - [249화. 이름만으론 남길 수 없는 선](04_empire/249_line_not_just_name.md)
+- [250화. 남기로 한 목소리](04_empire/250_voice_that_stayed.md)

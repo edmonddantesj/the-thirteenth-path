@@ -261,3 +261,4 @@ Chapitres publics actuels :
 - [Chapitre 247 — Les archives dispersées](04_empire/247_scattered_records.md)
 - [Chapitre 248 — L'ordre du retour](04_empire/248_order_for_return.md)
 - [Chapitre 249 — Une lignée, pas seulement un nom](04_empire/249_line_not_just_name.md)
+- [Chapitre 250 — La voix qui est restée](04_empire/250_voice_that_stayed.md)
