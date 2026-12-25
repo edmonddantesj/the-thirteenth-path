@@ -257,3 +257,4 @@
 - [246화. 살리기 위한 서약](02_hazran/246_oath_to_save.md)
 - [247화. 흩어진 기록들](02_hazran/247_scattered_records.md)
 - [248화. 돌아올 자를 위한 순서](02_hazran/248_order_for_return.md)
+- [249화. 이름만으론 남길 수 없는 선](02_hazran/249_line_not_just_name.md)

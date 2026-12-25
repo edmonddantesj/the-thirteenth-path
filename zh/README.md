@@ -256,3 +256,4 @@
 - [第二百四十六章 为救人而立的誓约](02_hazran/246_oath_to_save.md)
 - [第二百四十七章 散落的记录](02_hazran/247_scattered_records.md)
 - [第二百四十八章 给归来者的顺序](02_hazran/248_order_for_return.md)
+- [第二百四十九章 只凭名字留不下的线](02_hazran/249_line_not_just_name.md)
