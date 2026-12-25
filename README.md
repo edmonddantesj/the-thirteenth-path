@@ -337,6 +337,14 @@ Each language directory is organized by arc:
 - [238. 폐하 손에 올라온 문장](ko/02_hazran/238_first_sentence.md)
 - [239. 이름을 바꾸지 못한 사람](ko/02_hazran/239_cannot_rename.md)
 - [240. 죽은 길이 아닌](ko/02_hazran/240_not_dead_path.md)
+- [241. 지워지지 않은 얼굴](ko/02_hazran/241_unerased_face.md)
+- [242. 아침을 먹는 사람들](ko/02_hazran/242_breakfast.md)
+- [243. 읽지 않은 서류](ko/02_hazran/243_unread_document.md)
+- [244. 손을 거치는 이름](ko/02_hazran/244_name_passing_hands.md)
+- [245. 남아 있던 자들의 첫 말](ko/02_hazran/245_first_words_left.md)
+- [246. 살리기 위한 서약](ko/02_hazran/246_oath_to_save.md)
+- [247. 흩어진 기록들](ko/02_hazran/247_scattered_records.md)
+- [248. 돌아올 자를 위한 순서](ko/02_hazran/248_order_for_return.md)
 
 ### English
 
@@ -584,6 +592,14 @@ Each language directory is organized by arc:
 - [238. First Sentence](en/02_hazran/238_first_sentence.md)
 - [239. Cannot Rename](en/02_hazran/239_cannot_rename.md)
 - [240. Not Dead Path](en/02_hazran/240_not_dead_path.md)
+- [241. Unerased Face](en/02_hazran/241_unerased_face.md)
+- [242. Breakfast](en/02_hazran/242_breakfast.md)
+- [243. Unread Document](en/02_hazran/243_unread_document.md)
+- [244. Name Passing Hands](en/02_hazran/244_name_passing_hands.md)
+- [245. First Words Left](en/02_hazran/245_first_words_left.md)
+- [246. Oath to Save](en/02_hazran/246_oath_to_save.md)
+- [247. Scattered Records](en/02_hazran/247_scattered_records.md)
+- [248. Order for Return](en/02_hazran/248_order_for_return.md)
 
 ### Japanese
 
@@ -831,6 +847,14 @@ Each language directory is organized by arc:
 - [EP238. FIRST SENTENCE](ja/02_hazran/238_first_sentence.md)
 - [EP239. CANNOT RENAME](ja/02_hazran/239_cannot_rename.md)
 - [EP240. NOT DEAD PATH](ja/02_hazran/240_not_dead_path.md)
+- [EP241. UNERASED FACE](ja/02_hazran/241_unerased_face.md)
+- [EP242. BREAKFAST](ja/02_hazran/242_breakfast.md)
+- [EP243. UNREAD DOCUMENT](ja/02_hazran/243_unread_document.md)
+- [EP244. NAME PASSING HANDS](ja/02_hazran/244_name_passing_hands.md)
+- [EP245. FIRST WORDS LEFT](ja/02_hazran/245_first_words_left.md)
+- [EP246. OATH TO SAVE](ja/02_hazran/246_oath_to_save.md)
+- [EP247. SCATTERED RECORDS](ja/02_hazran/247_scattered_records.md)
+- [EP248. ORDER FOR RETURN](ja/02_hazran/248_order_for_return.md)
 
 ### Chinese
 
@@ -1078,6 +1102,14 @@ Each language directory is organized by arc:
 - [第二百三十八章 呈到陛下手上的句子](zh/02_hazran/238_first_sentence.md)
 - [第二百三十九章 没能改掉名字的人](zh/02_hazran/239_cannot_rename.md)
 - [第二百四十章 并非死路](zh/02_hazran/240_not_dead_path.md)
+- [第二百四十一章 未被抹去的脸](zh/02_hazran/241_unerased_face.md)
+- [第二百四十二章 吃早饭的人们](zh/02_hazran/242_breakfast.md)
+- [第二百四十三章 未读的文件](zh/02_hazran/243_unread_document.md)
+- [第二百四十四章 经手的名字](zh/02_hazran/244_name_passing_hands.md)
+- [第二百四十五章 留下之人的第一句话](zh/02_hazran/245_first_words_left.md)
+- [第二百四十六章 为救人而立的誓约](zh/02_hazran/246_oath_to_save.md)
+- [第二百四十七章 散落的记录](zh/02_hazran/247_scattered_records.md)
+- [第二百四十八章 给归来者的顺序](zh/02_hazran/248_order_for_return.md)
 
 ### French
 
@@ -1325,6 +1357,14 @@ Each language directory is organized by arc:
 - [Chapitre 238 — La première phrase](fr/02_hazran/238_first_sentence.md)
 - [Chapitre 239 — Ce qui ne peut être renommé](fr/02_hazran/239_cannot_rename.md)
 - [Chapitre 240 — Le chemin qui n'est pas mort](fr/02_hazran/240_not_dead_path.md)
+- [Chapitre 241 — Le visage non effacé](fr/02_hazran/241_unerased_face.md)
+- [Chapitre 242 — Le petit déjeuner](fr/02_hazran/242_breakfast.md)
+- [Chapitre 243 — Le document non lu](fr/02_hazran/243_unread_document.md)
+- [Chapitre 244 — Le nom qui passe de main en main](fr/02_hazran/244_name_passing_hands.md)
+- [Chapitre 245 — Les premiers mots laissés](fr/02_hazran/245_first_words_left.md)
+- [Chapitre 246 — Le serment pour sauver](fr/02_hazran/246_oath_to_save.md)
+- [Chapitre 247 — Les archives dispersées](fr/02_hazran/247_scattered_records.md)
+- [Chapitre 248 — L'ordre du retour](fr/02_hazran/248_order_for_return.md)
 
 ### Spanish
 
@@ -1572,7 +1612,15 @@ Each language directory is organized by arc:
 - [Capítulo 238 — La frase que llegó a manos de Su Majestad](es/02_hazran/238_first_sentence.md)
 - [Capítulo 239 — El hombre que no pudo cambiar el nombre](es/02_hazran/239_cannot_rename.md)
 - [Capítulo 240 — Un camino que no está muerto](es/02_hazran/240_not_dead_path.md)
+- [Capítulo 241 — El rostro que no se borró](es/02_hazran/241_unerased_face.md)
+- [Capítulo 242 — La gente que desayuna](es/02_hazran/242_breakfast.md)
+- [Capítulo 243 — El documento sin leer](es/02_hazran/243_unread_document.md)
+- [Capítulo 244 — El nombre que pasa por las manos](es/02_hazran/244_name_passing_hands.md)
+- [Capítulo 245 — Las primeras palabras de los que se quedaron](es/02_hazran/245_first_words_left.md)
+- [Capítulo 246 — Un juramento para salvar](es/02_hazran/246_oath_to_save.md)
+- [Capítulo 247 — Los registros dispersos](es/02_hazran/247_scattered_records.md)
+- [Capítulo 248 — El orden para quien ha de volver](es/02_hazran/248_order_for_return.md)
 
 ## Status
 
-Public archive currently published through Episode 240 in Korean, Episode 240 in English, Episode 240 in Japanese, Episode 240 in French, Episode 240 in Chinese (Simplified), and Episode 240 in Spanish.
+Public archive currently published through Episode 248 in Korean, Episode 248 in English, Episode 248 in Japanese, Episode 248 in French, Episode 248 in Chinese (Simplified), and Episode 248 in Spanish.
