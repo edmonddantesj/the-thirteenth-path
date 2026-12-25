@@ -288,7 +288,7 @@ Seorin et Sern retinrent leur souffle en même temps.
 Au centre du fragment, entre les flammes et les entailles de lame,
 quelques lettres d'un nom qu'on n'avait pas réussi à effacer tout à fait.
 
-**… Jun Aster…**
+**… Jun Aste…**
 
 À cet instant, tout l'air du couloir sembla s'arrêter d'un bloc.
 
