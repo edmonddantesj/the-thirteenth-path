@@ -218,8 +218,6 @@ Si llegas tarde una vez, te cortan, y al que han cortado llega más tarde la sig
 
 Sion abrió la mano con la que había agarrado el gancho. En la palma le había quedado una línea roja donde se le había clavado el cable.
 
-Mientras la miraba, del fondo del pasillo entró el siguiente.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Solo se permite la lectura y el compartir enlaces. Quedan prohibidos la reproducción, la redistribución, la adaptación, el uso comercial y el uso para entrenamiento de IA/ML, conjuntos de datos o construcción de modelos sin autorización escrita explícita. Consulte <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

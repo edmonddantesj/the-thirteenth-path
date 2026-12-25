@@ -218,8 +218,6 @@ Late once, and you got cut, and the one who got cut was later the next time.
 
 Sion opened the hand that had held the hook. A red line ran across his palm where the cord had dug in.
 
-He was looking at it when the next one came in at the end of the corridor.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Reading and link-sharing only. Reproduction, redistribution, adaptation, commercial use, and use for AI/ML training, datasets, or model-building are prohibited without explicit written permission. See <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>

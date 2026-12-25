@@ -218,8 +218,6 @@ Un seul retard, et on se faisait entailler ; et qui avait été entaillé serait
 
 Sion ouvrit la main qui avait tenu le crochet. Une ligne rouge, là où le câble avait mordu, lui marquait la paume.
 
-Il la regardait encore quand, au bout du couloir, le suivant entra.
-
 ---
 
 <sub>© 2026 Edmond Dantès J / Aoineco & Co. All rights reserved.<br>Lecture et partage de liens uniquement. La reproduction, la redistribution, l’adaptation, l’usage commercial et l’utilisation pour l’entraînement d’IA/ML, la constitution de jeux de données ou la construction de modèles sont interdits sans autorisation écrite explicite. Voir <a href="../../COPYRIGHT.md">COPYRIGHT.md</a>.</sub>
