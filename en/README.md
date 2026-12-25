@@ -261,3 +261,4 @@ Current public English release:
 - [Episode 247. Scattered Records](04_empire/247_scattered_records.md)
 - [Episode 248. Order for Return](04_empire/248_order_for_return.md)
 - [Episode 249. Line Not Just Name](04_empire/249_line_not_just_name.md)
+- [Episode 250. Voice That Stayed](04_empire/250_voice_that_stayed.md)
