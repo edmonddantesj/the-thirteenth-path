@@ -262,3 +262,4 @@
 - [第二百四十八章 给归来者的顺序](04_empire/248_order_for_return.md)
 - [第二百四十九章 只凭名字留不下的线](04_empire/249_line_not_just_name.md)
 - [第二百五十章 决定留下的声音](04_empire/250_voice_that_stayed.md)
+- [第二百五十一章 寻找者之间的门](04_empire/251_door_between_seekers.md)
