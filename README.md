@@ -357,6 +357,7 @@ Each language directory is organized by arc:
 - [249. 이름만으론 남길 수 없는 선](ko/04_empire/249_line_not_just_name.md)
 - [250. 남기로 한 목소리](ko/04_empire/250_voice_that_stayed.md)
 - [251. 찾는 자들 사이의 문](ko/04_empire/251_door_between_seekers.md)
+- [252. 이름을 가른 밤](ko/04_empire/252_night_split_names.md)
 
 ### English
 
@@ -619,6 +620,7 @@ Each language directory is organized by arc:
 - [249. Line Not Just Name](en/04_empire/249_line_not_just_name.md)
 - [250. Voice That Stayed](en/04_empire/250_voice_that_stayed.md)
 - [251. Door Between Seekers](en/04_empire/251_door_between_seekers.md)
+- [252. Night Split Names](en/04_empire/252_night_split_names.md)
 
 ### Japanese
 
@@ -881,6 +883,7 @@ Each language directory is organized by arc:
 - [EP249. LINE NOT JUST NAME](ja/04_empire/249_line_not_just_name.md)
 - [EP250. VOICE THAT STAYED](ja/04_empire/250_voice_that_stayed.md)
 - [EP251. DOOR BETWEEN SEEKERS](ja/04_empire/251_door_between_seekers.md)
+- [EP252. NIGHT SPLIT NAMES](ja/04_empire/252_night_split_names.md)
 
 ### Chinese
 
@@ -1143,6 +1146,7 @@ Each language directory is organized by arc:
 - [第二百四十九章 只凭名字留不下的线](zh/04_empire/249_line_not_just_name.md)
 - [第二百五十章 决定留下的声音](zh/04_empire/250_voice_that_stayed.md)
 - [第二百五十一章 寻找者之间的门](zh/04_empire/251_door_between_seekers.md)
+- [第二百五十二章 分开名字的那一夜](zh/04_empire/252_night_split_names.md)
 
 ### French
 
@@ -1405,6 +1409,7 @@ Each language directory is organized by arc:
 - [Chapitre 249 — Une lignée, pas seulement un nom](fr/04_empire/249_line_not_just_name.md)
 - [Chapitre 250 — La voix qui est restée](fr/04_empire/250_voice_that_stayed.md)
 - [Chapitre 251 — La porte entre chercheurs](fr/04_empire/251_door_between_seekers.md)
+- [Chapitre 252 — La nuit où les noms se sont divisés](fr/04_empire/252_night_split_names.md)
 
 ### Spanish
 
@@ -1667,7 +1672,8 @@ Each language directory is organized by arc:
 - [Capítulo 249 — Una línea que no queda solo en un nombre](es/04_empire/249_line_not_just_name.md)
 - [Capítulo 250 — La voz que decidió quedarse](es/04_empire/250_voice_that_stayed.md)
 - [Capítulo 251 — La puerta entre los que buscan](es/04_empire/251_door_between_seekers.md)
+- [Capítulo 252 — La noche que dividió los nombres](es/04_empire/252_night_split_names.md)
 
 ## Status
 
-Public archive currently published through Episode 251 in Korean, Episode 251 in English, Episode 251 in Japanese, Episode 251 in French, Episode 251 in Chinese (Simplified), and Episode 251 in Spanish.
+Public archive currently published through Episode 252 in Korean, Episode 252 in English, Episode 252 in Japanese, Episode 252 in French, Episode 252 in Chinese (Simplified), and Episode 252 in Spanish.

@@ -263,3 +263,4 @@
 - [EP249. LINE NOT JUST NAME](04_empire/249_line_not_just_name.md)
 - [EP250. VOICE THAT STAYED](04_empire/250_voice_that_stayed.md)
 - [EP251. DOOR BETWEEN SEEKERS](04_empire/251_door_between_seekers.md)
+- [EP252. NIGHT SPLIT NAMES](04_empire/252_night_split_names.md)
