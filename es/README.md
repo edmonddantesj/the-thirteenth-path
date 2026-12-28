@@ -263,3 +263,4 @@ Capítulos públicos actuales:
 - [Capítulo 249 — Una línea que no queda solo en un nombre](04_empire/249_line_not_just_name.md)
 - [Capítulo 250 — La voz que decidió quedarse](04_empire/250_voice_that_stayed.md)
 - [Capítulo 251 — La puerta entre los que buscan](04_empire/251_door_between_seekers.md)
+- [Capítulo 252 — La noche que dividió los nombres](04_empire/252_night_split_names.md)
