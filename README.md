@@ -358,6 +358,7 @@ Each language directory is organized by arc:
 - [250. 남기로 한 목소리](ko/04_empire/250_voice_that_stayed.md)
 - [251. 찾는 자들 사이의 문](ko/04_empire/251_door_between_seekers.md)
 - [252. 이름을 가른 밤](ko/04_empire/252_night_split_names.md)
+- [253. 발카르로](ko/04_empire/253_to_valkar.md)
 
 ### English
 
@@ -621,6 +622,7 @@ Each language directory is organized by arc:
 - [250. Voice That Stayed](en/04_empire/250_voice_that_stayed.md)
 - [251. Door Between Seekers](en/04_empire/251_door_between_seekers.md)
 - [252. Night Split Names](en/04_empire/252_night_split_names.md)
+- [253. To Valkar](en/04_empire/253_to_valkar.md)
 
 ### Japanese
 
@@ -884,6 +886,7 @@ Each language directory is organized by arc:
 - [EP250. VOICE THAT STAYED](ja/04_empire/250_voice_that_stayed.md)
 - [EP251. DOOR BETWEEN SEEKERS](ja/04_empire/251_door_between_seekers.md)
 - [EP252. NIGHT SPLIT NAMES](ja/04_empire/252_night_split_names.md)
+- [EP253. TO VALKAR](ja/04_empire/253_to_valkar.md)
 
 ### Chinese
 
@@ -1147,6 +1150,7 @@ Each language directory is organized by arc:
 - [第二百五十章 决定留下的声音](zh/04_empire/250_voice_that_stayed.md)
 - [第二百五十一章 寻找者之间的门](zh/04_empire/251_door_between_seekers.md)
 - [第二百五十二章 分开名字的那一夜](zh/04_empire/252_night_split_names.md)
+- [第二百五十三章 前往瓦尔卡尔](zh/04_empire/253_to_valkar.md)
 
 ### French
 
@@ -1410,6 +1414,7 @@ Each language directory is organized by arc:
 - [Chapitre 250 — La voix qui est restée](fr/04_empire/250_voice_that_stayed.md)
 - [Chapitre 251 — La porte entre chercheurs](fr/04_empire/251_door_between_seekers.md)
 - [Chapitre 252 — La nuit où les noms se sont divisés](fr/04_empire/252_night_split_names.md)
+- [Chapitre 253 — Vers Valkar](fr/04_empire/253_to_valkar.md)
 
 ### Spanish
 
@@ -1673,7 +1678,8 @@ Each language directory is organized by arc:
 - [Capítulo 250 — La voz que decidió quedarse](es/04_empire/250_voice_that_stayed.md)
 - [Capítulo 251 — La puerta entre los que buscan](es/04_empire/251_door_between_seekers.md)
 - [Capítulo 252 — La noche que dividió los nombres](es/04_empire/252_night_split_names.md)
+- [Capítulo 253 — Hacia Valkar](es/04_empire/253_to_valkar.md)
 
 ## Status
 
-Public archive currently published through Episode 252 in Korean, Episode 252 in English, Episode 252 in Japanese, Episode 252 in French, Episode 252 in Chinese (Simplified), and Episode 252 in Spanish.
+Public archive currently published through Episode 253 in Korean, Episode 253 in English, Episode 253 in Japanese, Episode 253 in French, Episode 253 in Chinese (Simplified), and Episode 253 in Spanish.

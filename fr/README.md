@@ -264,3 +264,4 @@ Chapitres publics actuels :
 - [Chapitre 250 — La voix qui est restée](04_empire/250_voice_that_stayed.md)
 - [Chapitre 251 — La porte entre chercheurs](04_empire/251_door_between_seekers.md)
 - [Chapitre 252 — La nuit où les noms se sont divisés](04_empire/252_night_split_names.md)
+- [Chapitre 253 — Vers Valkar](04_empire/253_to_valkar.md)

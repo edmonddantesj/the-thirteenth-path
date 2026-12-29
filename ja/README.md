@@ -264,3 +264,4 @@
 - [EP250. VOICE THAT STAYED](04_empire/250_voice_that_stayed.md)
 - [EP251. DOOR BETWEEN SEEKERS](04_empire/251_door_between_seekers.md)
 - [EP252. NIGHT SPLIT NAMES](04_empire/252_night_split_names.md)
+- [EP253. TO VALKAR](04_empire/253_to_valkar.md)

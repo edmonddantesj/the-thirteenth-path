@@ -264,3 +264,4 @@ Current public English release:
 - [Episode 250. Voice That Stayed](04_empire/250_voice_that_stayed.md)
 - [Episode 251. Door Between Seekers](04_empire/251_door_between_seekers.md)
 - [Episode 252. Night Split Names](04_empire/252_night_split_names.md)
+- [Episode 253. To Valkar](04_empire/253_to_valkar.md)
