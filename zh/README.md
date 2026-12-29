@@ -264,3 +264,4 @@
 - [第二百五十章 决定留下的声音](04_empire/250_voice_that_stayed.md)
 - [第二百五十一章 寻找者之间的门](04_empire/251_door_between_seekers.md)
 - [第二百五十二章 分开名字的那一夜](04_empire/252_night_split_names.md)
+- [第二百五十三章 前往瓦尔卡尔](04_empire/253_to_valkar.md)

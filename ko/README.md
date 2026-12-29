@@ -265,3 +265,4 @@
 - [250화. 남기로 한 목소리](04_empire/250_voice_that_stayed.md)
 - [251화. 찾는 자들 사이의 문](04_empire/251_door_between_seekers.md)
 - [252화. 이름을 가른 밤](04_empire/252_night_split_names.md)
+- [253화. 발카르로](04_empire/253_to_valkar.md)
