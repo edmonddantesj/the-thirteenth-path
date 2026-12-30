@@ -359,6 +359,7 @@ Each language directory is organized by arc:
 - [251. 찾는 자들 사이의 문](ko/04_empire/251_door_between_seekers.md)
 - [252. 이름을 가른 밤](ko/04_empire/252_night_split_names.md)
 - [253. 발카르로](ko/04_empire/253_to_valkar.md)
+- [254. 아버지의 그림자](ko/04_empire/254_fathers_shadow.md)
 
 ### English
 
@@ -623,6 +624,7 @@ Each language directory is organized by arc:
 - [251. Door Between Seekers](en/04_empire/251_door_between_seekers.md)
 - [252. Night Split Names](en/04_empire/252_night_split_names.md)
 - [253. To Valkar](en/04_empire/253_to_valkar.md)
+- [254. Father's Shadow](en/04_empire/254_fathers_shadow.md)
 
 ### Japanese
 
@@ -887,6 +889,7 @@ Each language directory is organized by arc:
 - [EP251. DOOR BETWEEN SEEKERS](ja/04_empire/251_door_between_seekers.md)
 - [EP252. NIGHT SPLIT NAMES](ja/04_empire/252_night_split_names.md)
 - [EP253. TO VALKAR](ja/04_empire/253_to_valkar.md)
+- [EP254. FATHER'S SHADOW](ja/04_empire/254_fathers_shadow.md)
 
 ### Chinese
 
@@ -1151,6 +1154,7 @@ Each language directory is organized by arc:
 - [第二百五十一章 寻找者之间的门](zh/04_empire/251_door_between_seekers.md)
 - [第二百五十二章 分开名字的那一夜](zh/04_empire/252_night_split_names.md)
 - [第二百五十三章 前往瓦尔卡尔](zh/04_empire/253_to_valkar.md)
+- [第二百五十四章 父亲的影子](zh/04_empire/254_fathers_shadow.md)
 
 ### French
 
@@ -1415,6 +1419,7 @@ Each language directory is organized by arc:
 - [Chapitre 251 — La porte entre chercheurs](fr/04_empire/251_door_between_seekers.md)
 - [Chapitre 252 — La nuit où les noms se sont divisés](fr/04_empire/252_night_split_names.md)
 - [Chapitre 253 — Vers Valkar](fr/04_empire/253_to_valkar.md)
+- [Chapitre 254 — L'ombre du père](fr/04_empire/254_fathers_shadow.md)
 
 ### Spanish
 
@@ -1679,7 +1684,8 @@ Each language directory is organized by arc:
 - [Capítulo 251 — La puerta entre los que buscan](es/04_empire/251_door_between_seekers.md)
 - [Capítulo 252 — La noche que dividió los nombres](es/04_empire/252_night_split_names.md)
 - [Capítulo 253 — Hacia Valkar](es/04_empire/253_to_valkar.md)
+- [Capítulo 254 — La sombra del padre](es/04_empire/254_fathers_shadow.md)
 
 ## Status
 
-Public archive currently published through Episode 253 in Korean, Episode 253 in English, Episode 253 in Japanese, Episode 253 in French, Episode 253 in Chinese (Simplified), and Episode 253 in Spanish.
+Public archive currently published through Episode 254 in Korean, Episode 254 in English, Episode 254 in Japanese, Episode 254 in French, Episode 254 in Chinese (Simplified), and Episode 254 in Spanish.

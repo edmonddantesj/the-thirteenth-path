@@ -266,3 +266,4 @@
 - [251화. 찾는 자들 사이의 문](04_empire/251_door_between_seekers.md)
 - [252화. 이름을 가른 밤](04_empire/252_night_split_names.md)
 - [253화. 발카르로](04_empire/253_to_valkar.md)
+- [254화. 아버지의 그림자](04_empire/254_fathers_shadow.md)
