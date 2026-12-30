@@ -265,3 +265,4 @@ Current public English release:
 - [Episode 251. Door Between Seekers](04_empire/251_door_between_seekers.md)
 - [Episode 252. Night Split Names](04_empire/252_night_split_names.md)
 - [Episode 253. To Valkar](04_empire/253_to_valkar.md)
+- [Episode 254. Father's Shadow](04_empire/254_fathers_shadow.md)

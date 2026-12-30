@@ -265,3 +265,4 @@ Capítulos públicos actuales:
 - [Capítulo 251 — La puerta entre los que buscan](04_empire/251_door_between_seekers.md)
 - [Capítulo 252 — La noche que dividió los nombres](04_empire/252_night_split_names.md)
 - [Capítulo 253 — Hacia Valkar](04_empire/253_to_valkar.md)
+- [Capítulo 254 — La sombra del padre](04_empire/254_fathers_shadow.md)
