@@ -266,3 +266,4 @@ Capítulos públicos actuales:
 - [Capítulo 252 — La noche que dividió los nombres](04_empire/252_night_split_names.md)
 - [Capítulo 253 — Hacia Valkar](04_empire/253_to_valkar.md)
 - [Capítulo 254 — La sombra del padre](04_empire/254_fathers_shadow.md)
+- [Capítulo 255 — La mano que no pudo abrirse](04_empire/255_unopened_hand.md)
