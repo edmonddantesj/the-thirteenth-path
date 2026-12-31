@@ -360,6 +360,7 @@ Each language directory is organized by arc:
 - [252. 이름을 가른 밤](ko/04_empire/252_night_split_names.md)
 - [253. 발카르로](ko/04_empire/253_to_valkar.md)
 - [254. 아버지의 그림자](ko/04_empire/254_fathers_shadow.md)
+- [255. 열지 못한 손](ko/04_empire/255_unopened_hand.md)
 
 ### English
 
@@ -625,6 +626,7 @@ Each language directory is organized by arc:
 - [252. Night Split Names](en/04_empire/252_night_split_names.md)
 - [253. To Valkar](en/04_empire/253_to_valkar.md)
 - [254. Father's Shadow](en/04_empire/254_fathers_shadow.md)
+- [255. Unopened Hand](en/04_empire/255_unopened_hand.md)
 
 ### Japanese
 
@@ -890,6 +892,7 @@ Each language directory is organized by arc:
 - [EP252. NIGHT SPLIT NAMES](ja/04_empire/252_night_split_names.md)
 - [EP253. TO VALKAR](ja/04_empire/253_to_valkar.md)
 - [EP254. FATHER'S SHADOW](ja/04_empire/254_fathers_shadow.md)
+- [EP255. UNOPENED HAND](ja/04_empire/255_unopened_hand.md)
 
 ### Chinese
 
@@ -1155,6 +1158,7 @@ Each language directory is organized by arc:
 - [第二百五十二章 分开名字的那一夜](zh/04_empire/252_night_split_names.md)
 - [第二百五十三章 前往瓦尔卡尔](zh/04_empire/253_to_valkar.md)
 - [第二百五十四章 父亲的影子](zh/04_empire/254_fathers_shadow.md)
+- [第二百五十五章 没能张开的手](zh/04_empire/255_unopened_hand.md)
 
 ### French
 
@@ -1420,6 +1424,7 @@ Each language directory is organized by arc:
 - [Chapitre 252 — La nuit où les noms se sont divisés](fr/04_empire/252_night_split_names.md)
 - [Chapitre 253 — Vers Valkar](fr/04_empire/253_to_valkar.md)
 - [Chapitre 254 — L'ombre du père](fr/04_empire/254_fathers_shadow.md)
+- [Chapitre 255 — La main non ouverte](fr/04_empire/255_unopened_hand.md)
 
 ### Spanish
 
@@ -1685,7 +1690,8 @@ Each language directory is organized by arc:
 - [Capítulo 252 — La noche que dividió los nombres](es/04_empire/252_night_split_names.md)
 - [Capítulo 253 — Hacia Valkar](es/04_empire/253_to_valkar.md)
 - [Capítulo 254 — La sombra del padre](es/04_empire/254_fathers_shadow.md)
+- [Capítulo 255 — La mano que no pudo abrirse](es/04_empire/255_unopened_hand.md)
 
 ## Status
 
-Public archive currently published through Episode 254 in Korean, Episode 254 in English, Episode 254 in Japanese, Episode 254 in French, Episode 254 in Chinese (Simplified), and Episode 254 in Spanish.
+Public archive currently published through Episode 255 in Korean, Episode 255 in English, Episode 255 in Japanese, Episode 255 in French, Episode 255 in Chinese (Simplified), and Episode 255 in Spanish.

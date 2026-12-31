@@ -266,3 +266,4 @@ Current public English release:
 - [Episode 252. Night Split Names](04_empire/252_night_split_names.md)
 - [Episode 253. To Valkar](04_empire/253_to_valkar.md)
 - [Episode 254. Father's Shadow](04_empire/254_fathers_shadow.md)
+- [Episode 255. Unopened Hand](04_empire/255_unopened_hand.md)

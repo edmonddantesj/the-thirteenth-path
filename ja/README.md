@@ -266,3 +266,4 @@
 - [EP252. NIGHT SPLIT NAMES](04_empire/252_night_split_names.md)
 - [EP253. TO VALKAR](04_empire/253_to_valkar.md)
 - [EP254. FATHER'S SHADOW](04_empire/254_fathers_shadow.md)
+- [EP255. UNOPENED HAND](04_empire/255_unopened_hand.md)
