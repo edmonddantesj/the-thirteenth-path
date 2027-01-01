@@ -267,3 +267,4 @@ Current public English release:
 - [Episode 253. To Valkar](04_empire/253_to_valkar.md)
 - [Episode 254. Father's Shadow](04_empire/254_fathers_shadow.md)
 - [Episode 255. Unopened Hand](04_empire/255_unopened_hand.md)
+- [Episode 256. Blood Spoke](04_empire/256_blood_spoke.md)

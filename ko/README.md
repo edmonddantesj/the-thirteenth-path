@@ -268,3 +268,4 @@
 - [253화. 발카르로](04_empire/253_to_valkar.md)
 - [254화. 아버지의 그림자](04_empire/254_fathers_shadow.md)
 - [255화. 열지 못한 손](04_empire/255_unopened_hand.md)
+- [256화. 대신 말한 피](04_empire/256_blood_spoke.md)

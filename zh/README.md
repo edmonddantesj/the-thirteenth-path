@@ -267,3 +267,4 @@
 - [第二百五十三章 前往瓦尔卡尔](04_empire/253_to_valkar.md)
 - [第二百五十四章 父亲的影子](04_empire/254_fathers_shadow.md)
 - [第二百五十五章 没能张开的手](04_empire/255_unopened_hand.md)
+- [第二百五十六章 替他开口的血](04_empire/256_blood_spoke.md)

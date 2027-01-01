@@ -267,3 +267,4 @@ Capítulos públicos actuales:
 - [Capítulo 253 — Hacia Valkar](04_empire/253_to_valkar.md)
 - [Capítulo 254 — La sombra del padre](04_empire/254_fathers_shadow.md)
 - [Capítulo 255 — La mano que no pudo abrirse](04_empire/255_unopened_hand.md)
+- [Capítulo 256 — La sangre que habló en su lugar](04_empire/256_blood_spoke.md)

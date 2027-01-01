@@ -361,6 +361,7 @@ Each language directory is organized by arc:
 - [253. 발카르로](ko/04_empire/253_to_valkar.md)
 - [254. 아버지의 그림자](ko/04_empire/254_fathers_shadow.md)
 - [255. 열지 못한 손](ko/04_empire/255_unopened_hand.md)
+- [256. 대신 말한 피](ko/04_empire/256_blood_spoke.md)
 
 ### English
 
@@ -627,6 +628,7 @@ Each language directory is organized by arc:
 - [253. To Valkar](en/04_empire/253_to_valkar.md)
 - [254. Father's Shadow](en/04_empire/254_fathers_shadow.md)
 - [255. Unopened Hand](en/04_empire/255_unopened_hand.md)
+- [256. Blood Spoke](en/04_empire/256_blood_spoke.md)
 
 ### Japanese
 
@@ -893,6 +895,7 @@ Each language directory is organized by arc:
 - [EP253. TO VALKAR](ja/04_empire/253_to_valkar.md)
 - [EP254. FATHER'S SHADOW](ja/04_empire/254_fathers_shadow.md)
 - [EP255. UNOPENED HAND](ja/04_empire/255_unopened_hand.md)
+- [EP256. BLOOD SPOKE](ja/04_empire/256_blood_spoke.md)
 
 ### Chinese
 
@@ -1159,6 +1162,7 @@ Each language directory is organized by arc:
 - [第二百五十三章 前往瓦尔卡尔](zh/04_empire/253_to_valkar.md)
 - [第二百五十四章 父亲的影子](zh/04_empire/254_fathers_shadow.md)
 - [第二百五十五章 没能张开的手](zh/04_empire/255_unopened_hand.md)
+- [第二百五十六章 替他开口的血](zh/04_empire/256_blood_spoke.md)
 
 ### French
 
@@ -1425,6 +1429,7 @@ Each language directory is organized by arc:
 - [Chapitre 253 — Vers Valkar](fr/04_empire/253_to_valkar.md)
 - [Chapitre 254 — L'ombre du père](fr/04_empire/254_fathers_shadow.md)
 - [Chapitre 255 — La main non ouverte](fr/04_empire/255_unopened_hand.md)
+- [Chapitre 256 — Le sang a parlé](fr/04_empire/256_blood_spoke.md)
 
 ### Spanish
 
@@ -1691,7 +1696,8 @@ Each language directory is organized by arc:
 - [Capítulo 253 — Hacia Valkar](es/04_empire/253_to_valkar.md)
 - [Capítulo 254 — La sombra del padre](es/04_empire/254_fathers_shadow.md)
 - [Capítulo 255 — La mano que no pudo abrirse](es/04_empire/255_unopened_hand.md)
+- [Capítulo 256 — La sangre que habló en su lugar](es/04_empire/256_blood_spoke.md)
 
 ## Status
 
-Public archive currently published through Episode 255 in Korean, Episode 255 in English, Episode 255 in Japanese, Episode 255 in French, Episode 255 in Chinese (Simplified), and Episode 255 in Spanish.
+Public archive currently published through Episode 256 in Korean, Episode 256 in English, Episode 256 in Japanese, Episode 256 in French, Episode 256 in Chinese (Simplified), and Episode 256 in Spanish.
