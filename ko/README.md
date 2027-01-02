@@ -269,3 +269,4 @@
 - [254화. 아버지의 그림자](04_empire/254_fathers_shadow.md)
 - [255화. 열지 못한 손](04_empire/255_unopened_hand.md)
 - [256화. 대신 말한 피](04_empire/256_blood_spoke.md)
+- [257화. 말없이 갈라진 길](04_empire/257_silent_split.md)

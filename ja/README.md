@@ -268,3 +268,4 @@
 - [EP254. FATHER'S SHADOW](04_empire/254_fathers_shadow.md)
 - [EP255. UNOPENED HAND](04_empire/255_unopened_hand.md)
 - [EP256. BLOOD SPOKE](04_empire/256_blood_spoke.md)
+- [EP257. SILENT SPLIT](04_empire/257_silent_split.md)

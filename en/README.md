@@ -268,3 +268,4 @@ Current public English release:
 - [Episode 254. Father's Shadow](04_empire/254_fathers_shadow.md)
 - [Episode 255. Unopened Hand](04_empire/255_unopened_hand.md)
 - [Episode 256. Blood Spoke](04_empire/256_blood_spoke.md)
+- [Episode 257. Silent Split](04_empire/257_silent_split.md)

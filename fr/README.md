@@ -268,3 +268,4 @@ Chapitres publics actuels :
 - [Chapitre 254 — L'ombre du père](04_empire/254_fathers_shadow.md)
 - [Chapitre 255 — La main non ouverte](04_empire/255_unopened_hand.md)
 - [Chapitre 256 — Le sang a parlé](04_empire/256_blood_spoke.md)
+- [Chapitre 257 — La séparation silencieuse](04_empire/257_silent_split.md)
